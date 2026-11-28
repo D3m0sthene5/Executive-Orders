@@ -73,7 +73,7 @@ test_subagent_attribution_and_counts (test_sessions.SessionsTest.test_subagent_a
 test_totals_by_family_and_phase_map (test_sessions.SessionsTest.test_totals_by_family_and_phase_map) ... ok
 
 ----------------------------------------------------------------------
-Ran 67 tests in 1.345s
+Ran 67 tests in 1.054s
 
 OK
 
@@ -102,6 +102,12 @@ Tribonian replay (prior 0.47, strength 20, $1/attempt, next-best 0.30 dossiers/U
   o22: filed  7/30  cumulative CONTINUE p=1.00   last-2-batches CONTINUE p=0.85
   o23: filed  2/30  cumulative CONTINUE p=1.00   last-2-batches STOP     p=0.07
   o24: filed  3/30  cumulative CONTINUE p=1.00   last-2-batches STOP     p=0.01
+/home/runner/work/Executive-Orders/Executive-Orders/jobs/larrey-triage/larrey.py:413: UserWarning: Larrey triage is advisory for decided_lifecycle (kit code changed since the committed back-test, or the back-test loses a success): production.claim_ready.no.fr is not triaged; see jobs/larrey-triage/README.md
+  warnings.warn(f"Larrey triage is advisory for {route} (kit code changed since the committed back-test, or "
+/home/runner/work/Executive-Orders/Executive-Orders/jobs/larrey-triage/larrey.py:413: UserWarning: Larrey triage is advisory for decided_lifecycle (kit code changed since the committed back-test, or the back-test loses a success): production.claim_ready.yes.fr is not triaged; see jobs/larrey-triage/README.md
+  warnings.warn(f"Larrey triage is advisory for {route} (kit code changed since the committed back-test, or "
+/home/runner/work/Executive-Orders/Executive-Orders/jobs/larrey-triage/larrey.py:413: UserWarning: Larrey triage is advisory for undecided_full (kit code changed since the committed back-test, or the back-test loses a success): status_assignment.undecided is not triaged; see jobs/larrey-triage/README.md
+  warnings.warn(f"Larrey triage is advisory for {route} (kit code changed since the committed back-test, or "
 # Bentham plan: where the next agent tokens go
 
 Ranked by expected dossiers (now plus those the action makes possible later, discounted at a 60-day half-life) per API-equivalent dollar, from measured past waves.
