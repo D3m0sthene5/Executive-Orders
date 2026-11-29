@@ -1,4 +1,4 @@
-# POLYA compare (generated; repo_head a313fb133f79e6393ae30ae376d4708935c8ea50)
+# POLYA compare (generated; repo_head fa2b5f0988b9e8f6fa6964de1c67d04521c49499)
 
 Pool: 15003 orders, 1391 ready, 13612 not ready (2410 decided, 11202 undecided). Reach is not yield.
 
