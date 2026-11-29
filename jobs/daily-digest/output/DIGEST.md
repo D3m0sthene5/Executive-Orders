@@ -10,7 +10,7 @@ New York date: 2026-11-29. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `46298215211-1:378cce547249b3c443156420e07a872c4afe864475ae6221f7850f2117e756b9` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `46308923475-1:bc4d449c25f61333085cd3cdaa0b5fcda7b98f0ed05de7c101c9d03eabbf83e6` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -27,7 +27,7 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 
 Comparison snapshot: 2026-11-28; intervening runs may be absent.
 - claim-checker: claims_all_checks_passed: 1894 → 1888; claims_mechanical_fail: 76 → 82; claims_mechanical_pass: 1980 → 1974
-- family-rules: saved_texts_scanned: 88828 → 92179
+- family-rules: saved_texts_scanned: 88828 → 88970
 - gessner-cards: one_step_from_ready: 193 → 192; ready_for_human_review: 1395 → 1391
 - lachmann: assessed: 958 → 953; complete_text_confirmed: 831 → 859; confirmed: 778 → 809; identity_confirmed: 867 → 863
 - readiness-tracker: original_replacement_obligations: 850 → 884; quotation_recheck_obligations: 850 → 884; ready_for_human_review: 1395 → 1391; text_step_provisional_working_text: 255 → 284
@@ -66,4 +66,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46298215211)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46308923475)
