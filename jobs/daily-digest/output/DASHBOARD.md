@@ -1,6 +1,6 @@
 # Executive Orders — current research dashboard
 
-Generated 2026-11-30 02:42 EST. Legal cutoff: **2026-10-14** (America/New_York).
+Generated 2026-11-30 03:39 EST. Legal cutoff: **2026-10-14** (America/New_York).
 
 Readiness below is the latest published tracker generation. Exact claim-receipt coverage is reported separately; matching versions alone does not verify every source or policy input.
 
@@ -10,23 +10,23 @@ Readiness below is the latest published tracker generation. Exact claim-receipt 
 |---|---:|---|
 | Numbered series: working identities | 15,003 | Bibliographic inventory; historical census remains incomplete. Every proportion below is of this series |
 | Unnumbered series (catalogued_unnumbered), identified | 1,816 | Counted, individually sourced (census audit 2026-11-12; 1,405 without inferred power-site groups); no defensible estimate of every unnumbered order ever issued; a separate denominator with no readiness count |
-| **Ready for human review, published** | **1,395** | Every applicable tracker step passed or was documented exhausted; independent human verification is separate |
-| Ready with original-supported text | 842 | Tracker's text-evidence tier |
+| **Ready for human review, published** | **1,411** | Every applicable tracker step passed or was documented exhausted; independent human verification is separate |
+| Ready with original-supported text | 858 | Tracker's text-evidence tier |
 | Ready dependent on provisional transcriptions | 551 | Explicit working-text limitations remain |
 | Provisional YES / NO | 405 / 3,396 | Current status register, unique admitted identities |
 | Without a provisional status | 11,202 | Working identities without a recognized YES/NO |
-| Filed claim lines / distinct orders | 2,058 / 1,697 | Includes partial claims and replacement versions; not a completion measure |
-| Superseded or repeated claim lines | 361 | Difference between valid lines and unique orders |
+| Filed claim lines / distinct orders | 2,074 / 1,697 | Includes partial claims and replacement versions; not a completion measure |
+| Superseded or repeated claim lines | 377 | Difference between valid lines and unique orders |
 | Human-certified whole histories, published register | 0 | Separate Stage19 human-review record; never inferred from AI passes |
 
-Tracker generation: **2026-11-30 02:42 EST**; input commit `de0d34bdbbaf36a024bbb01bcd01d9be25306d2a`.
-[Tracker workflow](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46365332357).
+Tracker generation: **2026-11-30 03:39 EST**; input commit `fcfba688b12aba059d07ad26ab1fde50acf3d904`.
+[Tracker workflow](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46376049274).
 
 ## Receipt coverage and freshness
 
 | Measure | Count |
 |---|---:|
-| Current claim lines with an exact checker receipt | 2,058 / 2,058 |
+| Current claim lines with an exact checker receipt | 2,074 / 2,074 |
 | Current claim lines without a matching receipt | 0 |
 | Latest claim per order with a matching checker receipt | 1,697 / 1,697 |
 | Distinct orders whose latest claim lacks a matching receipt | 0 |
@@ -40,7 +40,7 @@ Receipt matching checks canonical claim content hashes. A matching receipt may r
 |---|---:|
 | Original or approved working text | 3,763 / 3,801 |
 | Operative clause inventory | 1,613 / 3,801 |
-| Ending or current legal basis | 1,432 / 3,801 |
+| Ending or current legal basis | 1,448 / 3,801 |
 | Surviving effects | 1,600 / 3,801 |
 | Counterevidence review | 2,899 / 3,801 |
 | Shared cited sources | 212 / 236 |
@@ -63,12 +63,12 @@ File acquisition and machine text do not establish legal conclusions or independ
 
 ## Provenance and interpretation
 
-Dashboard run input commit: `de0d34bdbbaf36a024bbb01bcd01d9be25306d2a`. The JSON records SHA-256 hashes of the exact files read, including outputs regenerated during the same run.
+Dashboard run input commit: `fcfba688b12aba059d07ad26ab1fde50acf3d904`. The JSON records SHA-256 hashes of the exact files read, including outputs regenerated during the same run.
 
 | Input | Published generation | Source |
 |---|---|---|
-| Readiness | 2026-11-30 02:42 EST | [jobs/readiness-tracker/output/SUMMARY.json](../../../jobs/readiness-tracker/output/SUMMARY.json) |
-| Claim checker | 2026-11-30 02:42 EST | [jobs/claim-checker/output/SUMMARY.json](../../../jobs/claim-checker/output/SUMMARY.json) |
+| Readiness | 2026-11-30 03:39 EST | [jobs/readiness-tracker/output/SUMMARY.json](../../../jobs/readiness-tracker/output/SUMMARY.json) |
+| Claim checker | 2026-11-30 03:38 EST | [jobs/claim-checker/output/SUMMARY.json](../../../jobs/claim-checker/output/SUMMARY.json) |
 | ProQuest ingestion | 2026-11-29 15:16 EST | [jobs/pinakes-proquest-ingest/output/SUMMARY.json](../../../jobs/pinakes-proquest-ingest/output/SUMMARY.json) |
 | Web-source custody | 2026-11-25 22:54 EST | [jobs/cotton-capture-custody/output/SUMMARY.json](../../../jobs/cotton-capture-custody/output/SUMMARY.json) |
 

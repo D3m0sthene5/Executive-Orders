@@ -6,11 +6,11 @@ New York date: 2026-11-30. Generated mechanically; all findings remain provision
 
 # Readiness tracker
 
-**Numbered series: ready for human review 1,395 of 15,003 orders (9.3%)**
+**Numbered series: ready for human review 1,411 of 15,003 orders (9.4%)**
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `46365332357-1:7d05726c00bf4232e93bdede75399d0ded1d1b02d676c081221c35b23fb9eb8c` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `46376049274-1:63c76d79631096a7b59e571d8d70257af42f5e8ee77cd32c01e03b37bbdc6dad` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -18,7 +18,7 @@ source or a claim that passes the Stage 19 claim gate, or is recorded as searche
 
 Orders with a provisional YES/NO status: 3,801. The other 11,202 have not been researched yet.
 
-Ready by text evidence: {'original_supported': 842, 'transcription_dependent': 551, 'custody_text_only': 2}. Provisional working texts do not authenticate originals.
+Ready by text evidence: {'original_supported': 858, 'transcription_dependent': 551, 'custody_text_only': 2}. Provisional working texts do not authenticate originals.
 Outstanding original replacement obligations: 847; quotation rechecks: 847. These remain work after readiness.
 
 Text step provisional on a confirmed working text (separate from `done`, never an original; owner ruling 2026-10-31): 252. Confirmations rejected: {'grade_not_a_working_text_grade': 1, 'not_confirmed': 143}.
@@ -26,6 +26,9 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 ## Changes since the previous day
 
 Comparison snapshot: 2026-11-29; intervening runs may be absent.
+- claim-checker: claim_lines_found: 2058 → 2074; claims_all_checks_passed: 1894 → 1910; claims_checked: 2058 → 2074; claims_gate_passed: 1968 → 1984
+- gessner-cards: one_step_from_ready: 193 → 177; ready_for_human_review: 1395 → 1411
+- readiness-tracker: formal_revocation_after_earlier_cessation: 64 → 80; ready_for_human_review: 1395 → 1411
 - source-ladder: attempts_logged: 184 → 178; bytes_downloaded: 96729232 → 96729226; embedded_cite_items: 10 → 9; http_requests: 65 → 52
 
 ## Top shared unlocks
@@ -57,4 +60,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46365332357)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46376049274)
