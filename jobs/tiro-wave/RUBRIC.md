@@ -51,6 +51,14 @@ the owner. A claim that has other sinking defects is still rejected for those.
    D-20261125-board-cover-date governs this case: it allows the clean report cover date, disclosed, when the
    transmittal date line is unreadable. Quote that rule in the note and say whether the letter date line is readable.
 
+## Settled by the owner
+
+- **Board report-time extensions with no printed approval date** (D-20261129-board-extension-note,
+  research/readiness/owner_rulings/2026-11-29-board-report-extensions.md). When the claimed end is fixed by the report's
+  own date, the extension is a disclosed source note and is not a defect. When the claimed end depends on the extended
+  deadline, the claim must be blocked; an end that rests on an unprinted extended deadline is a sinking defect (class
+  `date`, STRUCTURAL).
+
 ## Tagging each rejection
 
 Every object in `defects` carries three tags besides the field and the exact problem:
