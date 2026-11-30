@@ -8,9 +8,9 @@ Thomas Kean, chair of the 9/11 Commission, which found that agencies held the pi
 - **Stop:** record results (`add-finding`), questions for the owner (`add-ask`; cite the id in your notes) and
   owner decisions you received (`add-decision`, `wire`). Routine progress stays in your notes. See `jobs/kean/README.md`.
 
-## Waiting for the owner (10)
+## Waiting for the owner (8)
 
-**A-20261108-lean-main**, **A-20261110-respondendi-standing-rule**, **A-20261110-respondendi-standing-rule-v2**, **A-20261110-ulpian-named-war**, **A-20261111-film709-count**, **A-20261112-generate-verify-comparison**, **A-20261112-lind-repair-12437-11943**, **A-20261113-lind-12753-reconfirm**, **A-20261124-3**, **A-20261124-stateless-gauge**. Full questions: `HANDOFF/KEAN_ASKS.md`.
+**A-20261108-lean-main**, **A-20261110-ulpian-named-war**, **A-20261111-film709-count**, **A-20261112-generate-verify-comparison**, **A-20261112-lind-repair-12437-11943**, **A-20261113-lind-12753-reconfirm**, **A-20261124-3**, **A-20261124-stateless-gauge**. Full questions: `HANDOFF/KEAN_ASKS.md`.
 
 ## Standing owner requirements
 
@@ -18,7 +18,7 @@ Thomas Kean, chair of the 9/11 Commission, which found that agencies held the pi
 - **Coordinate by model tier** (D-20261029-tiered-delegation): Unless a task is small, the strongest available model plans, keeps legal judgment, control adjudication and integration, and delegates bounded tasks with exact inputs and deliverables to cheaper models; deterministic work goes to scripts. Skip delegation when briefing and checking cost about as much as the task. Review rules are unchanged; record each worker's model, tokens and time.
 - **Brave Search API: paid, use only when needed** (D-20261105-brave-paid-search): Owner bought about $29 of Brave Search API credit (about 5,800-7,000 queries) and added the repo secret BRAVE_SEARCH_KEY. A paid engine is asked only when the free engines found nothing worth reading for that step. Caps: 100 paid queries per job run, 2,500 per job lifetime, 5,000 total. Do not raise the caps without asking the owner.
 
-## Owner decisions not yet carried out by the tools (35)
+## Owner decisions not yet carried out by the tools (36)
 
 - **D-20261021-report-deadline** (partly wired): A board order whose only command is to report within a deadline ends on its express revocation (usually EO 12553), not when the board reports; record the report date and standstil… Checked 2026-11-06 (Justinian F3): assemble.py:554 refuses a report deadline as an end; AGENT_PROTOCOL.md:47. No tool r…
 - **D-20261021-strike-and-insert** (not wired): A clause amended by striking and inserting words continues, amended, until the parent order ends; record the text before and after. 43 clauses in 26 committed claims that treat am… Checked 2026-11-06 (Justinian F3): no code or instruction; claim_gate/checker validate later_events structure only, wit…
@@ -55,17 +55,18 @@ Thomas Kean, chair of the 9/11 Commission, which found that agencies held the pi
 - **D-20261125-cfr-newer-copy** (not wired): Owner, 2026-11-25: a newer held GovInfo CFR copy may be the current-law source when the cited copy is hash-only, edition disclosed.
 - **D-20261125-custody-text-only** (not wired): Owner, 2026-11-25: held text without original bytes may support a claim if quotes match; tier custody_text_only, disclosed; hash-only still blocks.
 - **D-20261125-plo-table-no-status** (not wired): Owner, 2026-11-25 (Domat item 3 only): a provisional NO status may rest on a BLM PLO table row, disclosed.
+- **D-20261129-board-extension-note** (not wired): Owner 2026-11-29: an unprinted extension is a disclosed note if the report date fixes the end; it blocks if the end rests on the deadline. producers and reviewers, via RUBRIC.md
 - Not yet checked against the tools: D-20261106-encyclopedie-budget, D-20261106-encyclopedie-installs, D-20261106-encyclopedie-ocr-reference, D-20261106-encyclopedie-thesis-measure, D-20261124-1.
 
 <!-- kean:drift -->
 <!-- /kean:drift -->
-## Newest results (6 of 422; `search` finds the rest)
+## Newest results (6 of 423; `search` finds the rest)
 
+- 2026-11-30 F-20261130-eastman-stage0 **worked**: Eastman stage 0: 30 NMB emergency-board one_step_away orders with held report PDFs, Tiro tool, source_supplem… Lesson: Tiro route works at this scale; never run two batches touching the same order at once; propose stage 1 on the remaining board orders
 - 2026-11-25 F-20261125-stateless-gauge **stopped at gate**: The paired stateless gauge (research/stateless-calls-2026-11-24, gauge_stateless.py) on the owner's PC: 55 Pa… Lesson: Stateless calls cut cost per attempted order by about half but not per filed claim: the upheld rate (0.34) and submit rate (0.21) dominate, and reviewers, not producers, are most of the cost. The pro…
 - 2026-11-25 F-20261125-staleness-churn **analysis**: Baldus waves: ~25 packet re-preparations and ~10 producer restarts after packets went stale Lesson: Pins should follow evidence; scoped ruling pins and receipt pruning wired (D-20261125-scoped-ruling-pins). BATCH.md pin still global: merge kit-instruction changes only between waves.
 - 2026-11-25 F-20261125-sparse-checkout-defect **failed**: Coordinator ran the claim kit on a sparse checkout without jobs/selden-fr-*, ptolemy-custody, astra-source-re… Lesson: Never prepare from a trimmed checkout. Safe exclusions: ProQuest folders, jobs/_attempts, other waves' PACKET.json, views, READ.md, LOOKUPS and page images.
 - 2026-11-25 F-20261125-review-calibration **analysis**: Two blind Opus arms with three-year date-shift controls, Baldus y11-y21 and m01-m03 Lesson: Shared rubric, harder plant kinds and a fix-and-recheck route in jobs/tiro-wave; run Geddes pre-review checks before review
 - 2026-11-25 F-20261125-pin-text-hash-zero **failed**: Pinned text_sha256 after the fact in source-ladder (1,095), fr-originals (6,497) and clause-drafts (9,796) re… Lesson: Before pinning, check the blocked orders' actual dispatch reasons; the remaining lever is a record for fr-originals/data/full_run/texts.
-- 2026-11-25 F-20261125-photius-peiresc-s0 **worked**: Stage 0 (Augur PASS, owner review D-20261125-peiresc-page-check) of the Photius page check on the 17 Peiresc… Lesson: Federal Register-era replicas are page runs that start with the tail of the preceding order: the reader credited EO 7756's FDR signature and date to EO 7757, and read 11030's first-page dateline that…
 
-Register: 113 owner decisions, 67 answered questions, 422 results; 16 older reports not yet summarized (`jobs/kean/register/legacy_reports.txt`).
+Register: 115 owner decisions, 69 answered questions, 423 results; 16 older reports not yet summarized (`jobs/kean/register/legacy_reports.txt`).
