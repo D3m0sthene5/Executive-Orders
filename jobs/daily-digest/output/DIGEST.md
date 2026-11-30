@@ -10,7 +10,7 @@ New York date: 2026-11-30. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `46376049274-1:63c76d79631096a7b59e571d8d70257af42f5e8ee77cd32c01e03b37bbdc6dad` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `46442176835-1:7f938041701981fdddf306649cf5d2d0760358e1756382cd2eb483c134c01af6` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -27,7 +27,9 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 
 Comparison snapshot: 2026-11-29; intervening runs may be absent.
 - claim-checker: claim_lines_found: 2058 → 2074; claims_all_checks_passed: 1894 → 1910; claims_checked: 2058 → 2074; claims_gate_passed: 1968 → 1984
+- cotton-capture-custody: not_web_sources: 1536 → 1551; wanted_hashes: 2296 → 2311
 - gessner-cards: one_step_from_ready: 193 → 177; ready_for_human_review: 1395 → 1411
+- kean: decisions: 113 → 115; findings: 422 → 423; open_owner_questions: 10 → 8
 - readiness-tracker: formal_revocation_after_earlier_cessation: 64 → 80; ready_for_human_review: 1395 → 1411
 - source-ladder: attempts_logged: 184 → 178; bytes_downloaded: 96729232 → 96729226; embedded_cite_items: 10 → 9; http_requests: 65 → 52
 
@@ -60,4 +62,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46376049274)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46442176835)
