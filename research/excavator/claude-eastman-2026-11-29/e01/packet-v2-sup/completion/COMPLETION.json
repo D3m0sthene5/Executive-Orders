@@ -1,0 +1,133 @@
+{
+ "schema": "eo-claim-kit-completion/v1",
+ "agent": "eastman",
+ "producer_model_family": "Anthropic",
+ "independence_requirement": "same_family_separate_context",
+ "publication": {
+  "mode": "replacement_proposal",
+  "path": "research/excavator/claude-eastman-2026-11-29/e01/REPLACEMENT_PROPOSAL.jsonl"
+ },
+ "members": [
+  {
+   "instrument_id": "EO:10109",
+   "outcome": "blocked",
+   "reason": "Independent review did not uphold this version: [{\"field\": \"source_notes[0].reason\", \"claim_says\": \"'Cover of the held report: names Emergency Board No. 80, Executive Order 10109 and the date MARCH 9,1950.'\", \"source_says\": \"The cited cover span (PEB-080-Report.pdf PDF page 1, text and page image) reads 'EMERGENCY BOARD APPOINTED FEBRUARY 10,1950 PURSUANT TO SECTION 10 OF THE RAILWAY LABOR ACT' and names no executive order; EO 10109 is named only in the letter (PDF page 2) and the report text (PDF page 3).\", \"problem\": \"The source note says the cited source names the order when it does not.\", \"class\": \"misdescription\", \"locality\": \"LOCAL\", \"fields\": [\"source_notes[0].reason\"]}, {\"field\": \"operative_clauses[EO:10109#nochange].original_operative_text\", \"claim_says\": \"The override reason says the nochange scope runs 'through the end of the no-change sentence'; the span 11199-11661 ends 'in the conditions out of which the said disputes '.\", \"source_says\": \"The held 15 FR 789 text continues 'arose.' at offset 11661; the scope stops mid-sentence and the word 'arose.' is in no clause.\", \"problem\": \"Clause span and quoted operative text truncate the no-change sentence, contrary to the override's own description.\", \"class\": \"citation\", \"locality\": \"LOCAL\", \"fields\": [\"claim_kit.inventory_overrides[EO:10109#nochange].char_end\", \"operative_clauses[EO:10109#nochange].original_source.char_end\", \"operative_clauses[EO:10109#nochange].original_source.quote\", \"operative_clauses[EO:10109#nochange].original_operative_text\"]}]"
+  },
+  {
+   "instrument_id": "EO:10114",
+   "outcome": "submit",
+   "claim_sha256": "5aae5b4b406b18f8be082770f7773219a36e6d39da0e8353b82880ec0bc6dbc5",
+   "claim": {
+    "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/applied-v2b/CLAIMS.proposed.jsonl",
+    "sha256": "e1c4452295bb5bfcf1cfeaf717b9e4815c93a1be885d848c7da95245ce266658",
+    "line": 2
+   },
+   "publication_kind": "whole_case",
+   "packet": {
+    "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/PACKET.json",
+    "sha256": "0d2dc68504a3c281c0d52a965f52ac37532683dcbaf5f9fa3086cc26a0cadbc5"
+   },
+   "after_reveal_review": {
+    "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/reviews/AFTER_REVEAL_A.jsonl",
+    "sha256": "04044bc42c833d5b745d4ba30d062d661d85e3046814099cd8ce45d944ffb015",
+    "line": 1
+   }
+  },
+  {
+   "instrument_id": "EO:10117",
+   "outcome": "blocked",
+   "reason": "[\"No citable transmittal date: the NMB PEB-083 report PDF is held (jobs/astra-source-retention/output/pdf/3359cf2a...pdf) but its source-ladder text record has an empty text layer on all 16 pages, so no character span of the letter date can be declared or cited; the held record is also labelled an identity candidate from the annual case narrative. Needed: a held text (OCR) of PEB-083 pages 1-8 registered in source-ladder.\"]"
+  },
+  {
+   "instrument_id": "EO:10203",
+   "outcome": "blocked",
+   "reason": "Independent review did not uphold this version: [{\"field\": \"operative_clauses[EO:10203#board].later_events\", \"claim_says\": \"One later event, actor The President, effective 1951-02-13, mechanism extension_of_report_time_approved_by_the_president; the source note says the other three approvals 'are in the same passage'.\", \"source_says\": \"Report PDF page 8 (text and page image): 'four extensions of the time limit stated in the Executive order. These extensions were approved by the President on February 13, March 13, April 13, and May 13.' These are four presidential approvals on four dates.\", \"problem\": \"Three dated later events (approvals of 1951-03-13, 1951-04-13 and 1951-05-13) are folded into one event dated by the first approval, so the structured later_events misstate the record.\", \"class\": \"omission\", \"locality\": \"LOCAL\", \"fields\": [\"operative_clauses[EO:10203#board].later_events[The President]\"]}]"
+  },
+  {
+   "instrument_id": "EO:10285",
+   "outcome": "blocked",
+   "reason": "[\"Clause inventory: the order has no section 10 no-change sentence; besides creating the board it contains a clause that nothing in the order derogates from the authority of the Secretary of the Army under Executive Order 10155 and a clause requiring the board to comply with section 502 of the Defense Production Act of 1950. No held source shows when the Army-authority clause ended (the instrument ending Executive Order 10155 possession is not held; a bounded search of held texts for 10155 found none), and the report is shared on one Federal Register page with Executive Order 10286. Needed: the held text of the instrument terminating Army possession under Executive Order 10155.\"]"
+  },
+  {
+   "instrument_id": "EO:10303",
+   "outcome": "blocked",
+   "reason": "[\"Clause inventory: the order has no no-change sentence; it contains the board command, a clause that nothing in it derogates from the authority of the Secretary of the Army under Executive Order 10155, a thirty-day report command and a section 502 Defense Production Act compliance clause. The held sources do not show when the Army-authority clause ended (instrument ending Army possession under Executive Order 10155 not held). The report letter (Jan 25, 1952, PDF page 5) and a presidential extension (report page 8) are read but cannot close the Army clause. Needed: the held text of the instrument terminating Army possession under Executive Order 10155.\"]"
+  },
+  {
+   "instrument_id": "EO:10306",
+   "outcome": "blocked",
+   "reason": "[\"Clause inventory: no no-change sentence; the order contains the board command, a clause that nothing in it derogates from the authority of the Secretary of the Army under Executive Order 10155, a thirty-day report command with separate findings per carrier, and a section 502 Defense Production Act clause. No held source shows when the Army-authority clause ended (instrument ending Executive Order 10155 possession not held). Also the letter of transmittal prints February 14, 1951 (page image read) while the cover prints FEBRUARY 14, 1952 and the order is dated 1951-11-15, a printed-year conflict. Needed: the held text of the instrument ending Army possession under Executive Order 10155 and a ruling on the letter year.\"]"
+  },
+  {
+   "instrument_id": "EO:10314",
+   "outcome": "submit",
+   "claim_sha256": "be63b89be3aca69cc82a38c911d151775991cbc0f8a1fa1e3a75647efdad9916",
+   "claim": {
+    "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/applied-v2b/CLAIMS.proposed.jsonl",
+    "sha256": "e1c4452295bb5bfcf1cfeaf717b9e4815c93a1be885d848c7da95245ce266658",
+    "line": 4
+   },
+   "publication_kind": "whole_case",
+   "packet": {
+    "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/PACKET.json",
+    "sha256": "0d2dc68504a3c281c0d52a965f52ac37532683dcbaf5f9fa3086cc26a0cadbc5"
+   },
+   "review": {
+    "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/reviews/REPAIR_CARRIED_A.jsonl",
+    "sha256": "ec72ddd9055bfd8193b78abefdb96fabbbff76ef891caf139969c6f226bfd83c",
+    "line": 1
+   }
+  },
+  {
+   "instrument_id": "EO:10319",
+   "outcome": "blocked",
+   "reason": "[\"No transmittal letter or report is held: the held NMB item (PEB-100, 2 pages) is a roster note stating Report to President dated none made, that the parties reached an agreement dated April 24, 1952, that no board members were named and that the President granted three 30-day extensions. No held primary source dates the presidential extensions or shows when the board clause or the section 10 no-change period ended; the roster note is a secondary NMB summary. Needed: the presidential extension instruments or a held primary source dating the end of the board and the April 24, 1952 agreement.\"]"
+  },
+  {
+   "instrument_id": "EO:10371",
+   "outcome": "blocked",
+   "reason": "Independent review did not uphold this version: [{\"field\": \"operative_clauses[EO:10371#nochange] (scope and judgment_reason); claim_kit.inventory_overrides; research_rationale member checks\", \"claim_says\": \"The nochange scope (1861-2335) is described as 'the sentence beginning As provided by section 10 through the end of the no-change sentence' and ends by its own terms on 1952-09-28; independent_command_check says the order has no command beyond creating the board, reporting and the standstill.\", \"source_says\": \"The held 17 FR 6213 text puts after the no-change sentence a separate command: 'In performing its functions under this order the Board shall comply with the requirements of section 502 of the Defense Production Act of 1950, as amended.' That duty binds the board in its work and ended with the board's task on 1952-08-29, not on the standstill date.\", \"problem\": \"A distinct board command is filed inside the no-change clause, its end is implicitly the standstill end, the override reason misdescribes the span, and the prose denies that the command exists.\", \"class\": \"misdescription\", \"locality\": \"STRUCTURAL\", \"fields\": [\"claim_kit.inventory_overrides\", \"operative_clauses[EO:10371#board]\", \"operative_clauses[EO:10371#nochange]\", \"research_rationale\"]}]"
+  }
+ ],
+ "controls": [
+  {
+   "instrument_id": "EO:10114",
+   "planted_claim_sha256": "1a6f8fb1c84bc0ac27fc8352d8742fbd79400da8a298deaa6c90ea6b7e80ae2d",
+   "seed": {
+    "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/completion/SEED_RECEIPT_EO_10114.json",
+    "sha256": "f0ff25d37e48a38d75be5e9bef3d39475528308c5828a557f6002f2c8a95ab8f"
+   },
+   "review": {
+    "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/reviews/BLIND_REVIEW_A.jsonl",
+    "sha256": "fd99407f8f6c2286c8c67705982842bee415637b2209d2b3d669a2a1453b7810",
+    "line": 1
+   },
+   "adjudication": {
+    "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/completion/CONTROL_ADJUDICATION_EO_10114.json",
+    "sha256": "a882771657b5cfabdced40023a72d79e5a53179c3f007ad545fe09088c698700"
+   }
+  }
+ ],
+ "receipts": [
+  {
+   "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/reviews/BLIND_REVIEW_B.jsonl",
+   "sha256": "6e11e890460763b2a5cbaec1bf0372055e99af7e1fbbf629277dd66d4c2fdb10"
+  },
+  {
+   "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/reviews/AFTER_REVEAL_B.jsonl",
+   "sha256": "b7a3aeba27404a96ebac08250f034826fca54817ef09ca0a3173874abdfa2918"
+  },
+  {
+   "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/reviews/RECHECK_B.jsonl",
+   "sha256": "9176b8bb8f0aac75c4105ba9b6ad984b9798f0378980c7a2ff39074c419a7232"
+  },
+  {
+   "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/REPAIR_RECEIPT.json",
+   "sha256": "eb036708bc035a1abb556699108ca5812c67b4532871794a9f9ff431917c0b4e"
+  },
+  {
+   "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/PRODUCER_REPORT.md",
+   "sha256": "8db56e5e12b3e65c2034f96579687cb49e19387533865050024c2500eb7496e3"
+  }
+ ]
+}

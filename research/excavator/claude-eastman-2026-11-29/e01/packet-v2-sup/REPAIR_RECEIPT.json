@@ -1,0 +1,143 @@
+{
+ "schema": "tiro-repair-receipt/v1",
+ "rule": "Owner 2026-11-25 (AskUserQuestion, answer \"Yes\"): when a reviewer rejects a claim for a specific local defect, the producer may fix only that defect and the rejecting reviewer re-checks only that point, with the other reviewer's uphold carried over if nothing else in the claim changed; a claim whose fix touches anything beyond the flagged point still needs both reviewers again.",
+ "batch": "e01",
+ "wave": "eastman-2026-11-29",
+ "packet": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup",
+ "adjudicator": "claude-coordinator-eastman-2026-11-29",
+ "reviewed_applied": "applied-v1",
+ "repaired_applied": "applied-v2b",
+ "reviewed_claims": {
+  "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/applied-v1/CLAIMS.proposed.jsonl",
+  "sha256": "1eff59a95e55cbeaeb9ee8ea82b29692d7143bf45a5c9d142b0e864d7212f4f7"
+ },
+ "repaired_claims": {
+  "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/applied-v2b/CLAIMS.proposed.jsonl",
+  "sha256": "e1c4452295bb5bfcf1cfeaf717b9e4815c93a1be885d848c7da95245ce266658"
+ },
+ "plan_sha256": "48b37041bc941dbce366783b4dd08d17557101d4f64754e9faae1dce88974468",
+ "key_sha256": "dce45b02726386499c761778a176c5bafe3f22ac9795545b8ca6d7ae56b81674",
+ "field_map": {
+  "page_label": {
+   "leaf": [
+    "char_end",
+    "char_start",
+    "evidence_id",
+    "location_confidence",
+    "location_verified",
+    "page_or_item",
+    "requires_page_check"
+   ],
+   "subtree": [],
+   "derived": []
+  },
+  "date": {
+   "leaf": [
+    "checked_through",
+    "date",
+    "date_kind",
+    "earliest",
+    "effective_date",
+    "judgment_reason",
+    "latest",
+    "legal_basis",
+    "mechanism_note",
+    "reason",
+    "research_rationale"
+   ],
+   "subtree": [],
+   "derived": []
+  },
+  "misdescription": {
+   "leaf": [
+    "actor",
+    "first_cause",
+    "judgment_reason",
+    "legal_basis",
+    "mechanism",
+    "mechanism_note",
+    "reason",
+    "research_rationale",
+    "state_at_cutoff"
+   ],
+   "subtree": [
+    "current_predicate",
+    "first_end"
+   ],
+   "derived": []
+  },
+  "omission": {
+   "leaf": [
+    "judgment_reason",
+    "legal_basis",
+    "mechanism_note",
+    "reason",
+    "research_rationale"
+   ],
+   "subtree": [
+    "later_events"
+   ],
+   "derived": [
+    "fr_fulltext_captures"
+   ]
+  },
+  "citation": {
+   "leaf": [
+    "judgment_reason",
+    "legal_basis",
+    "mechanism_note",
+    "reason",
+    "research_rationale"
+   ],
+   "subtree": [
+    "source"
+   ],
+   "derived": [
+    "fr_fulltext_captures"
+   ]
+  }
+ },
+ "repairs": [
+  {
+   "instrument_id": "EO:10314",
+   "old_claim_sha256": "daf3083f5ba4bd8e24d8bf5e8a7d80b0262a29a05e746387cc0c463627d29678",
+   "new_claim_sha256": "be63b89be3aca69cc82a38c911d151775991cbc0f8a1fa1e3a75647efdad9916",
+   "rejecting_arm": "B",
+   "carried_arm": "A",
+   "changed_paths": [
+    "operative_clauses[EO:10314#board].judgment_reason",
+    "research_rationale"
+   ],
+   "defects": [
+    {
+     "field": "research_rationale (Member checks: independent_command_check)",
+     "claim_says": "The order contains no compensation, delegation, amendment or other command beyond creating the board, reporting, and the section 10 standstill sentence.",
+     "source_says": "16 FR 12709 (EO_10314.txt, inside the board scope chars 583-1996) prints a further command: 'In performing its functions under this order the board shall comply with the requirements of section 502 of the Defense Production Act of 1950, as amended.' The board clause's judgment_reason and the inventory description in research_rationale also omit this duty. Because the sentence lies inside the board scope and governs only the board's performance, the board end (1952-02-16) is unaffected; only the prose misstates the order.",
+     "problem": "Prose misstates the order's operative content (denies a command the held text contains).",
+     "class": "misdescription",
+     "locality": "LOCAL",
+     "fields": [
+      "research_rationale",
+      "operative_clauses[EO:10314#board].judgment_reason"
+     ],
+     "anchors": [
+      "operative_clauses[EO:10314#board]",
+      "research_rationale"
+     ],
+     "status": "repairable"
+    }
+   ]
+  }
+ ],
+ "refused": [],
+ "unchanged": [],
+ "carried_files": {
+  "REPAIR_CARRIED_A": {
+   "path": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/reviews/REPAIR_CARRIED_A.jsonl",
+   "sha256": "ec72ddd9055bfd8193b78abefdb96fabbbff76ef891caf139969c6f226bfd83c"
+  }
+ },
+ "recheck_files": {
+  "B": "research/excavator/claude-eastman-2026-11-29/e01/packet-v2-sup/reviews/RECHECK_B.jsonl"
+ }
+}
