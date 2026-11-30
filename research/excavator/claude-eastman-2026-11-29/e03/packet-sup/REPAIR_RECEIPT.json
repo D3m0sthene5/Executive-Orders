@@ -1,0 +1,194 @@
+{
+ "schema": "tiro-repair-receipt/v1",
+ "rule": "Owner 2026-11-25 (AskUserQuestion, answer \"Yes\"): when a reviewer rejects a claim for a specific local defect, the producer may fix only that defect and the rejecting reviewer re-checks only that point, with the other reviewer's uphold carried over if nothing else in the claim changed; a claim whose fix touches anything beyond the flagged point still needs both reviewers again.",
+ "batch": "e03",
+ "wave": "eastman-2026-11-29",
+ "packet": "research/excavator/claude-eastman-2026-11-29/e03/packet-sup",
+ "adjudicator": "claude-coordinator-eastman-2026-11-29",
+ "reviewed_applied": "applied-v1",
+ "repaired_applied": "applied-v2",
+ "reviewed_claims": {
+  "path": "research/excavator/claude-eastman-2026-11-29/e03/packet-sup/applied-v1/CLAIMS.proposed.jsonl",
+  "sha256": "fc071d8dde9f88cf86b8d10d9bce6a2d67c86416fe8ee3f122fbdcf7eb4b471f"
+ },
+ "repaired_claims": {
+  "path": "research/excavator/claude-eastman-2026-11-29/e03/packet-sup/applied-v2/CLAIMS.proposed.jsonl",
+  "sha256": "3b899bd99963d0573cfc4df5dda2663c0bf491480b47c029f5cfaf25c22f0b65"
+ },
+ "plan_sha256": "cf52d920ddb82507fe8f26f8eef566559b38b6b3ca5709a53c62a30ba9511148",
+ "key_sha256": "38c865290e6314ca916d6f9e660b50fe2b63cd52ba2e9a51b7f1e62ba8e8a479",
+ "field_map": {
+  "page_label": {
+   "leaf": [
+    "char_end",
+    "char_start",
+    "evidence_id",
+    "location_confidence",
+    "location_verified",
+    "page_or_item",
+    "requires_page_check"
+   ],
+   "subtree": [],
+   "derived": []
+  },
+  "date": {
+   "leaf": [
+    "checked_through",
+    "date",
+    "date_kind",
+    "earliest",
+    "effective_date",
+    "judgment_reason",
+    "latest",
+    "legal_basis",
+    "mechanism_note",
+    "reason",
+    "research_rationale"
+   ],
+   "subtree": [],
+   "derived": []
+  },
+  "misdescription": {
+   "leaf": [
+    "actor",
+    "first_cause",
+    "judgment_reason",
+    "legal_basis",
+    "mechanism",
+    "mechanism_note",
+    "reason",
+    "research_rationale",
+    "state_at_cutoff"
+   ],
+   "subtree": [
+    "current_predicate",
+    "first_end"
+   ],
+   "derived": []
+  },
+  "omission": {
+   "leaf": [
+    "judgment_reason",
+    "legal_basis",
+    "mechanism_note",
+    "reason",
+    "research_rationale"
+   ],
+   "subtree": [
+    "later_events"
+   ],
+   "derived": [
+    "fr_fulltext_captures"
+   ]
+  },
+  "citation": {
+   "leaf": [
+    "judgment_reason",
+    "legal_basis",
+    "mechanism_note",
+    "reason",
+    "research_rationale"
+   ],
+   "subtree": [
+    "source"
+   ],
+   "derived": [
+    "fr_fulltext_captures"
+   ]
+  }
+ },
+ "repairs": [
+  {
+   "instrument_id": "EO:10963",
+   "old_claim_sha256": "a6b4e93c54b03ad83ddc6767cb63e77dc0d1d6c44d0b118c1bd7616d7da36507",
+   "new_claim_sha256": "c5f57c65bf27cf61468a71cb408c276fac7c3819df251233fa7eadfbdb2755e5",
+   "rejecting_arm": "A",
+   "carried_arm": "B",
+   "changed_paths": [
+    "operative_clauses[EO:10963#standstill].judgment_reason"
+   ],
+   "defects": [
+    {
+     "field": "operative_clauses[EO:10963#standstill].judgment_reason",
+     "claim_says": "the sentence runs 'for thirty days after the board has made its report to the President' (and 'for 30 days' in this order's wording)",
+     "source_says": "The order's held text (the cited original_source span) says 'for thirty days after the board has made its report to the President'; the words 'for 30 days' do not occur anywhere in this order. The parenthetical presents in quotation marks a wording the order does not contain.",
+     "problem": "Quoted wording attributed to the order does not match the cited bytes.",
+     "class": "citation",
+     "locality": "LOCAL",
+     "fields": [
+      "operative_clauses[EO:10963#standstill].judgment_reason"
+     ],
+     "anchors": [
+      "operative_clauses[EO:10963#standstill]"
+     ],
+     "status": "repairable"
+    }
+   ]
+  },
+  {
+   "instrument_id": "EO:11042",
+   "old_claim_sha256": "178f8d77316fa592127d66dda76bcb143f9be095c118af94c472ed15792902e9",
+   "new_claim_sha256": "ca83a2280d33b6a8369a02fa64b326ad549179748c5ceb3f1f5675be6c2d7cc4",
+   "rejecting_arm": "A",
+   "carried_arm": "B",
+   "changed_paths": [
+    "operative_clauses[EO:11042#standstill].judgment_reason"
+   ],
+   "defects": [
+    {
+     "field": "operative_clauses[EO:11042#standstill].judgment_reason",
+     "claim_says": "the sentence runs 'for thirty days after the board has made its report to the President' (and 'for 30 days' in this order's wording)",
+     "source_says": "The order's held text (the cited original_source span) says 'for thirty days after the board has made its report to the President'; the words 'for 30 days' do not occur anywhere in this order. The parenthetical presents in quotation marks a wording the order does not contain.",
+     "problem": "Quoted wording attributed to the order does not match the cited bytes.",
+     "class": "citation",
+     "locality": "LOCAL",
+     "fields": [
+      "operative_clauses[EO:11042#standstill].judgment_reason"
+     ],
+     "anchors": [
+      "operative_clauses[EO:11042#standstill]"
+     ],
+     "status": "repairable"
+    }
+   ]
+  },
+  {
+   "instrument_id": "EO:11115",
+   "old_claim_sha256": "369e173b9144b026d9ade4efd029ffc0a9e19dcb4715764b01aeab1146aedaef",
+   "new_claim_sha256": "8baef22a96985997734f159f69cbb81297043c4176082927ae4b4fcab0041d7a",
+   "rejecting_arm": "A",
+   "carried_arm": "B",
+   "changed_paths": [
+    "operative_clauses[EO:11115#standstill].judgment_reason"
+   ],
+   "defects": [
+    {
+     "field": "operative_clauses[EO:11115#standstill].judgment_reason",
+     "claim_says": "the sentence runs 'for thirty days after the board has made its report to the President' (and 'for 30 days' in this order's wording)",
+     "source_says": "The order's held text (the cited original_source span) says 'for thirty days after the board has made its report to the President'; the words 'for 30 days' do not occur anywhere in this order. The parenthetical presents in quotation marks a wording the order does not contain.",
+     "problem": "Quoted wording attributed to the order does not match the cited bytes.",
+     "class": "citation",
+     "locality": "LOCAL",
+     "fields": [
+      "operative_clauses[EO:11115#standstill].judgment_reason"
+     ],
+     "anchors": [
+      "operative_clauses[EO:11115#standstill]"
+     ],
+     "status": "repairable"
+    }
+   ]
+  }
+ ],
+ "refused": [],
+ "unchanged": [],
+ "carried_files": {
+  "REPAIR_CARRIED_B": {
+   "path": "research/excavator/claude-eastman-2026-11-29/e03/packet-sup/reviews/REPAIR_CARRIED_B.jsonl",
+   "sha256": "01b7a278c5a03eff9d2a3d163cfb4e8929d628b86f9afec310dda90c35265e78"
+  }
+ },
+ "recheck_files": {
+  "A": "research/excavator/claude-eastman-2026-11-29/e03/packet-sup/reviews/RECHECK_A.jsonl"
+ }
+}

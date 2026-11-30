@@ -1,0 +1,81 @@
+{
+  "attempted": 5,
+  "claims_published": 0,
+  "concurrent_disjoint_claim_files": [],
+  "controls": [
+    {
+      "caught": true,
+      "instrument_id": "EO:11121",
+      "planted_claim_sha256": "a5ed8b058a95bf7c0aaf1af63cb26c5b65cd37346e899cd6dabac5fb9f704617",
+      "scoring": "strict"
+    }
+  ],
+  "counts": {
+    "blocked": 2,
+    "eligible": 3
+  },
+  "eligible": [
+    "EO:10109",
+    "EO:10203",
+    "EO:11121"
+  ],
+  "eligible_per_attempt": 0.6,
+  "exceptions": 0,
+  "finished_utc": "2026-11-30T06:39:45.602746+00:00",
+  "independent_human_certifications": 0,
+  "model_cost": null,
+  "model_tokens": null,
+  "outcomes": [
+    {
+      "after_reveal": false,
+      "claim_sha256": "f9a278beefef1be39ca5b0c33b7d4123de5883741ef616af7f791fa3888a36b1",
+      "gate_errors": [],
+      "instrument_id": "EO:10109",
+      "outcome": "eligible",
+      "publication_kind": "whole_case",
+      "source_review_upheld": true
+    },
+    {
+      "after_reveal": false,
+      "claim_sha256": "39a09f7230390b5371169127bdb70bdaa266b98036fbb095aa461d76ca48f14a",
+      "gate_errors": [],
+      "instrument_id": "EO:10203",
+      "outcome": "eligible",
+      "publication_kind": "whole_case",
+      "source_review_upheld": true
+    },
+    {
+      "claim_sha256": null,
+      "instrument_id": "EO:10406",
+      "outcome": "blocked",
+      "reason": "Second independent blind reviewer (arm B) did not uphold this exact version: [{\"field\": \"operative_clauses[EO:10406#standstill].first_end.actor\", \"claim_says\": \"Emergency Board No. 103\", \"source_says\": \"names the Emergency Board as the actor that ended the no-change sentence on 1953-02-01. The clause ended by the order's own terms at the end of the thirtieth day after the report; the claim itself says the Board's task ended on 1953-01-02, and no held source shows the Board acting on 1953-02-01. The actor of an own-terms expiry is the order (EO:10406), as the other own-terms ends in this batch and the Olney route for these orders record it. The actor is derived from the supplement declaration (SUPPLEMENT:LET10406, actor_id the Board); a fix needs a declaration of the same span with actor EO:10406, which the packet does not hold, so it is not a field-only edit.\", \"problem\": \"wrong actor for an own-terms expiry\", \"class\": \"misdescription\", \"locality\": \"STRUCTURAL\", \"fields\": [\"operative_clauses[EO:10406#standstill].first_end.actor\", \"operative_clauses[EO:10406#standstill].first_end.source\"]}, {\"field\": \"whole_order_end.actor\", \"claim_says\": \"Emergency Board No. 103 (mechanism expiration_by_own_terms_thirty_days_after_report, 1953-02-01)\", \"source_says\": \"The whole-order end is the no-change sentence's own-terms expiry; the Board did not act on 1953-02-01 (same defect as the standstill clause).\", \"problem\": \"wrong actor\", \"class\": \"misdescription\", \"locality\": \"STRUCTURAL\", \"fields\": [\"whole_order_end.actor\", \"whole_order_end.source\"]}]"
+    },
+    {
+      "claim_sha256": null,
+      "instrument_id": "EO:10750",
+      "outcome": "blocked",
+      "reason": "Second independent blind reviewer (arm B) did not uphold this exact version: [{\"field\": \"operative_clauses[EO:10750#standstill].first_end.actor\", \"claim_says\": \"Emergency Board No. 121\", \"source_says\": \"names the Emergency Board as the actor that ended the no-change sentence on 1958-08-20. The clause ended by the order's own terms at the end of the thirtieth day after the report; the claim itself says the Board's task ended on 1958-07-21, and no held source shows the Board acting on 1958-08-20. The actor of an own-terms expiry is the order (EO:10750), as the other own-terms ends in this batch and the Olney route for these orders record it. The actor is derived from the supplement declaration (SUPPLEMENT:LET10750, actor_id the Board); a fix needs a declaration of the same span with actor EO:10750, which the packet does not hold, so it is not a field-only edit.\", \"problem\": \"wrong actor for an own-terms expiry\", \"class\": \"misdescription\", \"locality\": \"STRUCTURAL\", \"fields\": [\"operative_clauses[EO:10750#standstill].first_end.actor\", \"operative_clauses[EO:10750#standstill].first_end.source\"]}, {\"field\": \"whole_order_end.actor\", \"claim_says\": \"Emergency Board No. 121 (mechanism expiration_by_own_terms_thirty_days_after_report, 1958-08-20)\", \"source_says\": \"The whole-order end is the no-change sentence's own-terms expiry; the Board did not act on 1958-08-20.\", \"problem\": \"wrong actor\", \"class\": \"misdescription\", \"locality\": \"STRUCTURAL\", \"fields\": [\"whole_order_end.actor\", \"whole_order_end.source\"]}]"
+    },
+    {
+      "after_reveal": true,
+      "claim_sha256": "4456a0b66ce83965ae6d67bd6397e137c573f46dfd34ff0d7faff05796d25926",
+      "gate_errors": [],
+      "instrument_id": "EO:11121",
+      "outcome": "eligible",
+      "publication_kind": "whole_case",
+      "source_review_upheld": true
+    }
+  ],
+  "packet_loads": {
+    "research/excavator/claude-eastman-2026-11-29/f01/packet-sup": 2
+  },
+  "plants_caught": 1,
+  "plants_placed": 1,
+  "schema": "eo-claim-kit-completion/v1",
+  "source_review_upheld": 3,
+  "stale_publication_locks_removed": [],
+  "started_utc": "2026-11-30T06:38:40.903599+00:00",
+  "submitted": 3,
+  "usage_note": "Completion is deterministic. Agent/research token and cost telemetry is not supplied.",
+  "wall_seconds": 64.69916995499989
+}

@@ -1,3 +1,30 @@
+## 2026-11-30 ET, early morning (Claude: owner decisions; Eastman stage 0)
+
+**Owner decisions recorded on 2026-11-29** (PRs #349 and #350):
+- Respondendi v2 is approved (D-20261129-respondendi-v2). Nothing adopts until a model family other than Claude's, or the owner, does the audits the rule requires.
+- New board rule (D-20261129-board-extension-note): a report-time extension with no printed approval date is a disclosed note when the report's own date fixes the end, and blocks the claim when the end depends on the extended deadline.
+- The owner signed Eastman stage 0 with a $300 cap.
+- Bentham's rates now pool the Baldus waves: correction rate 0.604, all-orders rate 0.420.
+
+**Eastman stage 0** (research/excavator/claude-eastman-2026-11-29/) was the first live run of jobs/tiro-wave. It took 30 railway emergency-board orders from production.one_step_away, each with its cited report PDF held. 16 corrections were adopted against a triage forecast of 5-12:
+- e01: 2 adopted
+- e02: 4 adopted
+- e03: 7 adopted
+- f01 (a fix batch for orders both arms had rejected on local defects): 3 adopted
+
+All 4 planted controls (3 kinds) were caught by both arms. The repair route converted 4 one-arm rejections. The Bentham gate still says PILOT (the last two batches are 15 attempts).
+
+Spend is about $15, estimated; it was not measured from transcripts.
+
+**The one stale packet** came from my preparing f01 while e03 was still writing files for EO 11121. Don't run two batches that touch the same order at once.
+
+**Next:** propose Eastman stage 1. The pool is:
+- the 6 board orders other Bracton batches touched on 2026-11-25;
+- 36 board orders whose report bytes are only in the Pergamon store (the kit can fetch them);
+- the 91 non-board one-step orders.
+
+The blocked orders and their reasons are in each batch's PRODUCER_REPORT.md. EO 10406 and 10750 were rejected twice, so leave them. EO 10811 was rejected on the cover-date convention.
+
 ## 2026-11-25 ET, morning (Claude: Bracton wave, lean two-arm trial, Olney board route, Gilbreth cost probe)
 
 **Filed:** 8 canonical claims from the lean trial (arm 0: EO 11990, 12432, 12648, 12985, 13613; arm 1: EO 12908, 12261, 12423), each upheld by both blind Opus arms. **Replacement proposals awaiting owner adoption (A-20261125-2):** 13, in research/excavator/claude-bracton-2026-11-25/{c09-refresh,c10-refresh2,o0-refresh,o1-refresh,p02}/REPLACEMENT_PROPOSAL.jsonl. Every planted control was caught by both arms. Human-certified stays 0.
