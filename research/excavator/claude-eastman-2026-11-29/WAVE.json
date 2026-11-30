@@ -1,0 +1,99 @@
+{
+ "wave": "eastman-2026-11-29",
+ "author": "claude-opus-5-5",
+ "stage": 0,
+ "objective": {
+  "metric": "filed_dossiers_per_unit",
+  "text": "Stage 0 of Eastman (named for Joseph B. Eastman, Federal Coordinator of Transportation): first live run of the Tiro wave tool (jobs/tiro-wave) on Bentham action production.one_step_away. Correct 30 railway emergency-board orders whose canonical claims are one step from ready and whose cited NMB report PDF is held at the dossier's hash, with no attempt on 2026-11-25 (triage: research/excavator/claude-eastman-2026-11-29/TRIAGE.md). Cite report spans through source_supplement excerpt declarations as Baldus-2 did; run Geddes pre-review checks before review; review against jobs/tiro-wave/RUBRIC.md with rotated plant kinds; use the fix-and-recheck route; a correction files only when both blind arms uphold it (or the approved repair route completes), then adoption under D-20261125-auto-adopt-replacements. Measured outcome decides whether stage 1 (remaining a2/b1 board orders and non-board one-step orders) is proposed."
+ },
+ "actions": [
+  {
+   "id": "production.one_step_away",
+   "orders": 30,
+   "lanes": 1
+  }
+ ],
+ "configuration": {
+  "orchestrator": "tiro-wave",
+  "coordinator_model": "claude-opus-5-5",
+  "producer_model": "claude-sonnet-5-5",
+  "reviewer_model": "claude-opus-5-5"
+ },
+ "limits": {
+  "chain_budget_units": 6000000,
+  "spend_per_claim_units": 3000000,
+  "no_claim_minutes": 90,
+  "context_kill_tokens": 150000,
+  "reviews_per_hour": 20,
+  "coordinator_units_per_hour": 3000000
+ },
+ "budget_usd_cap": 300,
+ "premortem": [
+  {
+   "failure": "Packets go stale mid-batch (kit, protocol or ruling merge; completion receipts), as in Baldus",
+   "guard": "no kit, protocol or ruling merge while a batch is in flight (CLAUDE.md Tiro rule); tiro current before every apply; tiro reapply and reuse-reviews when only claim_kit.dossier_sha256 changes; stop after the same failure twice"
+  },
+  {
+   "failure": "22 of 30 orders mention a report-time extension; with no printed approval date producers split (m02 accepted, m03 and Olney v3 blocked), so reviewers split",
+   "guard": "ask the owner for the rule before dispatch; until ruled, producers block such orders and reviewers tag disputes CONVENTION:, which RUBRIC.md makes notes, not defects"
+  },
+  {
+   "failure": "Reviewer arms apply different standards and plants are trivially caught",
+   "guard": "both arms read jobs/tiro-wave/RUBRIC.md; plant kinds rotate event_drop, clause_misdescription, citation_drop with date_shift at most one in three; Geddes pre-review checks run before review"
+  },
+  {
+   "failure": "Four orders (10109, 10709, 10926, 10933) create no board of their own and the board rule does not fit",
+   "guard": "producers block them unless the follow-on-order reading is supported by held text; they do not count against the board-route measurement"
+  },
+  {
+   "failure": "Disk (~2.3 GB free, 2 CPUs) fills during prepare and completion",
+   "guard": "one lane; tiro gzip-receipts after each batch; commit each finished batch; stop launches below 1 GB"
+  }
+ ],
+ "acknowledged_findings": {
+  "F-20261125-bracton-wave": "This stage draws only orders whose cited report PDF re-hashed to the dossier's hash in this checkout and whose dispatch pre-check passes (TRIAGE.json stratum a1), none attempted on 2026-11-25, so the Bracton missing-bytes failure cannot recur; the correction rate is not assumed to transfer: the triage's period model forecasts 5 to 12 of 30.",
+  "F-20261118-kiaer-stopped-at-review": "Every guard is something the coordinator runs from committed tools: prep.sh and kit.py prepare (dispatch check, HELD_SOURCES, advisory pre-screen), kit apply and batch-check, review_prep.py, finish_pair.py, adopt_replacement.py, gzip_receipts.py and the Bentham gate; the budget is sized from Bracton and trial measures (about 5 USD per filed claim).",
+  "F-20261110-papinian-undecided-u23": "Undecided producers get the YES route's current-law and later-event checklist (route_undecided.txt plus the producer brief's pitfalls list, which covers U.S. Code notes and later amendments).",
+  "F-20261110-papinian-undecided-u01b": "The claim kit was rebuilt on main today (run 45614623733) with current status_overlay code; the first undecided batch prepares one order first and stops on any refusal; statuses go to owner adoption.",
+  "F-20261110-mommsen3-undecided-probe01": "Status proposals stay isolated for owner adoption; claims file only with first end, scope, savings and current predicate proved and both arms upholding; the stratum stops after two zero-file batches.",
+  "F-20261110-mommsen3-codex-core-sandbox": "No Windows or Codex producers: Sonnet producers run in this cloud session on Linux with full file tools.",
+  "F-20261110-mommsen-unranked-pools": "Only Bentham-ranked actions; the NO stratum, below the per-dollar floor, runs as a one-lane 30-order probe; claim-kit admission refuses orders outside the named action; the Bentham gate runs after every batch.",
+  "F-20261107-haloander-undecided-probe": "The undecided rate is now measured from Bartolus u01 (4 adopted of 30) and Lind stage 0 (0 of 30); this wave adds measured batches and stops after two zero-file batches.",
+  "F-20261028-4": "Every packet is prepared fresh from the claim kit rebuilt on main today.",
+  "F-20261018-7": "Producers fetch no new hosts; they work only from held texts, and the forecast uses Bentham's measured rates.",
+  "F-20261125-staleness-churn": "Answered: scoped ruling pins and receipt pruning are on main (D-20261125-scoped-ruling-pins); the BATCH.md pin stays global, so no kit or protocol merge happens while a batch is in flight; tiro current runs before every apply.",
+  "F-20261125-review-calibration": "Answered: shared RUBRIC.md, rotated harder plant kinds, Geddes pre-review checks before review, and the fix-and-recheck route (D-20261125-repair-loop) are used from stage 0."
+ },
+ "orders": [
+  "EO:10109",
+  "EO:10114",
+  "EO:10117",
+  "EO:10203",
+  "EO:10285",
+  "EO:10303",
+  "EO:10306",
+  "EO:10314",
+  "EO:10319",
+  "EO:10371",
+  "EO:10406",
+  "EO:10643",
+  "EO:10693",
+  "EO:10709",
+  "EO:10749",
+  "EO:10750",
+  "EO:10811",
+  "EO:10923",
+  "EO:10926",
+  "EO:10933",
+  "EO:10963",
+  "EO:10965",
+  "EO:11042",
+  "EO:11101",
+  "EO:11115",
+  "EO:11121",
+  "EO:12132",
+  "EO:12182",
+  "EO:12207",
+  "EO:12370"
+ ]
+}

@@ -1,0 +1,1076 @@
+{
+ "schema": "tribonian-disposition/v1",
+ "pool_into_rates": true,
+ "notes": [
+  "The orders attempted are the dossier keys of each batch's PACKET.json, the same set across all of a batch's packet versions and equal to the PREPARE line of the coordinator's prep log. An order counts as submitted when it appears in the CLAIMS.proposed.jsonl of the folder named in APPLIED_FOR_REVIEW of any of the batch's packets, and as filed when its instrument_id appears in the batch's claims file under research/readiness/claims. Batches y08, y20 and y21 have no claims file because no claim was filed.",
+  "Batches y01-y21 are the claim-ready YES pool (production, 185 orders); n01-n02 are the NO probe (production, 30 orders). Batch n03 is not counted. The undecided batches u01-u07 and the upool1 status adoptions are status-assignment work, not production batches, and are deliberately left out of batches.json and of the rates.",
+  "sample_of_remaining is not set: the Baldus YES and NO draws were not random draws: the YES batches took the remaining claim-ready pool and the NO batches took the best Larrey-gated claim-ready orders (per WAVE.json), so they were not drawn at random from the orders remaining in each stratum, so the rates describe this selection only and are pooled with earlier waves rather than replacing them.",
+  "The correction batches m01-m03 are in the sibling wave claude-baldus2-2026-11-25."
+ ],
+ "batches": [
+  {
+   "batch": "y01",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y01/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-bracton-y01.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 4,
+   "claims_filed": 2,
+   "not_filed": [
+    {
+     "instrument_id": "EO:10033",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10122",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10199",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10264",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10521",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:10577",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10579",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    }
+   ]
+  },
+  {
+   "batch": "y02",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y02/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-bracton-y02.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 1,
+   "claims_filed": 1,
+   "not_filed": [
+    {
+     "instrument_id": "EO:10789",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10834",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10854",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10865",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10910",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10950",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11016",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11023",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y03",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y03/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-bracton-y03.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 3,
+   "claims_filed": 1,
+   "not_filed": [
+    {
+     "instrument_id": "EO:11030",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11046",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:11060",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11085",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11183",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11190",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11223",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11231",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    }
+   ]
+  },
+  {
+   "batch": "y04",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y04/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y04.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 4,
+   "claims_filed": 3,
+   "not_filed": [
+    {
+     "instrument_id": "EO:11311",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11348",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11471",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11485",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:11491",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11521",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y05",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y05/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y05.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 5,
+   "claims_filed": 3,
+   "not_filed": [
+    {
+     "instrument_id": "EO:11545",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:11582",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11593",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:11609",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11633",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11846",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y06",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y06/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y06.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 4,
+   "claims_filed": 3,
+   "not_filed": [
+    {
+     "instrument_id": "EO:11926",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:11988",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12028",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12038",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12047",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12058",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y07",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y07/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y07.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 3,
+   "claims_filed": 3,
+   "not_filed": [
+    {
+     "instrument_id": "EO:12107",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12115",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12125",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12137",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12154",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12163",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y08",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y08/packet",
+   "claims_file": null,
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 1,
+   "claims_filed": 0,
+   "not_filed": [
+    {
+     "instrument_id": "EO:12228",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12234",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12250",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12260",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12281",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12283",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12312",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12322",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:12341",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y09",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y09/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y09.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 1,
+   "claims_filed": 1,
+   "not_filed": [
+    {
+     "instrument_id": "EO:12372",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12396",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12445",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12446",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12500",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12549",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12564",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12591",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y10",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y10/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y10.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 5,
+   "claims_filed": 3,
+   "not_filed": [
+    {
+     "instrument_id": "EO:12597",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:12608",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12656",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12657",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:12738",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12748",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y11",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y11/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y11.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 9,
+   "claims_filed": 3,
+   "not_filed": [
+    {
+     "instrument_id": "EO:12938",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:12957",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:12959",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13059",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13106",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13111",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    }
+   ]
+  },
+  {
+   "batch": "y12",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y12/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y12.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 3,
+   "claims_filed": 3,
+   "not_filed": [
+    {
+     "instrument_id": "EO:13118",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13219",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13265",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13268",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13312",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13315",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y13",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y13/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y13.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 8,
+   "claims_filed": 4,
+   "not_filed": [
+    {
+     "instrument_id": "EO:13372",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13400",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13413",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13438",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13461",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    }
+   ]
+  },
+  {
+   "batch": "y14",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y14/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y14.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 9,
+   "claims_filed": 5,
+   "not_filed": [
+    {
+     "instrument_id": "EO:13551",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13553",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13581",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13606",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    }
+   ]
+  },
+  {
+   "batch": "y15",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y15/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y15.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 5,
+   "claims_filed": 3,
+   "not_filed": [
+    {
+     "instrument_id": "EO:13620",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13658",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13667",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13671",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13685",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13694",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    }
+   ]
+  },
+  {
+   "batch": "y16",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y16/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y16.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 7,
+   "claims_filed": 4,
+   "not_filed": [
+    {
+     "instrument_id": "EO:13726",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13755",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13823",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13846",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13848",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    }
+   ]
+  },
+  {
+   "batch": "y17",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y17/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y17.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 8,
+   "claims_filed": 6,
+   "not_filed": [
+    {
+     "instrument_id": "EO:13857",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13883",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13894",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    }
+   ]
+  },
+  {
+   "batch": "y18",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y18/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y18.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 8,
+   "claims_filed": 3,
+   "not_filed": [
+    {
+     "instrument_id": "EO:13949",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:13984",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14024",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14032",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14033",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14039",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y19",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y19/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-y19.jsonl",
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 8,
+   "claims_filed": 1,
+   "not_filed": [
+    {
+     "instrument_id": "EO:14064",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14065",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14066",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14068",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14071",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14088",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14114",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14144",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y20",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y20/packet",
+   "claims_file": null,
+   "state": "completed",
+   "attempted": 9,
+   "submitted": 1,
+   "claims_filed": 0,
+   "not_filed": [
+    {
+     "instrument_id": "EO:14157",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:14171",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:14177",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:14312",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:14410",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:7724",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:7993",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:8854",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:8979",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "y21",
+   "packet": "research/excavator/claude-baldus-2026-11-25/y21/packet",
+   "claims_file": null,
+   "state": "completed",
+   "attempted": 5,
+   "submitted": 2,
+   "claims_filed": 0,
+   "not_filed": [
+    {
+     "instrument_id": "EO:9158",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:9242A",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:9586",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:9761",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:9998",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "n01",
+   "packet": "research/excavator/claude-baldus-2026-11-25/n01/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-n01.jsonl",
+   "state": "completed",
+   "attempted": 15,
+   "submitted": 2,
+   "claims_filed": 1,
+   "not_filed": [
+    {
+     "instrument_id": "EO:10364",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10827",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11100",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11271",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11306",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11347",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11963",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:12256",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12346",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12545",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13121",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13756",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:8636",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:9584",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  },
+  {
+   "batch": "n02",
+   "packet": "research/excavator/claude-baldus-2026-11-25/n02/packet",
+   "claims_file": "research/readiness/claims/baldus-2026-11-25-baldus-n02.jsonl",
+   "state": "completed",
+   "attempted": 15,
+   "submitted": 2,
+   "claims_filed": 1,
+   "not_filed": [
+    {
+     "instrument_id": "EO:10200",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10279",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11285",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11364",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11434",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:11669",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12339",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12563",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:12714",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:13901",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:9053",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:9153A",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:9661",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:9821",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "attempted": 215,
+  "submitted": 103,
+  "claims_filed": 54,
+  "batches": 23
+ }
+}

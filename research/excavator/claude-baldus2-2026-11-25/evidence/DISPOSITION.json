@@ -1,0 +1,111 @@
+{
+ "schema": "tribonian-disposition/v1",
+ "pool_into_rates": true,
+ "notes": [
+  "Batches m01-m03 re-attempt orders that earlier Baldus batches did not file (novellae route), so they are marked kind correction and count only in filed_per_attempt.correction. Orders attempted are the dossier keys of each batch's PACKET.json (identical across packet versions and equal to the coordinator's PREPARE lines); submitted means present in the CLAIMS.proposed.jsonl of a folder named in APPLIED_FOR_REVIEW; filed means present in the novellae claims file. sample_of_remaining is not set because these are not random samples."
+ ],
+ "batches": [
+  {
+   "batch": "m01",
+   "packet": "research/excavator/claude-baldus2-2026-11-25/m01/packet",
+   "claims_file": "research/readiness/claims/novellae-2026-11-25-baldus2-m01.jsonl",
+   "state": "completed",
+   "attempted": 8,
+   "submitted": 8,
+   "claims_filed": 6,
+   "not_filed": [
+    {
+     "instrument_id": "EO:10010",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:10147",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    }
+   ],
+   "kind": "correction"
+  },
+  {
+   "batch": "m02",
+   "packet": "research/excavator/claude-baldus2-2026-11-25/m02/packet",
+   "claims_file": "research/readiness/claims/novellae-2026-11-25-baldus2-m02.jsonl",
+   "state": "completed",
+   "attempted": 8,
+   "submitted": 5,
+   "claims_filed": 4,
+   "not_filed": [
+    {
+     "instrument_id": "EO:10449",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10509",
+     "outcome": "rejected",
+     "reason": "Submitted by the producer but not upheld by both blind review arms, or stopped by the completion checker; no claim filed."
+    },
+    {
+     "instrument_id": "EO:10635",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:10875",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ],
+   "kind": "correction"
+  },
+  {
+   "batch": "m03",
+   "packet": "research/excavator/claude-baldus2-2026-11-25/m03/packet",
+   "claims_file": "research/readiness/claims/novellae-2026-11-25-baldus2-m03.jsonl",
+   "state": "completed",
+   "attempted": 7,
+   "submitted": 1,
+   "claims_filed": 1,
+   "not_filed": [
+    {
+     "instrument_id": "EO:10904",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11006",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11008",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11011",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11027",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    },
+    {
+     "instrument_id": "EO:11040",
+     "outcome": "blocked",
+     "reason": "The producer did not submit a claim for this order (blocked or unresolved at the producer stage)."
+    }
+   ],
+   "kind": "correction"
+  }
+ ],
+ "totals": {
+  "attempted": 23,
+  "submitted": 14,
+  "claims_filed": 11,
+  "batches": 3
+ }
+}
