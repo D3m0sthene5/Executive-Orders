@@ -1,3 +1,16 @@
+## 2026-12-01 ET, later (Claude: lean status dossiers)
+
+The owner asked for as many human-ready dossiers as possible, kept simple, and a tracker update (Kean D-20261201-lean-dossiers, F-20261201-lean-dossiers). research/lean-dossiers/ now holds 3,901 lean dossiers. With the 1,411 full-lifecycle ready orders, 4,907 of 15,003 orders have one or the other. Human-certified is still 0. The tracker reports lean dossiers on a separate line (tracker.py lean_fields/lean_line, with tests).
+
+- Tier A, script: 1,833 dossiers from later-events whole-order-end candidates.
+- Tier B, one Sonnet pass over held texts: 2,019 dossiers whose own text proves executed or expired. Each quote was checked verbatim by script.
+- Tier C, script: 49 dossiers.
+- Leads not counted: 989 in force, 980 ended by a later instrument, 1,729 unresolved. Many held FR texts are the wrong page.
+- Next:
+  - a person checks AUDIT_SAMPLE.csv (400 records);
+  - re-locate wrong-page FR texts;
+  - in-force dossiers need a recorded revocation search.
+
 ## 2026-12-01 ET (Claude: web-search swarm over the 11,202 gap orders)
 
 The owner asked for an unconstrained test outside the Tiro workflow: Sonnet workers using only web search, deciding for every gap order whether it was in force on 2026-10-14. Results are in research/swarm-web-status-2026-12-01/ (README, the 11,202-row CSV, the scoring sample, score.py). They are AI status hypotheses. They do not touch dossiers, the ready count or the 0 certified count. Kean F-20261201-swarm-web-status.

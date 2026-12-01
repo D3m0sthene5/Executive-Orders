@@ -1111,6 +1111,38 @@ def unnumbered_line(s):
             f"{obs:,} identities observed, a lower bound{tail}. Not part of the numbered-series proportion above.")
 
 
+LEAN_SUMMARY = "research/lean-dossiers/SUMMARY.json"
+
+
+def lean_fields(root):
+    """Owner request 2026-12-01: lean status dossiers, a separate and narrower count.
+
+    A lean dossier is a one-sentence status claim for the cutoff with a verbatim supporting quote from a
+    held, hashed source and a mechanical check that the quote is in that source. It is not a
+    full-lifecycle dossier, it does not change ready_for_human_review, and it is not human-certified.
+    """
+    p = os.path.join(root, LEAN_SUMMARY)
+    if not os.path.isfile(p):
+        return {}
+    with open(p, encoding="utf-8") as f:
+        d = json.load(f)
+    return {"lean_status_dossiers": {k: d.get(k) for k in (
+        "lean_dossiers", "by_tier", "by_status", "of_which_gap_orders", "of_which_tracker_ready_already",
+        "lean_or_tracker_ready", "disagree_with_web_call", "human_certified", "definition")}}
+
+
+def lean_line(s):
+    d = s.get("lean_status_dossiers")
+    if not d:
+        return f"Lean status dossiers: not built yet (`{LEAN_SUMMARY}` is missing)."
+    total = s["orders_total"]
+    return (f"**Lean status dossiers (owner request 2026-12-01): {d['lean_dossiers']:,} of {total:,} orders "
+            f"({pct(d['lean_dossiers'], total)}); with the full-lifecycle ready orders, {d['lean_or_tracker_ready']:,} "
+            f"({pct(d['lean_or_tracker_ready'], total)}) have one or the other.** A lean dossier is a one-sentence status claim "
+            f"with a verbatim quote checked against a held source (`research/lean-dossiers/`); it is narrower than the "
+            f"full-lifecycle count above. Human-certified: 0.")
+
+
 def generation_id():
     """Justinian 2026-11-06: the runner's id for this execution (run token + input manifest sha256).
 
@@ -1154,6 +1186,8 @@ def write_outputs(out, orders, summary, inputs):
         "# Readiness tracker",
         "",
         f"**Numbered series: ready for human review {s['ready_for_human_review']:,} of {total:,} orders ({pct(s['ready_for_human_review'], total)})**",
+        "",
+        lean_line(s),
         "",
         unnumbered_line(s),
         "",
@@ -1221,6 +1255,7 @@ def main():
     orders, problems = build(root)
     summary = summarise(orders, problems)
     summary.update(unnumbered_fields(root, summary["orders_total"]))
+    summary.update(lean_fields(root))
     # The early rangers survey potential *new* identities outside the existing
     # 14,972 working bibliography. They must NEVER be added to order metrics.
     census_file = os.path.join(root, "jobs/census-candidates/output/SUMMARY.json")

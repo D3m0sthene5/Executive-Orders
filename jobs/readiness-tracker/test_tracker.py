@@ -1123,5 +1123,26 @@ class ExhaustionAssuranceTests(unittest.TestCase):
                 self.assertEqual(orders["EO:2"]["ready_for_human_review"], "no")
 
 
+class LeanDossierCountTests(unittest.TestCase):
+    """Owner request 2026-12-01: the lean count is reported separately and never changes readiness."""
+
+    def test_missing_summary_is_reported_not_counted(self):
+        with tempfile.TemporaryDirectory() as root:
+            self.assertEqual(tracker.lean_fields(root), {})
+            self.assertIn("not built yet", tracker.lean_line({"orders_total": 10}))
+
+    def test_line_reports_lean_and_union_and_zero_certified(self):
+        with tempfile.TemporaryDirectory() as root:
+            os.makedirs(os.path.join(root, "research", "lean-dossiers"))
+            with open(os.path.join(root, tracker.LEAN_SUMMARY), "w") as f:
+                json.dump({"lean_dossiers": 3, "lean_or_tracker_ready": 5, "human_certified": 0}, f)
+            fields = tracker.lean_fields(root)
+            line = tracker.lean_line({"orders_total": 10, **fields})
+            self.assertIn("3 of 10", line)
+            self.assertIn("5 (50.0%)", line)
+            self.assertIn("Human-certified: 0", line)
+            self.assertNotIn("ready_for_human_review", fields)
+
+
 if __name__ == "__main__":
     unittest.main()
