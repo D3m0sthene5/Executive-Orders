@@ -4,7 +4,7 @@
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `46533797560-1:bd72a9fad5334a597cff5756a08df80aec1d01e602d35046b556589fb263190d` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `46544786128-1:879b2e8819934fe1ccbac8cdfd5ba8f0734ce8490644f73e225f70bbdbf065e7` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -13,9 +13,9 @@ source or a claim that passes the Stage 19 claim gate, or is recorded as searche
 Orders with a provisional YES/NO status: 3,801. The other 11,202 have not been researched yet.
 
 Ready by text evidence: {'original_supported': 854, 'transcription_dependent': 551, 'custody_text_only': 2}. Provisional working texts do not authenticate originals.
-Outstanding original replacement obligations: 884; quotation rechecks: 884. These remain work after readiness.
+Outstanding original replacement obligations: 852; quotation rechecks: 852. These remain work after readiness.
 
-Text step provisional on a confirmed working text (separate from `done`, never an original; owner ruling 2026-10-31): 284. Confirmations rejected: {'grade_not_a_working_text_grade': 1, 'not_confirmed': 143}.
+Text step provisional on a confirmed working text (separate from `done`, never an original; owner ruling 2026-10-31): 252. Confirmations rejected: {'grade_not_a_working_text_grade': 1, 'not_confirmed': 179}.
 
 ## Steps finished (orders with a provisional status)
 
@@ -35,7 +35,7 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 | Orders unblocked | Kind | Action |
 |---:|---|---|
 | 431 | machine job | Re-fetch the PDFs Opus downloaded but left out of its release: add their URLs to research/readiness/FETCH_QUEUE.jsonl |
-| 93 | machine job | Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy |
+| 125 | machine job | Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy |
 | 37 | agent check | Check the page location of fr-originals and official-compilation finds marked medium/low confidence |
 | 17 | agent check | Compare the ProQuest replica scan's pages with the order (pinakes-proquest-ingest ORDERS.csv, texts/) and use the scan as provisional working text under the 2026-10-21 owner rulings (proquest-request, transcription-as-text), disclosed and rechecked against an original when one is held |
 | 10 | one source | Retrieve shared source EO::4314 |
@@ -56,11 +56,11 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 | `NO_OFR_CATALOG_ENTRY_SEARCH_INCOMPLETE` | 721 | 721 |
 | `OPUS_MEDIA_REFETCH_NEEDED` | 431 | 431 |
 | `CURRENT_BASIS_UNPROVED` | 238 | 238 |
+| `NO_OFFICIAL_SOURCE_LOCATED` | 5 | 158 |
 | `MACHINE_SEARCH_FOUND_CONTRARY_LEAD` | 139 | 139 |
 | `FIRST_END_UNRESOLVED` | 138 | 138 |
 | `OPUS_MEDIA_NONE_CITED` | 136 | 136 |
-| `NO_OFFICIAL_SOURCE_LOCATED` | 4 | 126 |
-| `ONLY_COMPILED_TRANSCRIPTION_FOUND` | 4 | 93 |
+| `ONLY_COMPILED_TRANSCRIPTION_FOUND` | 5 | 125 |
 | `CLAIM_INCOMPLETE` | 82 | 82 |
 | `OPUS_MEDIA_PARTLY_RESOLVED` | 52 | 52 |
 | `CLAIM_CHECK_FAILED` | 49 | 49 |
@@ -106,7 +106,7 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 - photius-replica-check (checked ProQuest replica: credits the text step, bytes ProQuest-dependent): 4,648
 - montfaucon-page-check (checked ProQuest replica: credits the text step, bytes ProQuest-dependent): 0
 - pinakes-proquest-ingest (archival replica scan, lead only until a page check and a codebook grade): 4,841
-- lachmann working-text confirmations (provisional text step only, never an original): 953
+- lachmann working-text confirmations (provisional text step only, never an original): 958
 - opus-media-match status: 1,155
 - source-ladder: 1,100
 - claim-checker: 1,697
