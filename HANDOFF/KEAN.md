@@ -60,13 +60,13 @@ Thomas Kean, chair of the 9/11 Commission, which found that agencies held the pi
 
 <!-- kean:drift -->
 <!-- /kean:drift -->
-## Newest results (6 of 423; `search` finds the rest)
+## Newest results (6 of 425; `search` finds the rest)
 
+- 2026-12-01 F-20261201-swarm-web-status **partly worked**: Owner-requested web-search swarm: 48 Sonnet workers, status call for all 11,202 gap orders. Lesson: Cheap and well calibrated for EO 7500+; pre-1937 calls untested. AI hypotheses only.
+- 2026-12-01 F-20261201-lean-dossiers **worked**: Lean dossiers: script tier from later-events, one Sonnet pass over held texts with script quote check. Lesson: The evidence already existed; cost was process. Next: person checks AUDIT_SAMPLE.csv.
 - 2026-11-30 F-20261130-eastman-stage0 **worked**: Eastman stage 0: 30 NMB emergency-board one_step_away orders with held report PDFs, Tiro tool, source_supplem… Lesson: Tiro route works at this scale; never run two batches touching the same order at once; propose stage 1 on the remaining board orders
 - 2026-11-25 F-20261125-stateless-gauge **stopped at gate**: The paired stateless gauge (research/stateless-calls-2026-11-24, gauge_stateless.py) on the owner's PC: 55 Pa… Lesson: Stateless calls cut cost per attempted order by about half but not per filed claim: the upheld rate (0.34) and submit rate (0.21) dominate, and reviewers, not producers, are most of the cost. The pro…
 - 2026-11-25 F-20261125-staleness-churn **analysis**: Baldus waves: ~25 packet re-preparations and ~10 producer restarts after packets went stale Lesson: Pins should follow evidence; scoped ruling pins and receipt pruning wired (D-20261125-scoped-ruling-pins). BATCH.md pin still global: merge kit-instruction changes only between waves.
 - 2026-11-25 F-20261125-sparse-checkout-defect **failed**: Coordinator ran the claim kit on a sparse checkout without jobs/selden-fr-*, ptolemy-custody, astra-source-re… Lesson: Never prepare from a trimmed checkout. Safe exclusions: ProQuest folders, jobs/_attempts, other waves' PACKET.json, views, READ.md, LOOKUPS and page images.
-- 2026-11-25 F-20261125-review-calibration **analysis**: Two blind Opus arms with three-year date-shift controls, Baldus y11-y21 and m01-m03 Lesson: Shared rubric, harder plant kinds and a fix-and-recheck route in jobs/tiro-wave; run Geddes pre-review checks before review
-- 2026-11-25 F-20261125-pin-text-hash-zero **failed**: Pinned text_sha256 after the fact in source-ladder (1,095), fr-originals (6,497) and clause-drafts (9,796) re… Lesson: Before pinning, check the blocked orders' actual dispatch reasons; the remaining lever is a record for fr-originals/data/full_run/texts.
 
-Register: 115 owner decisions, 69 answered questions, 423 results; 16 older reports not yet summarized (`jobs/kean/register/legacy_reports.txt`).
+Register: 116 owner decisions, 69 answered questions, 425 results; 16 older reports not yet summarized (`jobs/kean/register/legacy_reports.txt`).
