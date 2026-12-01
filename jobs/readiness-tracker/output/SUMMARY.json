@@ -20,8 +20,8 @@
     "transcription_dependent": 551,
     "custody_text_only": 2
   },
-  "original_replacement_obligations": 852,
-  "quotation_recheck_obligations": 852,
+  "original_replacement_obligations": 850,
+  "quotation_recheck_obligations": 850,
   "human_verified": "not counted here; see the Stage 19 tracker",
   "opus_media_not_applicable": [
     "EO:10104",
@@ -106,7 +106,7 @@
     "EO:12642",
     "EO:12648"
   ],
-  "text_step_provisional_working_text": 252,
+  "text_step_provisional_working_text": 255,
   "text_step_from_checked_replica": 4052,
   "working_text_confirmations_counting": 778,
   "rejected_working_text_confirmations": {
@@ -119,9 +119,9 @@
       "applicable": 3801
     },
     "original_text": {
-      "done": 3775,
+      "done": 3763,
       "applicable": 3801,
-      "provisional": 16
+      "provisional": 17
     },
     "clause_inventory": {
       "done": 1608,
@@ -149,13 +149,13 @@
     }
   },
   "decided_by_steps_done": {
-    "1/6": 8,
-    "1/7": 1,
-    "2/6": 785,
-    "2/7": 58,
+    "1/6": 13,
+    "1/7": 2,
+    "2/6": 783,
+    "2/7": 59,
     "2/8": 2,
-    "3/6": 685,
-    "3/7": 393,
+    "3/6": 682,
+    "3/7": 391,
     "3/8": 33,
     "4/6": 28,
     "4/7": 56,
@@ -177,16 +177,16 @@
     "NO_OFR_CATALOG_ENTRY_SEARCH_INCOMPLETE": 721,
     "OPUS_MEDIA_REFETCH_NEEDED": 431,
     "CURRENT_BASIS_UNPROVED": 238,
-    "NO_OFFICIAL_SOURCE_LOCATED": 158,
+    "ONLY_COMPILED_TRANSCRIPTION_FOUND": 170,
+    "NO_OFFICIAL_SOURCE_LOCATED": 165,
     "MACHINE_SEARCH_FOUND_CONTRARY_LEAD": 139,
     "FIRST_END_UNRESOLVED": 138,
     "OPUS_MEDIA_NONE_CITED": 136,
-    "ONLY_COMPILED_TRANSCRIPTION_FOUND": 125,
     "CLAIM_INCOMPLETE": 82,
+    "ORIGINAL_FOUND_NEEDS_PAGE_CHECK": 75,
     "OPUS_MEDIA_PARTLY_RESOLVED": 52,
     "CLAIM_CHECK_FAILED": 49,
-    "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 44,
-    "ORIGINAL_FOUND_NEEDS_PAGE_CHECK": 37,
+    "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 39,
     "QUARANTINED_RELATIONSHIP_CONFLICT": 36,
     "SHARED_SOURCE_NOT_RETRIEVED": 24,
     "OPUS_MEDIA_ORIGINAL_NOT_KEPT": 18,
@@ -207,13 +207,13 @@
     "CLAIM_INCOMPLETE": 82,
     "OPUS_MEDIA_PARTLY_RESOLVED": 52,
     "CLAIM_CHECK_FAILED": 49,
-    "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 44,
+    "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 39,
     "QUARANTINED_RELATIONSHIP_CONFLICT": 36,
     "SHARED_SOURCE_NOT_RETRIEVED": 24,
     "OPUS_MEDIA_ORIGINAL_NOT_KEPT": 18,
-    "ORIGINAL_FOUND_NEEDS_PAGE_CHECK": 5,
-    "ONLY_COMPILED_TRANSCRIPTION_FOUND": 5,
-    "NO_OFFICIAL_SOURCE_LOCATED": 5,
+    "ONLY_COMPILED_TRANSCRIPTION_FOUND": 16,
+    "ORIGINAL_FOUND_NEEDS_PAGE_CHECK": 12,
+    "NO_OFFICIAL_SOURCE_LOCATED": 9,
     "OPEN_SOURCE_AUDIT": 4,
     "OPUS_MEDIA_MATCH_AMBIGUOUS": 1,
     "NO_PROVISIONAL_STATUS": 0,
@@ -229,13 +229,13 @@
     {
       "action": "Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy",
       "kind": "machine_job",
-      "orders_unblocked": 125,
+      "orders_unblocked": 170,
       "blocker": "ONLY_COMPILED_TRANSCRIPTION_FOUND"
     },
     {
       "action": "Check the page location of fr-originals and official-compilation finds marked medium/low confidence",
       "kind": "agent_check",
-      "orders_unblocked": 37,
+      "orders_unblocked": 75,
       "blocker": "ORIGINAL_FOUND_NEEDS_PAGE_CHECK"
     },
     {
@@ -470,6 +470,23 @@
   "numbered_series_orders": 15003,
   "unnumbered_series_observed": 1816,
   "unnumbered_series_estimate_95": null,
+  "lean_status_dossiers": {
+    "lean_dossiers": 3901,
+    "by_tier": {
+      "B-model": 2019,
+      "C-script": 49,
+      "A-script": 1833
+    },
+    "by_status": {
+      "not_in_force": 3901
+    },
+    "of_which_gap_orders": 2953,
+    "of_which_tracker_ready_already": 401,
+    "lean_or_tracker_ready": 4907,
+    "disagree_with_web_call": 34,
+    "human_certified": 0,
+    "definition": "one-sentence status claim for the cutoff, a verbatim supporting quote from a held hashed source, its link, and a mechanical check that the quote is in the held text; not a full-lifecycle dossier and not human-certified"
+  },
   "historical_census_candidates_OUTSIDE_DENOMINATOR": {
     "distinct_LOC_item_ID_candidates": 67,
     "LOC_transcribed_items": 0,
@@ -479,7 +496,7 @@
     "newly_admitted_EOs": 0,
     "separate_from_14972_census": true
   },
-  "generation_id": "46544786128-1:879b2e8819934fe1ccbac8cdfd5ba8f0734ce8490644f73e225f70bbdbf065e7",
+  "generation_id": "46602692604-1:0adbc95b59254211480c1603ba45d682b2ab4bc4db21ab290e6df88cef52c9bf",
   "inputs": {
     "universe": "research/stage15/CENSUS/IDENTITY_LAYER_PROJECTION_14972.csv",
     "decided": "research/progress/DECIDED_CASE_COMPLETENESS_RECONCILED.csv",
@@ -518,7 +535,7 @@
       "ofr-compilations": 500,
       "isthmian-canal-1911": 105,
       "indian-reservations-1912": 55,
-      "tischendorf-originals": 300,
+      "tischendorf-originals": 256,
       "mabillon-held-printings": 2039,
       "photius-gpo-volumes": 3679,
       "photius-csc-printings": 143,
