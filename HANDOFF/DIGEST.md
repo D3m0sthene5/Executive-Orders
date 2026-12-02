@@ -10,7 +10,7 @@ New York date: 2026-12-02. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `46816671582-1:183a57d086f1908df25c49860cb6a12549dcc0eb33f627ce5277b8b5b332fea4` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `46833154940-1:aa1c95a6048df79c6ab72159bcfc7fcab0e21968d056552c0b0b72d6e00eb0f6` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -28,8 +28,8 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 Comparison snapshot: 2026-12-01; intervening runs may be absent.
 - family-rules: saved_texts_scanned: 92473 → 92529
 - lachmann: witnesses_skipped_hash_mismatch: 240 → 198
-- official-fixity: checked_this_run: 0 → 1; files: 7352 → 7353
-- source-ladder: attempts_logged: 176 → 178; bytes_downloaded: 135942123 → 96761782; embedded_cite_items: 9 → 10; exhausted_proposed_items: 2 → 1
+- official-fixity: carried_forward: 7352 → 7353; files: 7352 → 7353
+- source-ladder: attempts_logged: 176 → 178; bytes_downloaded: 135942123 → 96738555; embedded_cite_items: 9 → 10; exhausted_proposed_items: 2 → 1
 
 ## Top shared unlocks
 
@@ -60,4 +60,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46816671582)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/46833154940)
