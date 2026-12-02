@@ -1,45 +1,45 @@
 {
  "schema": "davy-chain-health/1",
  "verdict": "fail",
- "summary": "claim-drafts -> claim-kit chain: FAIL in population, drafts, dossiers, identity_case, declarations, unit_tests - FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/Executive-Orders/Executive-Orders/research/ulpian/jacquard-l1-correction/CORRECTION.json'",
- "input_commit": "18a189ca5b95178f5777c90c193b7048e7ee5fb1",
- "checked_utc": "2026-12-01T01:34:11Z",
+ "summary": "claim-drafts -> claim-kit chain: FAIL in declarations - ValueError: claim-drafts read 4 undeclared path(s), e.g. jobs/fr-originals/fr-originals-cache/blobs/4d/4d0656a416bb08d9edfa8b5b4ee94bec7275d3aa242b29b3c7e908b893a19cca.pdf, jobs/fr-originals/fr-originals-cache/blobs/65/65409311cad3e59624ed6",
+ "input_commit": "d76fb3874431fc9700fc21ee356174b0d0c3c44a",
+ "checked_utc": "2026-12-02T07:36:04Z",
  "checks": [
   {
    "check": "population",
-   "result": "FAIL",
-   "detail": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/Executive-Orders/Executive-Orders/research/ulpian/jacquard-l1-correction/CORRECTION.json'",
-   "seconds": 0.1
+   "result": "PASS",
+   "detail": "census 15003 ids, 3801 decided (contract cf4f05a1b1dc)",
+   "seconds": 0.2
   },
   {
    "check": "drafts",
-   "result": "FAIL",
-   "detail": "not run: the population check failed",
-   "seconds": 0.0
+   "result": "PASS",
+   "detail": "exact coverage and statuses passed",
+   "seconds": 0.4
   },
   {
    "check": "dossiers",
-   "result": "FAIL",
-   "detail": "not run: the population check failed",
+   "result": "PASS",
+   "detail": "summary counts and index membership/statuses match the decided population (fingerprints not re-read)",
    "seconds": 0.0
   },
   {
    "check": "identity_case",
-   "result": "FAIL",
-   "detail": "not run: the population check failed",
-   "seconds": 0.0
+   "result": "PASS",
+   "detail": "no undeclared letter-case variants across 3801 ids",
+   "seconds": 0.4
   },
   {
    "check": "declarations",
    "result": "FAIL",
    "detail": "ValueError: claim-drafts read 4 undeclared path(s), e.g. jobs/fr-originals/fr-originals-cache/blobs/4d/4d0656a416bb08d9edfa8b5b4ee94bec7275d3aa242b29b3c7e908b893a19cca.pdf, jobs/fr-originals/fr-originals-cache/blobs/65/65409311cad3e59624ed65a2b4b29f9507167a8ae7607530d170eee5b742902a.pdf, jobs/fr-originals/fr-originals-cache/blobs/86/86fee1e4cc85e2ff5d1c7ca1675b7962d6fc8dec2259315fd766ce42ef48dbc8.pdf",
-   "seconds": 0.2
+   "seconds": 0.0
   },
   {
    "check": "unit_tests",
-   "result": "FAIL",
-   "detail": "ValueError: claim-kit tests failed (FAILED (errors=1, skipped=1))",
-   "seconds": 287.6
+   "result": "PASS",
+   "detail": "claim-drafts and claim-kit unit tests pass",
+   "seconds": 178.8
   }
  ]
 }
