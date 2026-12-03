@@ -1,6 +1,6 @@
 # Domesday register
 
-Generated 2026-12-02T12:24:29Z. 15003 orders; one row each in `REGISTER.csv`.
+Generated 2026-12-03T04:05:44Z. 15003 orders; one row each in `REGISTER.csv`.
 
 | Best document held | Orders |
 |---|---:|
