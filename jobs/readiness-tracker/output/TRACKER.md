@@ -1,10 +1,10 @@
 # Readiness tracker
 
-**Numbered series: ready for human review 1,410 of 15,003 orders (9.4%)**
+**Numbered series: ready for human review 1,411 of 15,003 orders (9.4%)**
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `47389911710-1:8b2c8b77deb7e81d932912ba994c0f37236e89fd56df22328c42e936a1b1f290` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `47403862013-1:0df9625becf44b4cd062e4a7826b35163d8fda297ca8635d2f77dbfea9be9434` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -12,7 +12,7 @@ source or a claim that passes the Stage 19 claim gate, or is recorded as searche
 
 Orders with a provisional YES/NO status: 3,801. The other 11,202 have not been researched yet.
 
-Ready by text evidence: {'original_supported': 857, 'transcription_dependent': 551, 'custody_text_only': 2}. Provisional working texts do not authenticate originals.
+Ready by text evidence: {'original_supported': 858, 'transcription_dependent': 551, 'custody_text_only': 2}. Provisional working texts do not authenticate originals.
 Outstanding original replacement obligations: 850; quotation rechecks: 850. These remain work after readiness.
 
 Text step provisional on a confirmed working text (separate from `done`, never an original; owner ruling 2026-10-31): 255. Confirmations rejected: {'grade_not_a_working_text_grade': 1, 'not_confirmed': 179}.
@@ -23,7 +23,7 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 |---|---:|---:|---:|
 | Has a provisional YES/NO status | 3,801 | 3,801 | 100.0% |
 | Original or explicitly reviewed provisional working text saved | 3,763 | 3,801 | 99.0% |
-| Complete inventory of the order's operative clauses | 1,612 | 3,801 | 42.4% |
+| Complete inventory of the order's operative clauses | 1,613 | 3,801 | 42.4% |
 | When and how it ended (NO), or what keeps it operating now (YES) | 1,448 | 3,801 | 38.1% |
 | Savings clauses and surviving effects closed | 1,600 | 3,801 | 42.1% |
 | Search for later contrary sources recorded, no open conflicts | 2,899 | 3,801 | 76.3% |
@@ -64,7 +64,7 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 | `CLAIM_INCOMPLETE` | 82 | 82 |
 | `ORIGINAL_FOUND_NEEDS_PAGE_CHECK` | 12 | 75 |
 | `OPUS_MEDIA_PARTLY_RESOLVED` | 52 | 52 |
-| `CLAIM_CHECK_FAILED` | 45 | 45 |
+| `CLAIM_CHECK_FAILED` | 44 | 44 |
 | `WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED` | 39 | 39 |
 | `QUARANTINED_RELATIONSHIP_CONFLICT` | 36 | 36 |
 | `SHARED_SOURCE_NOT_RETRIEVED` | 24 | 24 |
