@@ -1,14 +1,14 @@
 # Domesday register
 
-Generated 2026-12-04T23:37:03Z. 15003 orders; one row each in `REGISTER.csv`.
+Generated 2026-12-05T02:08:18Z. 15003 orders; one row each in `REGISTER.csv`.
 
 | Best document held | Orders |
 |---|---:|
-| official_original_counted | 14508 |
-| transcription_only | 247 |
+| official_original_counted | 14556 |
+| transcription_only | 224 |
 | archival_replica_scan | 159 |
 | nothing | 61 |
-| official_found_page_check_pending | 28 |
+| official_found_page_check_pending | 3 |
 
 Dated: 14997. Titled: 14948. With a text file on disk: 14918. ProQuest links supplied: 2765; PDFs in the repository: 4841. Lewis routed 426 orders and has a web page naming the order for 433; Clark classed 23 and has one for 30.
 
