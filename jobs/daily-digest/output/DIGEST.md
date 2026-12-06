@@ -10,7 +10,7 @@ New York date: 2026-12-06. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `47694266605-1:422eb1117c5a4047831cc4de21c991c340a225c224a63d1a02d64e83f8b40bb2` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `47700422248-1:90e15a468eb9d6a3f73f7a7a8e349a92390ef116b5820a50e700792e5b171e15` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -30,7 +30,7 @@ Comparison snapshot: 2026-12-05; intervening runs may be absent.
 - gessner-cards: one_step_from_ready: 177 → 176; ready_for_human_review: 1411 → 1407
 - readiness-tracker: original_replacement_obligations: 850 → 852; quotation_recheck_obligations: 850 → 852; ready_for_human_review: 1411 → 1407; text_step_provisional_working_text: 255 → 252
 - selden-fr-citers: targets_total: 13045 → 13041
-- source-ladder: bytes_downloaded: 135965473 → 96738555; http_requests: 152 → 67; pool_cache_hits: 0 → 5; pool_network_requests: 159 → 67
+- source-ladder: bytes_downloaded: 135965473 → 135965486; http_requests: 152 → 135; pool_network_requests: 159 → 142; retained_prior_attempt_records: 4761 → 4999
 - tischendorf-originals: bytes_downloaded: 1283327118 → 874351704; leads: 185 → 184; replacement_targets: 704 → 702; requests: 85 → 127
 - tsiolkovsky-trajectory: W_hours: 7075.4 → 7073.9; a_hours_per_day2_latest: -1.17 → 0.95; days: 50 → 51; generations: 280 → 287
 
@@ -63,4 +63,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47694266605)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47700422248)
