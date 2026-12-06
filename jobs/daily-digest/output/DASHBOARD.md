@@ -1,6 +1,6 @@
 # Executive Orders — current research dashboard
 
-Generated 2026-12-05 16:46 EST. Legal cutoff: **2026-10-14** (America/New_York).
+Generated 2026-12-05 20:44 EST. Legal cutoff: **2026-10-14** (America/New_York).
 
 Readiness below is the latest published tracker generation. Exact claim-receipt coverage is reported separately; matching versions alone does not verify every source or policy input.
 
@@ -19,8 +19,8 @@ Readiness below is the latest published tracker generation. Exact claim-receipt 
 | Superseded or repeated claim lines | 377 | Difference between valid lines and unique orders |
 | Human-certified whole histories, published register | 0 | Separate Stage19 human-review record; never inferred from AI passes |
 
-Tracker generation: **2026-12-05 16:45 EST**; input commit `1e3af31c6fd81e3c425b7ec5b6d70752fb770724`.
-[Tracker workflow](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47567787372).
+Tracker generation: **2026-12-05 20:44 EST**; input commit `cd323eedef7857942d919b7d1f2dad698d1986c2`.
+[Tracker workflow](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47590089448).
 
 ## Receipt coverage and freshness
 
@@ -63,12 +63,12 @@ File acquisition and machine text do not establish legal conclusions or independ
 
 ## Provenance and interpretation
 
-Dashboard run input commit: `1e3af31c6fd81e3c425b7ec5b6d70752fb770724`. The JSON records SHA-256 hashes of the exact files read, including outputs regenerated during the same run.
+Dashboard run input commit: `cd323eedef7857942d919b7d1f2dad698d1986c2`. The JSON records SHA-256 hashes of the exact files read, including outputs regenerated during the same run.
 
 | Input | Published generation | Source |
 |---|---|---|
-| Readiness | 2026-12-05 16:45 EST | [jobs/readiness-tracker/output/SUMMARY.json](../../../jobs/readiness-tracker/output/SUMMARY.json) |
-| Claim checker | 2026-12-05 16:45 EST | [jobs/claim-checker/output/SUMMARY.json](../../../jobs/claim-checker/output/SUMMARY.json) |
+| Readiness | 2026-12-05 20:44 EST | [jobs/readiness-tracker/output/SUMMARY.json](../../../jobs/readiness-tracker/output/SUMMARY.json) |
+| Claim checker | 2026-12-05 20:43 EST | [jobs/claim-checker/output/SUMMARY.json](../../../jobs/claim-checker/output/SUMMARY.json) |
 | ProQuest ingestion | 2026-12-05 15:19 EST | [jobs/pinakes-proquest-ingest/output/SUMMARY.json](../../../jobs/pinakes-proquest-ingest/output/SUMMARY.json) |
 | Web-source custody | 2026-11-30 09:39 EST | [jobs/cotton-capture-custody/output/SUMMARY.json](../../../jobs/cotton-capture-custody/output/SUMMARY.json) |
 
