@@ -1,8 +1,8 @@
 # Lewis: originals for transcription-only orders
 
-Generated 2026-12-05T23:11:28Z. Leads and verified file facts; no count or grade changes.
+Generated 2026-12-06T23:30:44Z. Leads and verified file facts; no count or grade changes.
 
-**Scope: 441 orders** (clark_identified 1, clark_identified_not_in_universe 15, transcription_only 425).
+**Scope: 393 orders** (clark_identified 1, clark_identified_not_in_universe 15, transcription_only 377).
 
 ## Where they stand on the ladder
 
@@ -10,13 +10,12 @@ Generated 2026-12-05T23:11:28Z. Leads and verified file facts; no count or grade
 |---|---|---:|
 | proquest_phrase_search | manual_lead | 184 |
 | proquest_local | pinakes_file_record_pages_unchecked | 150 |
-| federal_register | fr_era_not_in_ofr_catalog | 64 |
-| federal_register | retrieval_recorded_needs_review | 17 |
-| federal_register | in_ofr_catalog_no_citation | 11 |
-| federal_register | queued_result_not_published | 9 |
-| federal_register | queued_retry_later | 3 |
+| federal_register | fr_era_not_in_ofr_catalog | 47 |
+| federal_register | in_ofr_catalog_no_citation | 6 |
 | gpo_bound_volumes | in_volume_range_not_found | 2 |
+| federal_register | retrieval_recorded_needs_review | 2 |
 | proquest_supplied_link | awaiting_acquisition | 1 |
+| federal_register | queued_retry_later | 1 |
 
 ## ProQuest folder
 
@@ -32,9 +31,9 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 
 | Owner | Orders |
 |---|---:|
-| agent_check | 244 |
+| agent_check | 207 |
 | owner | 185 |
-| machine_job | 12 |
+| machine_job | 1 |
 
 ## First twenty rows
 
@@ -63,7 +62,7 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 
 ## Web search (online stage)
 
-1 of 441 targets advanced this run (0 never searched yet); 18 of 12 requests used. 41129 hits on file, 971 pages confirmed to name the order (445 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
+1 of 393 targets advanced this run (0 never searched yet); 18 of 12 requests used. 41130 hits on file, 971 pages confirmed to name the order (445 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
 
 | Engine | Status |
 |---|---|
@@ -79,9 +78,9 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 | govinfo_search_page | not_tried |
 | hathitrust_catalog | not_tried |
 | internet_archive | ok |
-| loc_books | http_403 |
-| loc_manuscripts | http_403 |
-| loc_newspapers | http_403 |
+| loc_books | ok |
+| loc_manuscripts | ok |
+| loc_newspapers | ok |
 | marginalia | error |
 | mojeek_html | blocked_by_robots_txt |
 | nara_catalog | needs_key |
