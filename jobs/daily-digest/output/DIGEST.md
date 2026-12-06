@@ -10,7 +10,7 @@ New York date: 2026-12-05. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `47590089448-1:1ff74514b4fa60bf42c3bc671d4791af8acc1972a884113fbea064c3dbcbefdf` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `47594737656-1:d97ba94dae2ebdc803f7001bb080183d0aa3427b5f45b8b3283d77144e2dffe2` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -29,7 +29,6 @@ Comparison snapshot: 2026-12-04; intervening runs may be absent.
 - claim-checker: claims_all_checks_passed: 1904 → 1910; claims_mechanical_fail: 82 → 76; claims_mechanical_pass: 1990 → 1996; held_distinct_sha256: 61522 → 60680
 - family-rules: saved_texts_scanned: 92825 → 89812
 - gessner-cards: one_step_from_ready: 176 → 177; ready_for_human_review: 1407 → 1411
-- lambertini: pool_LAMBC: 586 → 588
 - readiness-tracker: original_replacement_obligations: 852 → 850; quotation_recheck_obligations: 852 → 850; ready_for_human_review: 1407 → 1411; text_step_provisional_working_text: 252 → 255
 - selden-fr-citers: targets_total: 13041 → 13045
 - source-ladder: bytes_downloaded: 96738555 → 135965473; http_requests: 55 → 152; pool_cache_hits: 5 → 0; pool_network_requests: 55 → 159
@@ -65,4 +64,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47590089448)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47594737656)
