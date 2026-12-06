@@ -4471,24 +4471,24 @@
           "order_exists:out_of_universe_number_in_verbatim_quote": 97,
           "quote_verbatim:exact": 66630,
           "quote_verbatim:too_short_to_verify": 5130,
-          "source_held:custody_record_only": 32147,
+          "source_held:custody_record_only": 35668,
           "source_held:gpo_published_hash_match": 12428,
           "source_held:held_bytes_in_release_or_repo": 828,
-          "source_held:held_bytes_verified": 33229,
+          "source_held:held_bytes_verified": 29708,
           "source_identity:recorded_for_this_order": 78632,
-          "working_text_policy:invalid_working_text": 111663
+          "working_text_policy:invalid_working_text": 111929
         },
         "drafts_by_mechanical_result": {
-          "fail": 5165,
-          "pass": 8627,
+          "fail": 5179,
+          "pass": 8613,
           "pass_with_unverified": 1168
         },
-        "note": "jobs/claim-checker imported; 118963 held copies indexed (0 from CLAIM_DRAFTS_INPUTS folders)"
+        "note": "jobs/claim-checker imported; 118092 held copies indexed (0 from CLAIM_DRAFTS_INPUTS folders)"
       },
       "decided_orders_with_draft": 3801,
       "drafts_needing_only_judgment_plus_a_recorded_later_source_search": 0,
       "drafts_whose_only_remaining_gaps_are_judgment_fields": 1158,
-      "elapsed_seconds": 887.2,
+      "elapsed_seconds": 1015.3,
       "establishes": "nothing legal: machine drafts and to-do lists only; no status, ledger or count is changed",
       "estimated_effort": {
         "large": 8087,
@@ -4578,7 +4578,7 @@
         "fragments_read:source-ladder": 0,
         "fragments_read:status-history": 7651,
         "fragments_read:theophilus-sources": 0,
-        "fragments_read:tischendorf-originals": 256,
+        "fragments_read:tischendorf-originals": 300,
         "fragments_read:wikisource-texts": 1639,
         "fragments_read:youngstown-courts": 1170,
         "fragments_unusable": 11749,
@@ -4586,7 +4586,7 @@
         "sources_read:app-transcriptions": 9902,
         "sources_read:astra-source-retention": 317,
         "sources_read:cassiodorus": 298,
-        "sources_read:clark-discovery": 347,
+        "sources_read:clark-discovery": 345,
         "sources_read:clause-drafts": 9798,
         "sources_read:cotton-capture-custody": 759,
         "sources_read:cruden-fr-concordance": 928,
@@ -4603,7 +4603,7 @@
         "sources_read:indian-reservations-1912": 0,
         "sources_read:isthmian-canal-1911": 0,
         "sources_read:later-events": 16791,
-        "sources_read:lewis-originals": 1022,
+        "sources_read:lewis-originals": 19,
         "sources_read:mabillon-held-printings": 2039,
         "sources_read:namier": 0,
         "sources_read:norton": 0,
@@ -4885,7 +4885,7 @@
         {
           "complete": true,
           "entry": {
-            "checked_on": "2026-12-05",
+            "checked_on": "2026-12-06",
             "query_or_scope": "the full name of the person this order concerns (given name, any middle names or initials, surname; also 'Surname, Given'), case-insensitive, in every other held order text; 82 census orders have no held text and were not searched; 298 of 2247 one-person orders had no parsable name and were not searched (SEARCH_COVERAGE.csv); a match is a name match, not an identity authentication",
             "repository": "held order texts in this repository (32816 text files for 14921 of 15003 census orders, produced by app-executive-orders, csc-annual-reports, fr-originals, hathi-gpo-orders, indian-reservations-1912, isthmian-canal-1911, numbered-early-orders, ofr-compilations, pinakes-proquest-ingest, richardson-volumes, wikisource-texts)",
             "searched_by": "jobs/namier (machine search)"
@@ -8338,8 +8338,8 @@
       "bounded_checks_passed": 0,
       "job": "family-rules",
       "rules": 25,
-      "saved_texts_scanned": 89812,
-      "sweep_manifest_sha256": "060e3e89e5129886d9ad003710cc98ea8386b443a480010fac1f80e702345023",
+      "saved_texts_scanned": 89954,
+      "sweep_manifest_sha256": "aa230769e1d497ce8c44998ebed0c124e1bf1eb2cc3fca409f85e3bbda13c2e3",
       "targets": 748
     },
     "fr-originals": {
@@ -8480,10 +8480,10 @@
       "readiness_rows_missing_from_register": [],
       "ready_for_human_review": 1407,
       "register_generated_utc": "2026-12-06T00:44:24Z",
-      "tracker_commit": "86fe4fa8de3bf97538d87104f1d8d4304a965603",
-      "tracker_finished_utc": "2026-12-06T22:04:04Z",
+      "tracker_commit": "ca85b74eac7a4adfc4f9b301270e5df24f05e60e",
+      "tracker_finished_utc": "2026-12-06T23:29:15Z",
       "tracker_result": "succeeded",
-      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47700422248",
+      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47707936243",
       "unnumbered_series_estimate_95": null,
       "unnumbered_series_observed": 1816,
       "with_provisional_status": 3801
@@ -9936,7 +9936,7 @@
         "jobs/tischendorf-originals/fingerprint.py": "de1fdea0ba41f2ac0dfbc338a581d037385a1da18bbe66e0a2e81e35feb44fd4",
         "jobs/tischendorf-originals/tischendorf.py": "ac89ca38e0bb0ad12c3e1e65339a02452d20e6be08cb6acd5e0b605e3181e3ce"
       },
-      "seconds": 60,
+      "seconds": 81,
       "strong": 1789,
       "strong_rules": "own number heading or closing tag on the pages (an OCR-damaged or mid-line heading only with a text score >= 0.6; in a compilation that prints no numbers, the signing date), text fingerprint score >= 0.5, distinctive fingerprint (>= 8 rare shingles), government-printed source, and no planted control failed this run; scored on the order's own printed segment (between the previous closing number tag and its own); and the claimed order's text beats every order numbered within 3 of it by at least 0.15",
       "targets": 2039,
@@ -10617,7 +10617,7 @@
         "subjects_with_later_hit_not_citing_number": 135,
         "subjects_with_too_many_leads_to_attach": 1
       },
-      "generated_utc": "2026-12-05T20:19:34Z",
+      "generated_utc": "2026-12-06T21:24:42Z",
       "job": "namier",
       "legal_conclusions": 0,
       "legal_cutoff": "2026-10-14",
@@ -10625,7 +10625,7 @@
         {
           "complete": true,
           "entry": {
-            "checked_on": "2026-12-05",
+            "checked_on": "2026-12-06",
             "query_or_scope": "the full name of the person this order concerns (given name, any middle names or initials, surname; also 'Surname, Given'), case-insensitive, in every other held order text; 82 census orders have no held text and were not searched; 298 of 2247 one-person orders had no parsable name and were not searched (SEARCH_COVERAGE.csv); a match is a name match, not an identity authentication",
             "repository": "held order texts in this repository (32816 text files for 14921 of 15003 census orders, produced by app-executive-orders, csc-annual-reports, fr-originals, hathi-gpo-orders, indian-reservations-1912, isthmian-canal-1911, numbered-early-orders, ofr-compilations, pinakes-proquest-ingest, richardson-volumes, wikisource-texts)",
             "searched_by": "jobs/namier (machine search)"
@@ -13503,7 +13503,7 @@
         "stray_or_bad": 0,
         "unique_by_sha256": 4841
       },
-      "generated_utc": "2026-12-05T20:19:31Z",
+      "generated_utc": "2026-12-06T21:24:39Z",
       "job": "pinakes-proquest-ingest",
       "orders": {
         "by_era": {
@@ -13693,7 +13693,7 @@
         "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 44
       },
       "formal_revocation_after_earlier_cessation": 80,
-      "generation_id": "47700422248-1:90e15a468eb9d6a3f73f7a7a8e349a92390ef116b5820a50e700792e5b171e15",
+      "generation_id": "47707936243-1:3db8c6c0e61074ffe8696466dc712126b1fb1d0e45ecb677940767a9f2bb3f3a",
       "historical_census_candidates_OUTSIDE_DENOMINATOR": {
         "LOC_items_with_original_page_images": 3,
         "LOC_transcribed_items": 0,

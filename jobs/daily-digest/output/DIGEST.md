@@ -10,7 +10,7 @@ New York date: 2026-12-06. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `47700422248-1:90e15a468eb9d6a3f73f7a7a8e349a92390ef116b5820a50e700792e5b171e15` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `47707936243-1:3db8c6c0e61074ffe8696466dc712126b1fb1d0e45ecb677940767a9f2bb3f3a` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -27,6 +27,7 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 
 Comparison snapshot: 2026-12-05; intervening runs may be absent.
 - claim-checker: claims_all_checks_passed: 1910 → 1904; claims_mechanical_fail: 76 → 82; claims_mechanical_pass: 1996 → 1990
+- family-rules: saved_texts_scanned: 89812 → 89954
 - gessner-cards: one_step_from_ready: 177 → 176; ready_for_human_review: 1411 → 1407
 - readiness-tracker: original_replacement_obligations: 850 → 852; quotation_recheck_obligations: 850 → 852; ready_for_human_review: 1411 → 1407; text_step_provisional_working_text: 255 → 252
 - selden-fr-citers: targets_total: 13045 → 13041
@@ -63,4 +64,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47700422248)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/47707936243)
