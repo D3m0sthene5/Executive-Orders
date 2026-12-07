@@ -1,0 +1,16 @@
+.....................................................F...........................................................................................................................
+======================================================================
+FAIL: test_ladder_end_to_end_gzip_wayback_then_text_readable (test_panizzi2_defects.GzipTests.test_ladder_end_to_end_gzip_wayback_then_text_readable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/Executive-Orders/Executive-Orders/jobs/source-ladder/test_panizzi2_defects.py", line 131, in test_ladder_end_to_end_gzip_wayback_then_text_readable
+    self.assertEqual(res["source"]["raw_sha256"], sha(gzip.compress(GOOD_HTML)))
+AssertionError: 'f94d9113ebe8082e4cf609180bc363d1eba6694d09d1a843385baf8e885f78a2' != 'dcd28949efd14d7d86114fba2d682de2391314f941e351e3ac0b12c110752453'
+- f94d9113ebe8082e4cf609180bc363d1eba6694d09d1a843385baf8e885f78a2
++ dcd28949efd14d7d86114fba2d682de2391314f941e351e3ac0b12c110752453
+
+
+----------------------------------------------------------------------
+Ran 177 tests in 1.441s
+
+FAILED (failures=1)
