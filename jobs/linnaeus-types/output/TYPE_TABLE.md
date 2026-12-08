@@ -4,7 +4,7 @@ Undecided 11202; no lead 4480; overlap with the M1118 pre-1937 original-text gap
 
 | Family | Orders | Pothier decided lead | Held ending lead (unrouted) | Unsourced | M1118 gap | 1862-1906 | 1907-1936 | 1937-1945 | 1946-1989 | 1990-2026 | undated | Matched bulk source |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| CS_ONE_PERSON | 1228 | 62 | 66 | 1100 | 762 | 123 | 1028 | 55 | 16 | 0 | 6 | Official Register of the United States (appointment lists): the fact date of the appointment the waiver allowed; left to Ulpian (Track 3) |
+| CS_ONE_PERSON | 1227 | 62 | 66 | 1099 | 761 | 122 | 1028 | 55 | 16 | 0 | 6 | Official Register of the United States (appointment lists): the fact date of the appointment the waiver allowed; left to Ulpian (Track 3) |
 | LAND_WITHDRAWAL | 617 | 191 | 33 | 393 | 56 | 30 | 456 | 121 | 9 | 0 | 1 | Federal Register 1936-1993 full text searched by order number (PLOs, power-site restorations, BLM notices) |
 | CS_RULES | 401 | 249 | 16 | 136 | 254 | 102 | 257 | 40 | 0 | 2 | 0 | Federal Register 1936-1993 number search (CSC rules, 5 CFR notices) |
 | NATIONAL_FOREST | 393 | 143 | 11 | 239 | 19 | 0 | 361 | 22 | 6 | 0 | 4 | Forest Service FS-612 chronological record 1891-2012, then the Federal Register number search |
@@ -13,7 +13,7 @@ Undecided 11202; no lead 4480; overlap with the M1118 pre-1937 original-text gap
 | WAR_EMERGENCY | 210 | 21 | 10 | 179 | 31 | 0 | 201 | 7 | 2 | 0 | 0 | Federal Register 1936-1993 number search (Office of Alien Property orders); the 1921 joint resolution names no order, so it is no end by itself (D-20261021-unnamed-instruments) |
 | CUSTOMS_CONSULAR | 208 | 75 | 18 | 115 | 24 | 15 | 155 | 33 | 4 | 0 | 1 | Federal Register 1936-1993 number search (Treasury decisions on ports and districts); 19 CFR 101.3 is already read by current-law |
 | MILITARY_RESERVATION | 188 | 81 | 10 | 97 | 62 | 22 | 137 | 13 | 16 | 0 | 0 | Federal Register 1936-1993 number search (PLOs, War and Navy transfers) |
-| UNKNOWN | 158 | 0 | 15 | 143 | 31 | 7 | 56 | 70 | 18 | 6 | 1 | type the order first; Federal Register number search meanwhile |
+| UNKNOWN | 159 | 0 | 15 | 144 | 32 | 8 | 56 | 70 | 18 | 6 | 1 | type the order first; Federal Register number search meanwhile |
 | REFUGE_LIGHTHOUSE | 135 | 52 | 5 | 78 | 40 | 12 | 115 | 7 | 1 | 0 | 0 | Federal Register 1936-1993 number search (PLOs, FWS boundary notices); the FWS Annual Report of Lands lists units, not orders |
 | SPENT_ONE_TIME | 132 | 13 | 4 | 115 | 21 | 11 | 106 | 13 | 2 | 0 | 0 | the order's own text (spent on issue; Respondendi F5 own-text basis); no external source |
 | DESIGNATION | 123 | 4 | 7 | 112 | 13 | 3 | 104 | 13 | 3 | 0 | 0 | Federal Register 1936-1993 number search |
