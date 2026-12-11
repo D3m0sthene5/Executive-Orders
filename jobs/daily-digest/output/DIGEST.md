@@ -10,7 +10,7 @@ New York date: 2026-12-11. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `48774784054-1:d2f64c78da08fcae4394f56301058930204b7155d2f2e09397d08b1bd3dda9f9` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `48786877092-1:4608a598205c98435b43ee0207f3d779037e98e2eb2e0cc7c0fd3e82af57e8c0` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -32,9 +32,11 @@ Comparison snapshot: 2026-12-10; intervening runs may be absent.
 - lachmann: assessed: 958 → 955; complete_text_confirmed: 831 → 860; confirmed: 778 → 809; identity_confirmed: 867 → 865
 - readiness-tracker: original_replacement_obligations: 852 → 847; quotation_recheck_obligations: 852 → 847; ready_for_human_review: 1407 → 1411; working_text_confirmations_counting: 778 → 809
 - selden-fr-citers: requests: 72 → 71; targets_total: 13041 → 13045
+- selden-statutes: orders_with_held_basis_statute: 4066 → 4067; wanted_orders_basis: 4075 → 4076
 - shepard-citations: land_targets: 3560 → 3558; land_targets_with_any_edge: 1080 → 1079
 - theophilus-sources: failures_total: 51 → 726; orders_named_in_notices: 162 → 0
 - tischendorf-originals: bytes_downloaded: 861909316 → 1295769506; leads: 184 → 185; replacement_strong: 39 → 71; replacement_targets: 702 → 736
+- tsiolkovsky-trajectory: W_hours: 7073.9 → 7076.5; a_hours_per_day2_latest: -1.47 → 1.45; days: 55 → 56; generations: 304 → 308
 
 ## Top shared unlocks
 
@@ -65,4 +67,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/48774784054)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/48786877092)
