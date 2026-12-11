@@ -1,6 +1,6 @@
 # Daily research digest
 
-New York date: 2026-12-10. Generated mechanically; all findings remain provisional.
+New York date: 2026-12-11. Generated mechanically; all findings remain provisional.
 
 ## Tracker headline
 
@@ -10,7 +10,7 @@ New York date: 2026-12-10. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `48702775880-1:7c2c27f8c911020201d93f3a3a727404c03cdc1dfde7433449d465d7d58479ab` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `48709773249-1:c767b63707d5fcd3b19fddae5b233d05833a20ea099fada5714917784ab15ad7` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -25,17 +25,7 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 
 ## Changes since the previous day
 
-Comparison snapshot: 2026-12-09; intervening runs may be absent.
-- claim-checker: claims_all_checks_passed: 1910 → 1904; claims_mechanical_fail: 76 → 82; claims_mechanical_pass: 1996 → 1990; held_distinct_sha256: 61378 → 61396
-- gessner-cards: one_step_from_ready: 177 → 176; ready_for_human_review: 1411 → 1407
-- linnaeus-types: cruden_targets: 2073 → 2076; cs_one_person_left_to_ulpian: 1227 → 1229; m1118_gap_overlap: 1387 → 1390; no_lead: 4480 → 4486
-- readiness-tracker: original_replacement_obligations: 850 → 852; quotation_recheck_obligations: 850 → 852; ready_for_human_review: 1411 → 1407; text_step_provisional_working_text: 255 → 252
-- selden-fr-citers: requests: 71 → 72
-- selden-statutes: orders_with_held_basis_statute: 4067 → 4066; wanted_orders_basis: 4076 → 4075
-- shepard-citations: land_targets: 3558 → 3560; land_targets_with_any_edge: 1079 → 1080
-- source-ladder: attempts_logged: 178 → 184; bytes_downloaded: 96738759 → 96738768; embedded_cite_items: 9 → 10; http_requests: 66 → 59
-- tischendorf-originals: bytes_downloaded: 1283327118 → 861909316; leads: 185 → 184; replacement_strong: 71 → 39; replacement_targets: 736 → 702
-- tsiolkovsky-trajectory: W_hours: 7076.7 → 7073.9; a_hours_per_day2_latest: 1.5 → -1.47; days: 54 → 55; generations: 299 → 304
+Comparison snapshot: 2026-12-10; intervening runs may be absent.
 
 ## Top shared unlocks
 
@@ -66,4 +56,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/48702775880)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/48709773249)
