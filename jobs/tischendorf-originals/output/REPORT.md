@@ -1,17 +1,16 @@
 # Tischendorf: originals for transcription-only orders
 
-Targets: 872 (corroborate 28, fr_by_date 374, ia_fulltext 470).
-Located with every strong check passed: **112**. Leads needing a page check: 184.
+Targets: 833 (corroborate 3, fr_by_date 360, ia_fulltext 470).
+Located with every strong check passed: **75**. Leads needing a page check: 185.
 Planted controls: 57/60 true pairs confirmed, 0/119 false pairs accepted (passed).
-Requests this run: 126.
+Requests this run: 90.
 
 | Route | Verdict | Orders |
 |---|---|---:|
 | corroborate/fr-originals | lead | 1 |
-| corroborate/fr-originals | strong | 25 |
 | lead/ia_fulltext | lead | 172 |
-| official/fr_issue_by_date | lead | 9 |
-| official/fr_issue_by_date | strong | 86 |
+| official/fr_issue_by_date | lead | 10 |
+| official/fr_issue_by_date | strong | 74 |
 | official/ia_fulltext | lead | 2 |
 | official/ia_fulltext | strong | 1 |
 

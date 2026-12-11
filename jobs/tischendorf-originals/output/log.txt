@@ -14,11 +14,11 @@ test_low_numbers_do_not_crash (test_tischendorf.VerdictTests.test_low_numbers_do
 test_rules (test_tischendorf.VerdictTests.test_rules) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 18.662s
+Ran 14 tests in 13.854s
 
 OK
-872 targets; controls: {"positives": 60, "positives_confirmed": 57, "negatives": 119, "negatives_accepted": 0, "accepted_negatives": [], "passed": true}
-[11s] offline work done; 469 orders need the network
+833 targets; controls: {"positives": 60, "positives_confirmed": 57, "negatives": 119, "negatives_accepted": 0, "accepted_negatives": [], "passed": true}
+[9s] offline work done; 455 orders need the network
 invalid pdf header: b'<!DOC'
 EOF marker not found
 invalid pdf header: b'<!DOC'
@@ -29,6 +29,14 @@ invalid pdf header: b'<!DOC'
 EOF marker not found
 invalid pdf header: b'<!DOC'
 EOF marker not found
+[27s] 50/455 network orders, 53 requests, {'fr_by_date': 60}
+[27s] 100/455 network orders, 53 requests, {'fr_by_date': 60}
+[28s] 150/455 network orders, 53 requests, {'fr_by_date': 60}
+[28s] 200/455 network orders, 53 requests, {'fr_by_date': 60}
+[28s] 250/455 network orders, 53 requests, {'fr_by_date': 60}
+[28s] 300/455 network orders, 53 requests, {'fr_by_date': 60}
+[28s] 350/455 network orders, 53 requests, {'fr_by_date': 60}
+[28s] 400/455 network orders, 54 requests, {'fr_by_date': 60}
 invalid pdf header: b'<!DOC'
 EOF marker not found
 invalid pdf header: b'<!DOC'
@@ -37,33 +45,7 @@ invalid pdf header: b'<!DOC'
 EOF marker not found
 invalid pdf header: b'<!DOC'
 EOF marker not found
-invalid pdf header: b'<!DOC'
-EOF marker not found
-invalid pdf header: b'<!DOC'
-EOF marker not found
-invalid pdf header: b'<!DOC'
-EOF marker not found
-invalid pdf header: b'<!DOC'
-EOF marker not found
-invalid pdf header: b'<!DOC'
-EOF marker not found
-invalid pdf header: b'<!DOC'
-EOF marker not found
-[59s] 50/469 network orders, 101 requests, {'fr_by_date': 111}
-[59s] 100/469 network orders, 101 requests, {'fr_by_date': 111}
-[59s] 150/469 network orders, 101 requests, {'fr_by_date': 111}
-[59s] 200/469 network orders, 101 requests, {'fr_by_date': 111}
-[59s] 250/469 network orders, 101 requests, {'fr_by_date': 111}
-[59s] 300/469 network orders, 101 requests, {'fr_by_date': 111}
-[59s] 350/469 network orders, 101 requests, {'fr_by_date': 111}
-[59s] 400/469 network orders, 101 requests, {'fr_by_date': 111}
-invalid pdf header: b'<!DOC'
-EOF marker not found
-[67s] 450/469 network orders, 107 requests, {'fr_by_date': 113}
-invalid pdf header: b'<!DOC'
-EOF marker not found
-invalid pdf header: b'<!DOC'
-EOF marker not found
+[124s] 450/455 network orders, 77 requests, {'fr_by_date': 75}
 invalid pdf header: b'<!DOC'
 EOF marker not found
 invalid pdf header: b'<!DOC'
@@ -72,18 +54,17 @@ invalid pdf header: b'<!DOC'
 EOF marker not found
 # Tischendorf: originals for transcription-only orders
 
-Targets: 872 (corroborate 28, fr_by_date 374, ia_fulltext 470).
-Located with every strong check passed: **112**. Leads needing a page check: 184.
+Targets: 833 (corroborate 3, fr_by_date 360, ia_fulltext 470).
+Located with every strong check passed: **75**. Leads needing a page check: 185.
 Planted controls: 57/60 true pairs confirmed, 0/119 false pairs accepted (passed).
-Requests this run: 126.
+Requests this run: 90.
 
 | Route | Verdict | Orders |
 |---|---|---:|
 | corroborate/fr-originals | lead | 1 |
-| corroborate/fr-originals | strong | 25 |
 | lead/ia_fulltext | lead | 172 |
-| official/fr_issue_by_date | lead | 9 |
-| official/fr_issue_by_date | strong | 86 |
+| official/fr_issue_by_date | lead | 10 |
+| official/fr_issue_by_date | strong | 74 |
 | official/ia_fulltext | lead | 2 |
 | official/ia_fulltext | strong | 1 |
 

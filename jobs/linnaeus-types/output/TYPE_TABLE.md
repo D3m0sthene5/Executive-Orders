@@ -12,8 +12,8 @@ Undecided 11202; no lead 4486; overlap with the M1118 pre-1937 original-text gap
 | WAR_EMERGENCY | 210 | 21 | 10 | 179 | 31 | 0 | 201 | 7 | 2 | 0 | 0 | Federal Register 1936-1993 number search (Office of Alien Property orders); the 1921 joint resolution names no order, so it is no end by itself (D-20261021-unnamed-instruments) |
 | REGULATIONS | 209 | 57 | 30 | 122 | 31 | 15 | 144 | 36 | 10 | 4 | 0 | Federal Register 1936-1993 number search (later regulations naming the order) |
 | CUSTOMS_CONSULAR | 208 | 75 | 18 | 115 | 24 | 15 | 155 | 33 | 4 | 0 | 1 | Federal Register 1936-1993 number search (Treasury decisions on ports and districts); 19 CFR 101.3 is already read by current-law |
-| MILITARY_RESERVATION | 190 | 81 | 10 | 99 | 62 | 22 | 139 | 13 | 16 | 0 | 0 | Federal Register 1936-1993 number search (PLOs, War and Navy transfers) |
-| UNKNOWN | 159 | 0 | 16 | 143 | 32 | 8 | 55 | 70 | 19 | 6 | 1 | type the order first; Federal Register number search meanwhile |
+| MILITARY_RESERVATION | 189 | 81 | 10 | 98 | 62 | 22 | 138 | 13 | 16 | 0 | 0 | Federal Register 1936-1993 number search (PLOs, War and Navy transfers) |
+| UNKNOWN | 160 | 0 | 16 | 144 | 32 | 8 | 56 | 70 | 19 | 6 | 1 | type the order first; Federal Register number search meanwhile |
 | REFUGE_LIGHTHOUSE | 135 | 52 | 5 | 78 | 40 | 12 | 115 | 7 | 1 | 0 | 0 | Federal Register 1936-1993 number search (PLOs, FWS boundary notices); the FWS Annual Report of Lands lists units, not orders |
 | SPENT_ONE_TIME | 132 | 13 | 4 | 115 | 21 | 11 | 106 | 13 | 2 | 0 | 0 | the order's own text (spent on issue; Respondendi F5 own-text basis); no external source |
 | DESIGNATION | 123 | 4 | 7 | 112 | 13 | 3 | 104 | 13 | 3 | 0 | 0 | Federal Register 1936-1993 number search |
