@@ -10,7 +10,7 @@ New York date: 2026-12-11. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `48922536930-1:2857e194d62f030b99879747ed7f93687a61bb8771ba9f8e819728cbbb87695b` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `48929065611-1:c52738c1a26412ea37b4b1e201eb9c27583cd7b49cffa37f28efd38c9278545f` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -30,6 +30,7 @@ Comparison snapshot: 2026-12-10; intervening runs may be absent.
 - family-rules: saved_texts_scanned: 95118 → 95255
 - gessner-cards: one_step_from_ready: 176 → 177; ready_for_human_review: 1407 → 1411
 - lachmann: assessed: 958 → 955; complete_text_confirmed: 831 → 860; confirmed: 778 → 809; identity_confirmed: 867 → 865
+- official-fixity: checked_this_run: 0 → 2; files: 7352 → 7354
 - readiness-tracker: original_replacement_obligations: 852 → 847; quotation_recheck_obligations: 852 → 847; ready_for_human_review: 1407 → 1411; working_text_confirmations_counting: 778 → 809
 - selden-fr-citers: requests: 72 → 71; targets_total: 13041 → 13045
 - selden-statutes: orders_with_held_basis_statute: 4066 → 4067; wanted_orders_basis: 4075 → 4076
@@ -68,4 +69,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/48922536930)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/48929065611)
