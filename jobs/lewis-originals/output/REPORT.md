@@ -1,8 +1,8 @@
 # Lewis: originals for transcription-only orders
 
-Generated 2026-12-11T07:11:16Z. Leads and verified file facts; no count or grade changes.
+Generated 2026-12-12T08:17:51Z. Leads and verified file facts; no count or grade changes.
 
-**Scope: 397 orders** (clark_identified 1, clark_identified_not_in_universe 15, transcription_only 381).
+**Scope: 437 orders** (clark_identified 1, clark_identified_not_in_universe 15, transcription_only 421).
 
 ## Where they stand on the ladder
 
@@ -10,12 +10,14 @@ Generated 2026-12-11T07:11:16Z. Leads and verified file facts; no count or grade
 |---|---|---:|
 | proquest_phrase_search | manual_lead | 184 |
 | proquest_local | pinakes_file_record_pages_unchecked | 150 |
-| federal_register | fr_era_not_in_ofr_catalog | 51 |
-| federal_register | in_ofr_catalog_no_citation | 6 |
+| federal_register | fr_era_not_in_ofr_catalog | 60 |
+| federal_register | retrieval_recorded_needs_review | 17 |
+| federal_register | in_ofr_catalog_no_citation | 11 |
+| federal_register | queued_result_not_published | 8 |
+| federal_register | queued_retry_later | 3 |
 | gpo_bound_volumes | in_volume_range_not_found | 2 |
-| federal_register | retrieval_recorded_needs_review | 2 |
 | proquest_supplied_link | awaiting_acquisition | 1 |
-| federal_register | queued_retry_later | 1 |
+| federal_register | queued_exhausted_proposed | 1 |
 
 ## ProQuest folder
 
@@ -31,9 +33,9 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 
 | Owner | Orders |
 |---|---:|
-| agent_check | 211 |
+| agent_check | 240 |
 | owner | 185 |
-| machine_job | 1 |
+| machine_job | 12 |
 
 ## First twenty rows
 
@@ -62,7 +64,7 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 
 ## Web search (online stage)
 
-100 of 397 targets advanced this run (0 never searched yet); 786 of 1500 requests used. 42099 hits on file, 1066 pages confirmed to name the order (449 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
+100 of 437 targets advanced this run (0 never searched yet); 339 of 1500 requests used. 42131 hits on file, 1075 pages confirmed to name the order (449 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
 
 | Engine | Status |
 |---|---|
