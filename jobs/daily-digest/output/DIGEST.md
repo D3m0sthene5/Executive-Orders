@@ -10,7 +10,7 @@ New York date: 2026-12-13. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `49127264283-1:5ff7a563538c9f85474efb1404a85291af1e1398bcbd847651385c5effeccdd4` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `49191872776-1:f40c9e02d26875fff68b4bb04e63cc07ca37bdcc4dd00b1f6a16e5c26ed5384a` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -31,6 +31,7 @@ Comparison snapshot: 2026-12-12; intervening runs may be absent.
 - lambertini: pool_LAMBC: 586 → 588
 - readiness-tracker: original_replacement_obligations: 884 → 847; quotation_recheck_obligations: 884 → 847; ready_for_human_review: 1407 → 1411; text_step_provisional_working_text: 284 → 252
 - selden-fr-citers: bytes_downloaded: 0 → 855827; requests: 0 → 71; targets_total: 13041 → 13045
+- source-ladder: attempts_logged: 184 → 178; bytes_downloaded: 135965882 → 96739146; embedded_cite_items: 10 → 9; http_requests: 149 → 51
 - tischendorf-originals: bytes_downloaded: 841403061 → 1305853647; leads: 184 → 185; replacement_strong: 39 → 71; replacement_targets: 702 → 736
 - tsiolkovsky-trajectory: W_hours: 7075.2 → 7076.5; a_hours_per_day2_latest: 0.56 → 0.78; generations: 317 → 320; p: 0.38883 → 0.3889
 
@@ -63,4 +64,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/49127264283)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/49191872776)
