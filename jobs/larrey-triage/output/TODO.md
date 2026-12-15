@@ -42,6 +42,6 @@ Strict level (opt-in, `LARREY_LEVEL=strict`): 3757 admitted; strict gates failed
 | no_status_basis_record | 3520 | 0 | a held ending instrument, own-terms text or current-status record (or the Accursius F3/F5 route fixes that frame held ones) |  |
 | original_not_usable | 2090 | 453 | an official original, or a working text the route accepts |  |
 | soft:page_check_owed | 1053 | 166 | a page/image check of the official printing | acquire.ORIGINAL_FOUND_NEEDS_PAGE_CHECK |
-| no_held_text | 55 | 0 | an official original, or a working text the route accepts |  |
 | no_clause_inventory | 55 | 0 | a machine clause inventory (segmenter) |  |
+| no_held_text | 55 | 0 | an official original, or a working text the route accepts |  |
 
