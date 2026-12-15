@@ -3,7 +3,7 @@
 Targets: 868 (corroborate 28, fr_by_date 370, ia_fulltext 470).
 Located with every strong check passed: **112**. Leads needing a page check: 184.
 Planted controls: 57/60 true pairs confirmed, 0/119 false pairs accepted (passed).
-Requests this run: 119.
+Requests this run: 5.
 
 | Route | Verdict | Orders |
 |---|---|---:|
