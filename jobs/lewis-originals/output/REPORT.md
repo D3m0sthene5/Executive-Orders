@@ -1,6 +1,6 @@
 # Lewis: originals for transcription-only orders
 
-Generated 2026-12-14T05:07:37Z. Leads and verified file facts; no count or grade changes.
+Generated 2026-12-15T05:28:15Z. Leads and verified file facts; no count or grade changes.
 
 **Scope: 437 orders** (clark_identified 1, clark_identified_not_in_universe 15, transcription_only 421).
 
@@ -13,11 +13,10 @@ Generated 2026-12-14T05:07:37Z. Leads and verified file facts; no count or grade
 | federal_register | fr_era_not_in_ofr_catalog | 60 |
 | federal_register | retrieval_recorded_needs_review | 17 |
 | federal_register | in_ofr_catalog_no_citation | 11 |
-| federal_register | queued_result_not_published | 8 |
+| federal_register | queued_result_not_published | 9 |
 | federal_register | queued_retry_later | 3 |
 | gpo_bound_volumes | in_volume_range_not_found | 2 |
 | proquest_supplied_link | awaiting_acquisition | 1 |
-| federal_register | queued_exhausted_proposed | 1 |
 
 ## ProQuest folder
 
@@ -64,7 +63,7 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 
 ## Web search (online stage)
 
-100 of 437 targets advanced this run (0 never searched yet); 560 of 1500 requests used. 42301 hits on file, 1078 pages confirmed to name the order (449 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
+100 of 437 targets advanced this run (0 never searched yet); 877 of 1500 requests used. 43140 hits on file, 1084 pages confirmed to name the order (449 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
 
 | Engine | Status |
 |---|---|
