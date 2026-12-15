@@ -1,6 +1,6 @@
 # Domesday register
 
-Generated 2026-12-15T07:23:02Z. 15003 orders; one row each in `REGISTER.csv`.
+Generated 2026-12-15T12:29:55Z. 15003 orders; one row each in `REGISTER.csv`.
 
 | Best document held | Orders |
 |---|---:|
@@ -12,5 +12,5 @@ Generated 2026-12-15T07:23:02Z. 15003 orders; one row each in `REGISTER.csv`.
 
 Dated: 14997. Titled: 14948. With a text file on disk: 14918. ProQuest links supplied: 2765; PDFs in the repository: 4841. Lewis routed 422 orders and has a web page naming the order for 437; Clark classed 23 and has one for 30.
 
-**Candidates not in the register: 67** (`CANDIDATES_NOT_IN_REGISTER.csv`), by strength unrated 1, cited 7, strong 21, weak 38. These are leads for census intake, never entries.
+**Candidates not in the register: 68** (`CANDIDATES_NOT_IN_REGISTER.csv`), by strength unrated 1, cited 8, strong 21, weak 38. These are leads for census intake, never entries.
 
