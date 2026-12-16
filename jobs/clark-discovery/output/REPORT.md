@@ -1,6 +1,6 @@
 # Clark: orders the project cannot yet identify
 
-Generated 2026-12-15T10:27:25Z. Leads only; no census, count or identity changes.
+Generated 2026-12-16T07:35:43Z. Leads only; no census, count or identity changes.
 
 | Unknown | Count | File |
 |---|---:|---|
@@ -77,7 +77,7 @@ Generated 2026-12-15T10:27:25Z. Leads only; no census, count or identity changes
 
 ## Web search (online stage)
 
-28 of 28 unknowns advanced this run (0 never searched yet); 160 of 1100 requests used. 7290 hits on file, 160 pages confirmed to name the order (51 unknowns): `WEB_LEADS.csv`. 44 order numbers named on pages read are absent from the census: `WEB_NUMBERS_NAMED.csv`.
+28 of 28 unknowns advanced this run (0 never searched yet); 293 of 1100 requests used. 7292 hits on file, 160 pages confirmed to name the order (51 unknowns): `WEB_LEADS.csv`. 44 order numbers named on pages read are absent from the census: `WEB_NUMBERS_NAMED.csv`.
 
 List pages: 60 read, 240 order numbers named, **6 absent from the census**: `WEB_LISTED_ORDERS.csv`.
 
