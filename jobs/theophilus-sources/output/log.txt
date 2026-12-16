@@ -1,17 +1,17 @@
-/home/runner/work/Executive-Orders/Executive-Orders/jobs/theophilus-sources/theophilus.py:48: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmppc9321fm/repo/jobs/domesday-register/output/REGISTER.csv' mode='r' encoding='utf-8'>
+/home/runner/work/Executive-Orders/Executive-Orders/jobs/theophilus-sources/theophilus.py:48: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgntxax0k/repo/jobs/domesday-register/output/REGISTER.csv' mode='r' encoding='utf-8'>
   return {r["instrument_id"] for r in csv.DictReader(open(path, encoding="utf-8", newline=""))}
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/home/runner/work/Executive-Orders/Executive-Orders/jobs/theophilus-sources/theophilus.py:77: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmppc9321fm/repo/jobs/readiness-tracker/output/READINESS_BY_ORDER.csv' mode='r' encoding='utf-8'>
+/home/runner/work/Executive-Orders/Executive-Orders/jobs/theophilus-sources/theophilus.py:77: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgntxax0k/repo/jobs/readiness-tracker/output/READINESS_BY_ORDER.csv' mode='r' encoding='utf-8'>
   for r in csv.DictReader(open(readiness_csv, encoding="utf-8", newline="")):
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/home/runner/work/Executive-Orders/Executive-Orders/jobs/theophilus-sources/theophilus.py:82: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmppc9321fm/repo/jobs/current-law/output/ORDERS_CURRENT_LAW.csv' mode='r' encoding='utf-8'>
+/home/runner/work/Executive-Orders/Executive-Orders/jobs/theophilus-sources/theophilus.py:82: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgntxax0k/repo/jobs/current-law/output/ORDERS_CURRENT_LAW.csv' mode='r' encoding='utf-8'>
   for r in csv.DictReader(open(current_csv, encoding="utf-8", newline="")):
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 eligible YES orders 1; usc sections 2; cfr targets 2; unparsed citations 1
 notices 2 1
 {
  "job": "theophilus-sources",
- "generated_utc": "2026-12-15T14:15:46Z",
+ "generated_utc": "2026-12-16T11:24:27Z",
  "notices": {
   "listed": 2,
   "fetched": 1
@@ -34,22 +34,22 @@ notices 2 1
  "usc_release_point": "119-121",
  "limits": "No legal finding. Notices before 1994 are not in the Federal Register API and are left for a later route."
 }
-/home/runner/work/Executive-Orders/Executive-Orders/jobs/theophilus-sources/test_job.py:155: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmppc9321fm/out/SOURCES.jsonl' mode='r' encoding='UTF-8'>
+/home/runner/work/Executive-Orders/Executive-Orders/jobs/theophilus-sources/test_job.py:155: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgntxax0k/out/SOURCES.jsonl' mode='r' encoding='UTF-8'>
   recs = [json.loads(l) for l in open(out / "SOURCES.jsonl")]
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 ........
 ----------------------------------------------------------------------
-Ran 8 tests in 0.041s
+Ran 8 tests in 0.208s
 
 OK
 eligible YES orders 223; usc sections 183; cfr targets 414; unparsed citations 18
-notices 675 675
+notices 675 673
 {
  "job": "theophilus-sources",
- "generated_utc": "2026-12-15T14:30:47Z",
+ "generated_utc": "2026-12-16T12:00:40Z",
  "notices": {
   "listed": 675,
-  "fetched": 675
+  "fetched": 673
  },
  "orders_named_in_notices": 162,
  "eligible_yes_orders": 223,
@@ -60,9 +60,10 @@ notices 675 675
   "cfr": 388
  },
  "yes_orders_covered_by_sections": 194,
- "failures_total": 51,
+ "failures_total": 53,
  "failures_by_reason": {
   "cfr_citation_form_not_parsed": 2,
+  "http_429": 2,
   "section_not_found_in_title_xml": 7,
   "target_not_in_title_xml": 26,
   "usc_citation_not_a_single_section": 16
