@@ -10,7 +10,7 @@ New York date: 2026-12-17. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `50114745035-1:72ca13283ab2970af6078a9650dcbce2c7ed8e463abf3c125185f6da96d814ae` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `50173816730-1:b9adadd96c9848066a5db16ac4f9a61858a334db0240700612deb5aabf7f920b` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -26,9 +26,10 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 ## Changes since the previous day
 
 Comparison snapshot: 2026-12-16; intervening runs may be absent.
-- claim-checker: claims_all_checks_passed: 1910 → 1904; claims_mechanical_fail: 76 → 82; claims_mechanical_pass: 1996 → 1990; held_distinct_sha256: 61408 → 61365
+- claim-checker: claims_all_checks_passed: 1910 → 1904; claims_mechanical_fail: 76 → 82; claims_mechanical_pass: 1996 → 1990; held_distinct_sha256: 61408 → 61351
+- family-rules: saved_texts_scanned: 95705 → 95841
 - gessner-cards: one_step_from_ready: 177 → 176; ready_for_human_review: 1411 → 1407
-- lambertini: pool_LAMBC: 588 → 586
+- lachmann: witnesses_skipped_hash_mismatch: 236 → 198
 - readiness-tracker: original_replacement_obligations: 847 → 884; quotation_recheck_obligations: 847 → 884; ready_for_human_review: 1411 → 1407; text_step_provisional_working_text: 252 → 284
 - selden-fr-citers: targets_total: 13045 → 13041
 - selden-statutes: orders_with_held_basis_statute: 4067 → 4066; wanted_orders_basis: 4076 → 4075
@@ -66,4 +67,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50114745035)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50173816730)
