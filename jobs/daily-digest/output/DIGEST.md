@@ -10,7 +10,7 @@ New York date: 2026-12-17. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `50033370880-1:cdfb694cc4d0d46851fe6f2a796d950c3518e5df20f6853f5fbc91afa7751c25` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `50101435936-1:ccc419c0aaf7ab6d79a90383706e50ee99240bfd60e1bc0eac81877afdbd3f70` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -32,6 +32,7 @@ Comparison snapshot: 2026-12-16; intervening runs may be absent.
 - readiness-tracker: original_replacement_obligations: 847 → 884; quotation_recheck_obligations: 847 → 884; ready_for_human_review: 1411 → 1407; text_step_provisional_working_text: 252 → 284
 - selden-fr-citers: targets_total: 13045 → 13041
 - selden-statutes: orders_with_held_basis_statute: 4067 → 4066; wanted_orders_basis: 4076 → 4075
+- source-ladder: http_requests: 58 → 63; pool_network_requests: 57 → 62; retained_prior_attempt_records: 6261 → 6324
 - theophilus-sources: failures_total: 53 → 51
 - tischendorf-originals: bytes_downloaded: 1234013968 → 854021390; leads: 185 → 184; replacement_strong: 71 → 36; replacement_targets: 736 → 699
 - tsiolkovsky-trajectory: W_hours: 7076.5 → 7074.0; a_hours_per_day2_latest: 0.34 → -0.07; generations: 334 → 337; p: 0.3889 → 0.38876
@@ -65,4 +66,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50033370880)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50101435936)
