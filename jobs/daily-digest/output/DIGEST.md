@@ -10,7 +10,7 @@ New York date: 2026-12-18. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `50311280271-1:0e080a26e5cfd20d37dd3c2c385f3843dd200fad418189ae807c08657f73ebc6` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `50325400070-1:fb29ea3a6628af7ad6cab58929ea8f204b24a51dc2587cfc19b654d057f542fa` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -27,6 +27,7 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 
 Comparison snapshot: 2026-12-17; intervening runs may be absent.
 - claim-checker: claims_all_checks_passed: 1904 → 1910; claims_mechanical_fail: 82 → 76; claims_mechanical_pass: 1990 → 1996
+- family-rules: saved_texts_scanned: 95841 → 95861
 - gessner-cards: one_step_from_ready: 176 → 177; ready_for_human_review: 1407 → 1411
 - linnaeus-types: cruden_targets: 2076 → 2073; cs_one_person_left_to_ulpian: 1229 → 1227; m1118_gap_overlap: 1390 → 1387; no_lead: 4486 → 4480
 - readiness-tracker: original_replacement_obligations: 884 → 847; quotation_recheck_obligations: 884 → 847; ready_for_human_review: 1407 → 1411; text_step_provisional_working_text: 284 → 252
@@ -64,4 +65,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50311280271)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50325400070)
