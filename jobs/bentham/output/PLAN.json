@@ -94,18 +94,18 @@
       "id": "acquire.ONLY_COMPILED_TRANSCRIPTION_FOUND",
       "kind": "acquisition",
       "orders": 0,
-      "description": "Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy (tracker reach 169 includes undecided orders, which unlock nothing until they have a provisional status)",
+      "description": "Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy (tracker reach 166 includes undecided orders, which unlock nothing until they have a provisional status)",
       "notes": [],
       "expected_now": 0.0,
-      "fecundity": 0.3,
-      "value": 0.3,
+      "fecundity": 0.1,
+      "value": 0.1,
       "cost_usd": 0.0,
       "cost_basis": "machine or zero-agent work: no model tokens",
       "per_usd": Infinity,
       "cost_key": null,
       "within_budget": true,
       "cumulative_usd": 0.0,
-      "cumulative_value": 1.1,
+      "cumulative_value": 0.9,
       "share_of_week": null
     },
     {
@@ -131,7 +131,7 @@
       "cost_key": "review.per_submitted",
       "within_budget": true,
       "cumulative_usd": 0.46,
-      "cumulative_value": 2.3,
+      "cumulative_value": 2.1,
       "share_of_week": null
     },
     {
@@ -157,7 +157,7 @@
       "cost_key": "review.per_submitted",
       "within_budget": true,
       "cumulative_usd": 1.61,
-      "cumulative_value": 5.3,
+      "cumulative_value": 5.1,
       "share_of_week": null
     },
     {
@@ -183,16 +183,16 @@
       "cost_key": "wave.per_attempt",
       "within_budget": true,
       "cumulative_usd": 60.46,
-      "cumulative_value": 112.2,
+      "cumulative_value": 112.0,
       "share_of_week": null
     },
     {
       "id": "production.claim_ready.yes.fr",
       "kind": "production",
-      "orders": 222,
+      "orders": 223,
       "description": "Draft whole-lifecycle dossiers for provisional-YES, Federal Register-era orders whose original text (done or provisional) and counterevidence are done and whose clause inventory, ending/current basis and savings/residuals are open. Excludes orders held by an unretrieved shared source, a quarantined relationship or an open source audit, and the custody-stranded recovery orders.",
       "notes": [
-        "Larrey triage not applied: route not enforced: kit code changed since Larrey's back-test"
+        "Larrey triage not applied: Larrey triage is stale: computed on other claim-kit outputs than jobs/claim-kit/output/SUMMARY.json; run: python3 -I jobs/larrey-triage/larrey.py triage (zero tokens, under a minute)"
       ],
       "rate": {
         "key": "filed_per_attempt.yes.fr",
@@ -202,15 +202,15 @@
         "source": "research/excavator/claude-tribonian-2026-11-04/evidence/DISPOSITION.json"
       },
       "probe_cost_usd": 9.97,
-      "expected_now": 51.8,
+      "expected_now": 52.0,
       "fecundity": 0.0,
-      "value": 51.8,
-      "cost_usd": 73.81,
-      "cost_basis": "222 x 0.33 USD (attempted_order)",
-      "per_usd": 0.7017639141360343,
+      "value": 52.0,
+      "cost_usd": 74.15,
+      "cost_basis": "223 x 0.33 USD (attempted_order)",
+      "per_usd": 0.7017639141360342,
       "cost_key": "wave.per_attempt",
       "within_budget": true,
-      "cumulative_usd": 134.27,
+      "cumulative_usd": 134.61,
       "cumulative_value": 164.0,
       "share_of_week": null
     },
@@ -229,7 +229,7 @@
       "per_usd": 0.45700368125402885,
       "cost_key": "production.per_attempt",
       "within_budget": true,
-      "cumulative_usd": 134.98,
+      "cumulative_usd": 135.32,
       "cumulative_value": 164.3,
       "share_of_week": null
     },
@@ -239,7 +239,7 @@
       "orders": 11202,
       "description": "Assign a provisional YES/NO status with a whole-lifecycle dossier for orders the ledger has not decided (claim-kit undecided route, explicit empty status history). A contested or uncertain status is filed as such.",
       "notes": [
-        "Larrey triage not applied: route not enforced: kit code changed since Larrey's back-test"
+        "Larrey triage not applied: Larrey triage is stale: computed on other claim-kit outputs than jobs/claim-kit/output/SUMMARY.json; run: python3 -I jobs/larrey-triage/larrey.py triage (zero tokens, under a minute)"
       ],
       "rate": {
         "key": "filed_per_attempt.undecided",
@@ -257,7 +257,7 @@
       "per_usd": 0.30075596320115755,
       "cost_key": "wave.per_attempt",
       "within_budget": true,
-      "cumulative_usd": 3859.59,
+      "cumulative_usd": 3859.93,
       "cumulative_value": 1284.5,
       "share_of_week": null
     },
@@ -267,7 +267,7 @@
       "orders": 1032,
       "description": "Draft whole-lifecycle dossiers for provisional-NO, Federal Register-era orders whose original text (done or provisional) and counterevidence are done and whose clause inventory, ending/current basis and savings/residuals are open. Excludes orders held by an unretrieved shared source, a quarantined relationship or an open source audit, and the custody-stranded recovery orders.",
       "notes": [
-        "Larrey triage not applied: route not enforced: kit code changed since Larrey's back-test"
+        "Larrey triage not applied: Larrey triage is stale: computed on other claim-kit outputs than jobs/claim-kit/output/SUMMARY.json; run: python3 -I jobs/larrey-triage/larrey.py triage (zero tokens, under a minute)"
       ],
       "rate": {
         "key": "filed_per_attempt.no.fr",
@@ -285,7 +285,7 @@
       "per_usd": 0.10025198773371917,
       "cost_key": "wave.per_attempt",
       "within_budget": true,
-      "cumulative_usd": 4202.73,
+      "cumulative_usd": 4203.07,
       "cumulative_value": 1318.9,
       "share_of_week": null
     },
@@ -304,7 +304,7 @@
       "per_usd": 0.0,
       "cost_key": "production.per_attempt",
       "within_budget": true,
-      "cumulative_usd": 4202.73,
+      "cumulative_usd": 4203.07,
       "cumulative_value": 1318.9,
       "share_of_week": null
     },
@@ -322,7 +322,7 @@
       "per_usd": 0.0,
       "cost_key": null,
       "within_budget": true,
-      "cumulative_usd": 4202.73,
+      "cumulative_usd": 4203.07,
       "cumulative_value": 1318.9,
       "share_of_week": null
     },
@@ -340,7 +340,7 @@
       "per_usd": 0.0,
       "cost_key": null,
       "within_budget": true,
-      "cumulative_usd": 4202.73,
+      "cumulative_usd": 4203.07,
       "cumulative_value": 1318.9,
       "share_of_week": null
     },
@@ -358,7 +358,7 @@
       "per_usd": 0.0,
       "cost_key": null,
       "within_budget": true,
-      "cumulative_usd": 4202.73,
+      "cumulative_usd": 4203.07,
       "cumulative_value": 1318.9,
       "share_of_week": null
     },
@@ -376,7 +376,7 @@
       "per_usd": 0.0,
       "cost_key": null,
       "within_budget": true,
-      "cumulative_usd": 4202.73,
+      "cumulative_usd": 4203.07,
       "cumulative_value": 1318.9,
       "share_of_week": null
     }
