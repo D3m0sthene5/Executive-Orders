@@ -4351,7 +4351,7 @@
         "jobs/app-transcriptions/output/SOURCES.jsonl": 9902,
         "jobs/astra-source-retention/output/SOURCES.jsonl": 317,
         "jobs/cassiodorus/output/SOURCES.jsonl": 298,
-        "jobs/clark-discovery/output/SOURCES.jsonl": 11,
+        "jobs/clark-discovery/output/SOURCES.jsonl": 284,
         "jobs/clause-drafts/output/SOURCES.jsonl": 9798,
         "jobs/cotton-capture-custody/output/SOURCES.jsonl": 759,
         "jobs/cruden-fr-concordance/output/SOURCES.jsonl": 928,
@@ -4399,7 +4399,7 @@
         "stage21_acquisition_log": 406,
         "stage21_custody": 385
       },
-      "held_distinct_sha256": 61086,
+      "held_distinct_sha256": 61354,
       "job": "claim-checker",
       "job_limit": null,
       "legal_cutoff": "2026-10-14",
@@ -4471,24 +4471,24 @@
           "order_exists:out_of_universe_number_in_verbatim_quote": 97,
           "quote_verbatim:exact": 66630,
           "quote_verbatim:too_short_to_verify": 5130,
-          "source_held:custody_record_only": 35625,
+          "source_held:custody_record_only": 32207,
           "source_held:gpo_published_hash_match": 12428,
           "source_held:held_bytes_in_release_or_repo": 828,
-          "source_held:held_bytes_verified": 29751,
+          "source_held:held_bytes_verified": 33169,
           "source_identity:recorded_for_this_order": 78632,
-          "working_text_policy:invalid_working_text": 111663
+          "working_text_policy:invalid_working_text": 111929
         },
         "drafts_by_mechanical_result": {
-          "fail": 5165,
-          "pass": 8627,
+          "fail": 5179,
+          "pass": 8613,
           "pass_with_unverified": 1168
         },
-        "note": "jobs/claim-checker imported; 118501 held copies indexed (0 from CLAIM_DRAFTS_INPUTS folders)"
+        "note": "jobs/claim-checker imported; 118492 held copies indexed (0 from CLAIM_DRAFTS_INPUTS folders)"
       },
       "decided_orders_with_draft": 3801,
       "drafts_needing_only_judgment_plus_a_recorded_later_source_search": 0,
       "drafts_whose_only_remaining_gaps_are_judgment_fields": 1158,
-      "elapsed_seconds": 1016.0,
+      "elapsed_seconds": 1800.2,
       "establishes": "nothing legal: machine drafts and to-do lists only; no status, ledger or count is changed",
       "estimated_effort": {
         "large": 8087,
@@ -4578,7 +4578,7 @@
         "fragments_read:source-ladder": 0,
         "fragments_read:status-history": 7651,
         "fragments_read:theophilus-sources": 0,
-        "fragments_read:tischendorf-originals": 260,
+        "fragments_read:tischendorf-originals": 296,
         "fragments_read:wikisource-texts": 1639,
         "fragments_read:youngstown-courts": 1170,
         "fragments_unusable": 11749,
@@ -4603,7 +4603,7 @@
         "sources_read:indian-reservations-1912": 0,
         "sources_read:isthmian-canal-1911": 0,
         "sources_read:later-events": 16791,
-        "sources_read:lewis-originals": 862,
+        "sources_read:lewis-originals": 861,
         "sources_read:mabillon-held-printings": 2039,
         "sources_read:namier": 0,
         "sources_read:norton": 0,
@@ -4885,7 +4885,7 @@
         {
           "complete": true,
           "entry": {
-            "checked_on": "2026-12-18",
+            "checked_on": "2026-12-19",
             "query_or_scope": "the full name of the person this order concerns (given name, any middle names or initials, surname; also 'Surname, Given'), case-insensitive, in every other held order text; 82 census orders have no held text and were not searched; 298 of 2247 one-person orders had no parsable name and were not searched (SEARCH_COVERAGE.csv); a match is a name match, not an identity authentication",
             "repository": "held order texts in this repository (32816 text files for 14921 of 15003 census orders, produced by app-executive-orders, csc-annual-reports, fr-originals, hathi-gpo-orders, indian-reservations-1912, isthmian-canal-1911, numbered-early-orders, ofr-compilations, pinakes-proquest-ingest, richardson-volumes, wikisource-texts)",
             "searched_by": "jobs/namier (machine search)"
@@ -5602,7 +5602,7 @@
         "distinct_dates": 121,
         "rows": 197
       },
-      "generated_utc": "2026-12-18T16:50:51Z",
+      "generated_utc": "2026-12-19T19:02:49Z",
       "handoff_to_lewis": {
         "by_class": {
           "cited_but_unknown": 5,
@@ -8480,10 +8480,10 @@
       "readiness_rows_missing_from_register": [],
       "ready_for_human_review": 1407,
       "register_generated_utc": "2026-12-19T02:47:03Z",
-      "tracker_commit": "c7186883b4b106bbe9b58af628b88d99664d6515",
-      "tracker_finished_utc": "2026-12-19T18:46:43Z",
+      "tracker_commit": "9ec6d7b961fc67b5dd1b415bfdf2f4bf49180077",
+      "tracker_finished_utc": "2026-12-19T20:51:54Z",
       "tracker_result": "succeeded",
-      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50519501359",
+      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50531863296",
       "unnumbered_series_estimate_95": null,
       "unnumbered_series_observed": 1816,
       "with_provisional_status": 3801
@@ -9939,7 +9939,7 @@
         "jobs/tischendorf-originals/fingerprint.py": "de1fdea0ba41f2ac0dfbc338a581d037385a1da18bbe66e0a2e81e35feb44fd4",
         "jobs/tischendorf-originals/tischendorf.py": "ac89ca38e0bb0ad12c3e1e65339a02452d20e6be08cb6acd5e0b605e3181e3ce"
       },
-      "seconds": 45,
+      "seconds": 52,
       "strong": 1789,
       "strong_rules": "own number heading or closing tag on the pages (an OCR-damaged or mid-line heading only with a text score >= 0.6; in a compilation that prints no numbers, the signing date), text fingerprint score >= 0.5, distinctive fingerprint (>= 8 rare shingles), government-printed source, and no planted control failed this run; scored on the order's own printed segment (between the previous closing number tag and its own); and the claimed order's text beats every order numbered within 3 of it by at least 0.15",
       "targets": 2039,
@@ -13696,7 +13696,7 @@
         "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 44
       },
       "formal_revocation_after_earlier_cessation": 80,
-      "generation_id": "50519501359-1:2773637ae6d3ed8ea3e54f66ee1027c889ea1312b2a75bd6b9afdb4d53f16d00",
+      "generation_id": "50531863296-1:146d39d21087c3ab97dfcb9945d838fcb15f4d6a3c29ebb0754c7eb2152142bb",
       "historical_census_candidates_OUTSIDE_DENOMINATOR": {
         "LOC_items_with_original_page_images": 3,
         "LOC_transcribed_items": 0,
