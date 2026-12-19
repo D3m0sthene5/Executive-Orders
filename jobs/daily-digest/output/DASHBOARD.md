@@ -1,6 +1,6 @@
 # Executive Orders — current research dashboard
 
-Generated 2026-12-18 17:22 EST. Legal cutoff: **2026-10-14** (America/New_York).
+Generated 2026-12-18 21:47 EST. Legal cutoff: **2026-10-14** (America/New_York).
 
 Readiness below is the latest published tracker generation. Exact claim-receipt coverage is reported separately; matching versions alone does not verify every source or policy input.
 
@@ -63,7 +63,7 @@ File acquisition and machine text do not establish legal conclusions or independ
 
 ## Provenance and interpretation
 
-Dashboard run input commit: `6fa29f15f9cb7d88a89b08a9085050a4af63980e`. The JSON records SHA-256 hashes of the exact files read, including outputs regenerated during the same run.
+Dashboard run input commit: `8cf22907f979db143ee562bbded63611aab15ccc`. The JSON records SHA-256 hashes of the exact files read, including outputs regenerated during the same run.
 
 | Input | Published generation | Source |
 |---|---|---|
