@@ -1,4 +1,4 @@
-# POLYA compare (generated; repo_head e51df01de2be30e74046b5d3ae68bf40b25af0ef)
+# POLYA compare (generated; repo_head ed664bfa3bda551a0fa7838572c96e68da02dc11)
 
 Pool: 15003 orders, 1411 ready, 13592 not ready (2390 decided, 11202 undecided). Reach is not yield.
 
@@ -17,7 +17,7 @@ Pool: 15003 orders, 1411 ready, 13592 not ready (2390 decided, 11202 undecided).
 
 Distinct not-ready orders reached across nonbaseline frames: 13592 (deduplicated union).
 Potential is conditional on completing all affected clauses. Realized readiness change is unmeasured. A single blocker category can require several research actions.
-Input snapshot SHA-256: 65f56394682be0359409db3c1666e4d2206c8a769c0276437d529617b733d91e
+Input snapshot SHA-256: 40f75b90a2fecab974d6219669d33f25aba2e38b14570950f3abaa4647d10443
 
 | step | open (not ready) | open (decided, not ready) | views reaching orders with it open |
 |---|---:|---:|---|
