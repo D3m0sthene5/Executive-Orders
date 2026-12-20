@@ -4351,7 +4351,7 @@
         "jobs/app-transcriptions/output/SOURCES.jsonl": 9902,
         "jobs/astra-source-retention/output/SOURCES.jsonl": 317,
         "jobs/cassiodorus/output/SOURCES.jsonl": 298,
-        "jobs/clark-discovery/output/SOURCES.jsonl": 275,
+        "jobs/clark-discovery/output/SOURCES.jsonl": 11,
         "jobs/clause-drafts/output/SOURCES.jsonl": 9798,
         "jobs/cotton-capture-custody/output/SOURCES.jsonl": 759,
         "jobs/cruden-fr-concordance/output/SOURCES.jsonl": 928,
@@ -4368,7 +4368,7 @@
         "jobs/isthmian-canal-1911/data/PROVENANCE.json": 1,
         "jobs/isthmian-canal-1911/output/FRAGMENTS.jsonl": 105,
         "jobs/later-events/output/SOURCES.jsonl": 16791,
-        "jobs/lewis-originals/output/SOURCES.jsonl": 6,
+        "jobs/lewis-originals/output/SOURCES.jsonl": 7,
         "jobs/mabillon-held-printings/output/SOURCES.jsonl": 2039,
         "jobs/numbered-early-orders/output/SOURCES.jsonl": 197,
         "jobs/ofr-codification-1989/data/PROVENANCE.json": 1,
@@ -4399,7 +4399,7 @@
         "stage21_acquisition_log": 406,
         "stage21_custody": 385
       },
-      "held_distinct_sha256": 60682,
+      "held_distinct_sha256": 60437,
       "job": "claim-checker",
       "job_limit": null,
       "legal_cutoff": "2026-10-14",
@@ -5602,7 +5602,7 @@
         "distinct_dates": 121,
         "rows": 197
       },
-      "generated_utc": "2026-12-19T19:55:07Z",
+      "generated_utc": "2026-12-20T21:45:03Z",
       "handoff_to_lewis": {
         "by_class": {
           "cited_but_unknown": 5,
@@ -8480,10 +8480,10 @@
       "readiness_rows_missing_from_register": [],
       "ready_for_human_review": 1411,
       "register_generated_utc": "2026-12-19T21:07:26Z",
-      "tracker_commit": "ed664bfa3bda551a0fa7838572c96e68da02dc11",
-      "tracker_finished_utc": "2026-12-20T21:53:16Z",
+      "tracker_commit": "2e995e8e3ce5734a343612e4628dfc3e7c4d307b",
+      "tracker_finished_utc": "2026-12-20T22:54:55Z",
       "tracker_result": "succeeded",
-      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50677991019",
+      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50685214210",
       "unnumbered_series_estimate_95": null,
       "unnumbered_series_observed": 1816,
       "with_provisional_status": 3801
@@ -9290,11 +9290,11 @@
         "jobs/llull/kit_features.py": "cf9b2522ef4b1cf9d4a87b9f60b330a6eaae10e233c84bb33d25817fbd055314",
         "jobs/llull/llull.py": "001b1391aacbdb53ba44a8f708c68320f6303653ec234ca5178c503392da64f7"
       },
-      "gates_commit": "e51df01de2be30e74046b5d3ae68bf40b25af0ef",
-      "generated_at": "2026-12-20T19:44:24Z",
+      "gates_commit": "ed664bfa3bda551a0fa7838572c96e68da02dc11",
+      "generated_at": "2026-12-20T21:31:27Z",
       "inputs": {
         "claim_kit_summary_sha256": "8413016a484704785ff7b52d14105759b16f083c1572b2eacab9df0af4afec9d",
-        "tracker_sha256": "5db74ff0cc189b8a59c11c91c09cd63882a642525cfd567a90ff347d9455f51f"
+        "tracker_sha256": "074972defabed9c6d169e257e6fa3f5b803fda2f1a31ae1b6aa9d1d8f277f62b"
       },
       "kit_rules_loaded": [
         "own_text.records",
@@ -9460,17 +9460,19 @@
     },
     "lewis-originals": {
       "by_owner": {
-        "agent_check": 211,
-        "machine_job": 1,
+        "agent_check": 240,
+        "machine_job": 12,
         "owner": 185
       },
       "fragments_written": 0,
-      "generated_utc": "2026-12-19T20:29:56Z",
+      "generated_utc": "2026-12-20T21:53:27Z",
       "handoff": {
-        "all_proposals": 3,
+        "all_proposals": 29,
         "states": {
-          "queued_retry_later": 1,
-          "retrieval_recorded_needs_review": 2
+          "queued_exhausted_proposed": 1,
+          "queued_result_not_published": 8,
+          "queued_retry_later": 3,
+          "retrieval_recorded_needs_review": 17
         },
         "unqueued_proposals": 0
       },
@@ -9506,10 +9508,12 @@
       },
       "pypdf_available": true,
       "routes": {
-        "federal_register:fr_era_not_in_ofr_catalog": 51,
-        "federal_register:in_ofr_catalog_no_citation": 6,
-        "federal_register:queued_retry_later": 1,
-        "federal_register:retrieval_recorded_needs_review": 2,
+        "federal_register:fr_era_not_in_ofr_catalog": 60,
+        "federal_register:in_ofr_catalog_no_citation": 11,
+        "federal_register:queued_exhausted_proposed": 1,
+        "federal_register:queued_result_not_published": 8,
+        "federal_register:queued_retry_later": 3,
+        "federal_register:retrieval_recorded_needs_review": 17,
         "gpo_bound_volumes:in_volume_range_not_found": 2,
         "proquest_local:pinakes_file_record_pages_unchecked": 150,
         "proquest_phrase_search:manual_lead": 184,
@@ -9519,9 +9523,9 @@
         "by_reason": {
           "clark_identified": 1,
           "clark_identified_not_in_universe": 15,
-          "transcription_only": 381
+          "transcription_only": 421
         },
-        "orders": 397
+        "orders": 437
       },
       "what_this_is_not": "Leads and byte facts only. No readiness step, count, custody grade or legal status changes here."
     },
@@ -13690,7 +13694,7 @@
         "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 39
       },
       "formal_revocation_after_earlier_cessation": 80,
-      "generation_id": "50677991019-1:1e94f9a7fc5b92c8c21b7681e959758343440d3aedfbe313fdac2f5b17379c89",
+      "generation_id": "50685214210-1:705b2237ce707a36ef65baf128745b247e94f66222799816b05a2e965c34867a",
       "historical_census_candidates_OUTSIDE_DENOMINATOR": {
         "LOC_items_with_original_page_images": 3,
         "LOC_transcribed_items": 0,
