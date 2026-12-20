@@ -1,16 +1,16 @@
 # Daily research digest
 
-New York date: 2026-12-19. Generated mechanically; all findings remain provisional.
+New York date: 2026-12-20. Generated mechanically; all findings remain provisional.
 
 ## Tracker headline
 
 # Readiness tracker
 
-**Numbered series: ready for human review 1,407 of 15,003 orders (9.4%)**
+**Numbered series: ready for human review 1,411 of 15,003 orders (9.4%)**
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `50577682125-1:7b2c55bbcae03d320dc28ab29df1e6ccfd9653af740a68732985e53d638a86a6` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `50595474729-1:b79a9f938e00cad8d26a0d74a722bcb4f3717166485cb761002c53b7edbcd9d1` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -18,32 +18,25 @@ source or a claim that passes the Stage 19 claim gate, or is recorded as searche
 
 Orders with a provisional YES/NO status: 3,801. The other 11,202 have not been researched yet.
 
-Ready by text evidence: {'original_supported': 854, 'transcription_dependent': 551, 'custody_text_only': 2}. Provisional working texts do not authenticate originals.
-Outstanding original replacement obligations: 884; quotation rechecks: 884. These remain work after readiness.
+Ready by text evidence: {'original_supported': 858, 'transcription_dependent': 551, 'custody_text_only': 2}. Provisional working texts do not authenticate originals.
+Outstanding original replacement obligations: 847; quotation rechecks: 847. These remain work after readiness.
 
-Text step provisional on a confirmed working text (separate from `done`, never an original; owner ruling 2026-10-31): 284. Confirmations rejected: {'grade_not_a_working_text_grade': 1, 'not_confirmed': 145}.
+Text step provisional on a confirmed working text (separate from `done`, never an original; owner ruling 2026-10-31): 252. Confirmations rejected: {'grade_not_a_working_text_grade': 1, 'not_confirmed': 145}.
 
 ## Changes since the previous day
 
-Comparison snapshot: 2026-12-18; intervening runs may be absent.
-- claim-checker: claims_all_checks_passed: 1910 → 1904; claims_mechanical_fail: 76 → 82; claims_mechanical_pass: 1996 → 1990; held_distinct_sha256: 61104 → 60682
-- family-rules: saved_texts_scanned: 95903 → 92828
-- gessner-cards: one_step_from_ready: 177 → 176; ready_for_human_review: 1411 → 1407
-- lachmann: assessed: 956 → 955; complete_text_confirmed: 830 → 860; confirmed: 778 → 809; in_scope: 956 → 955
-- lambertini: pool_LAMBC: 586 → 588
-- linnaeus-types: cruden_targets: 2073 → 2076; cs_one_person_left_to_ulpian: 1227 → 1229; m1118_gap_overlap: 1387 → 1390; no_lead: 4480 → 4486
-- readiness-tracker: original_replacement_obligations: 850 → 884; quotation_recheck_obligations: 850 → 884; ready_for_human_review: 1411 → 1407; text_step_provisional_working_text: 255 → 284
-- selden-fr-citers: targets_total: 13045 → 13041
-- shepard-citations: land_targets: 3560 → 3558; land_targets_with_any_edge: 1080 → 1079
-- source-ladder: attempts_logged: 178 → 184; bytes_downloaded: 96739146 → 96733567; embedded_cite_items: 9 → 10; http_requests: 55 → 62
-- tischendorf-originals: bytes_downloaded: 1305853647 → 854021390; leads: 185 → 184; replacement_strong: 71 → 39; replacement_targets: 736 → 702
-- tsiolkovsky-trajectory: W_hours: 7074.0 → 7075.2; a_hours_per_day2_latest: 0.04 → -1.04; days: 63 → 64; generations: 342 → 350
+Comparison snapshot: 2026-12-19; intervening runs may be absent.
+- claim-checker: claims_all_checks_passed: 1904 → 1910; claims_mechanical_fail: 82 → 76; claims_mechanical_pass: 1990 → 1996
+- gessner-cards: one_step_from_ready: 176 → 177; ready_for_human_review: 1407 → 1411
+- readiness-tracker: original_replacement_obligations: 884 → 847; quotation_recheck_obligations: 884 → 847; ready_for_human_review: 1407 → 1411; text_step_provisional_working_text: 284 → 252
+- selden-fr-citers: bytes_downloaded: 855827 → 854331; failures: 0 → 1; requests: 71 → 87; targets_total: 13041 → 13045
+- tischendorf-originals: bytes_downloaded: 854021390 → 1305853647; leads: 184 → 185; replacement_strong: 39 → 71; replacement_targets: 702 → 736
 
 ## Top shared unlocks
 
 - orders_unblocked: 431; kind: machine_job; action: Re-fetch the PDFs Opus downloaded but left out of its release: add their URLs to research/readiness/FETCH_QUEUE.jsonl; blocker: OPUS_MEDIA_REFETCH_NEEDED
-- orders_unblocked: 97; kind: machine_job; action: Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy; blocker: ONLY_COMPILED_TRANSCRIPTION_FOUND
-- orders_unblocked: 39; kind: agent_check; action: Check the page location of fr-originals and official-compilation finds marked medium/low confidence; blocker: ORIGINAL_FOUND_NEEDS_PAGE_CHECK
+- orders_unblocked: 169; kind: machine_job; action: Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy; blocker: ONLY_COMPILED_TRANSCRIPTION_FOUND
+- orders_unblocked: 73; kind: agent_check; action: Check the page location of fr-originals and official-compilation finds marked medium/low confidence; blocker: ORIGINAL_FOUND_NEEDS_PAGE_CHECK
 - orders_unblocked: 17; kind: agent_check; action: Compare the ProQuest replica scan's pages with the order (pinakes-proquest-ingest ORDERS.csv, texts/) and use the scan as provisional working text under the 2026-10-21 owner rulings (proquest-request, transcription-as-text), disclosed and rechecked against an original when one is held; blocker: ARCHIVAL_REPLICA_FOUND_NEEDS_PAGE_CHECK
 - orders_unblocked: 10; kind: one_source; action: Retrieve shared source EO::4314; blocker: SHARED_SOURCE_NOT_RETRIEVED:EO::4314
 - orders_unblocked: 6; kind: one_source; action: Retrieve shared source EO::6868; blocker: SHARED_SOURCE_NOT_RETRIEVED:EO::6868
@@ -68,4 +61,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50577682125)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50595474729)
