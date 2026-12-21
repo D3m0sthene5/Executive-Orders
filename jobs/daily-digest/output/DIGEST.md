@@ -10,7 +10,7 @@ New York date: 2026-12-21. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `50803124871-1:35529675d45c9f209833db6b4343edc25dae1884c2bdd319308ea8d921ebaff3` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `50830071415-1:0815432a4eb1e2f2d00761f464ecbf82e915ac5f7cfa11aa2178ae3b90dde39d` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -26,7 +26,7 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 ## Changes since the previous day
 
 Comparison snapshot: 2026-12-20; intervening runs may be absent.
-- claim-checker: claims_all_checks_passed: 1910 → 1904; claims_mechanical_fail: 76 → 82; claims_mechanical_pass: 1996 → 1990
+- claim-checker: claims_all_checks_passed: 1910 → 1904; claims_mechanical_fail: 76 → 82; claims_mechanical_pass: 1996 → 1990; held_distinct_sha256: 61164 → 61455
 - family-rules: saved_texts_scanned: 92792 → 92931
 - gessner-cards: one_step_from_ready: 177 → 176; ready_for_human_review: 1411 → 1407
 - lachmann: assessed: 956 → 955; complete_text_confirmed: 830 → 860; confirmed: 778 → 809; in_scope: 956 → 955
@@ -64,4 +64,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50803124871)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/50830071415)
