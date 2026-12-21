@@ -1,8 +1,8 @@
 # Excavator baseline and next work
 
-Legal cutoff: 2026-10-14. Inputs: `4c0dbddd38929bdb0e93fb0bc6909b8ce431534b1c378ccdb5aedb4fea0b97e1`.
+Legal cutoff: 2026-10-14. Inputs: `1ad1b0a322297ecb3226d760c7e370ccda8efd00b31de8098b32417e945535d5`.
 
-Verified committed tracker: 15,003 identities; 11,202 undecided; 1411 ready for human review.
+Verified committed tracker: 15,003 identities; 11,202 undecided; 1407 ready for human review.
 
 ## Ranked bounded source pass
 
