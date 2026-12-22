@@ -10,7 +10,7 @@ New York date: 2026-12-22. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `51023993512-1:a4306e5caa2cc38c2c92e117569c590c33be88ddf2182214c07f897a02d6a506` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `51035524973-1:abb5b6c8158039d2e52e3aa1de65967028348edda75d959af6ff28062259d231` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -27,9 +27,10 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 
 Comparison snapshot: 2026-12-21; intervening runs may be absent.
 - claim-checker: claims_all_checks_passed: 1904 → 1910; claims_mechanical_fail: 82 → 76; claims_mechanical_pass: 1990 → 1996
+- family-rules: saved_texts_scanned: 92931 → 96155
 - gessner-cards: one_step_from_ready: 176 → 177; ready_for_human_review: 1407 → 1411
 - readiness-tracker: original_replacement_obligations: 884 → 847; quotation_recheck_obligations: 884 → 847; ready_for_human_review: 1407 → 1411; text_step_provisional_working_text: 284 → 252
-- source-ladder: http_requests: 62 → 60; pool_network_requests: 61 → 59; retained_prior_attempt_records: 6995 → 7058
+- source-ladder: http_requests: 62 → 59; pool_network_requests: 61 → 58; retained_prior_attempt_records: 6995 → 7121
 - tischendorf-originals: bytes_downloaded: 854021390 → 744317842; leads: 184 → 185; replacement_strong: 39 → 71; replacement_targets: 702 → 736
 - tsiolkovsky-trajectory: W_hours: 7074.0 → 7076.5; a_hours_per_day2_latest: 0.75 → 1.16; days: 65 → 67; generations: 360 → 381
 
@@ -62,4 +63,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51023993512)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51035524973)
