@@ -6,11 +6,11 @@ New York date: 2026-12-22. Generated mechanically; all findings remain provision
 
 # Readiness tracker
 
-**Numbered series: ready for human review 1,411 of 15,003 orders (9.4%)**
+**Numbered series: ready for human review 1,410 of 15,003 orders (9.4%)**
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `51128873713-1:30d43d44cd2a6e66866d717479d8e7e3ab5e7c17469ffd825b4c3ec8c4ec4fe6` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `51147000793-1:74b0f74efe96443e95f91bddaaea1165a93372d85d99ee607f6c42fa08d99383` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -18,7 +18,7 @@ source or a claim that passes the Stage 19 claim gate, or is recorded as searche
 
 Orders with a provisional YES/NO status: 3,801. The other 11,202 have not been researched yet.
 
-Ready by text evidence: {'original_supported': 858, 'transcription_dependent': 551, 'custody_text_only': 2}. Provisional working texts do not authenticate originals.
+Ready by text evidence: {'original_supported': 858, 'transcription_dependent': 551, 'custody_text_only': 1}. Provisional working texts do not authenticate originals.
 Outstanding original replacement obligations: 850; quotation rechecks: 850. These remain work after readiness.
 
 Text step provisional on a confirmed working text (separate from `done`, never an original; owner ruling 2026-10-31): 255. Confirmations rejected: {'grade_not_a_working_text_grade': 1, 'not_confirmed': 177}.
@@ -26,15 +26,16 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 ## Changes since the previous day
 
 Comparison snapshot: 2026-12-21; intervening runs may be absent.
-- claim-checker: claims_all_checks_passed: 1904 → 1910; claims_mechanical_fail: 82 → 76; claims_mechanical_pass: 1990 → 1996; held_distinct_sha256: 61412 → 60436
+- claim-checker: claims_all_checks_passed: 1904 → 1909; claims_mechanical_fail: 82 → 77; claims_mechanical_pass: 1990 → 1995; held_distinct_sha256: 61412 → 60357
 - family-rules: saved_texts_scanned: 92931 → 92993
-- gessner-cards: one_step_from_ready: 176 → 177; ready_for_human_review: 1407 → 1411
+- gessner-cards: one_step_from_ready: 176 → 177; ready_for_human_review: 1407 → 1410
 - lachmann: assessed: 955 → 956; complete_text_confirmed: 860 → 830; confirmed: 809 → 778; in_scope: 955 → 956
 - lambertini: pool_LAMBC: 588 → 586
-- readiness-tracker: original_replacement_obligations: 884 → 850; quotation_recheck_obligations: 884 → 850; ready_for_human_review: 1407 → 1411; text_step_provisional_working_text: 284 → 255
+- readiness-tracker: original_replacement_obligations: 884 → 850; quotation_recheck_obligations: 884 → 850; ready_for_human_review: 1407 → 1410; text_step_provisional_working_text: 284 → 255
 - selden-fr-citers: bytes_downloaded: 0 → 855827; requests: 0 → 75; targets_total: 13045 → 13041
 - shepard-citations: land_targets: 3558 → 3560; land_targets_with_any_edge: 1079 → 1080
 - source-ladder: http_requests: 62 → 59; pool_network_requests: 61 → 58; retained_prior_attempt_records: 6995 → 7121
+- theophilus-sources: failures_total: 51 → 726; orders_named_in_notices: 162 → 0
 - tischendorf-originals: bytes_downloaded: 854021390 → 744317842; leads: 184 → 185; replacement_strong: 39 → 71; replacement_targets: 702 → 736
 - tsiolkovsky-trajectory: W_hours: 7074.0 → 7076.5; a_hours_per_day2_latest: 0.75 → 1.16; days: 65 → 67; generations: 360 → 381
 - x1-class-engine: modern_families_5_plus: 211 → 212
@@ -68,4 +69,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51128873713)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51147000793)

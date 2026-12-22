@@ -6,26 +6,26 @@ possible, and the Stage 19 gate's structure is met. **It is not a legal conclusi
 
 - Claims checked: 2074 (parse errors: 0)
 - Orders with a claim (latest claim per order): 1697
-- All checks passed: 1910
-- Mechanical checks passed: 1996; with unverifiable items: 2; failed: 76
+- All checks passed: 1909
+- Mechanical checks passed: 1995; with unverifiable items: 2; failed: 77
 - Structural gate passed: 1984
 
 ## Source references
 
-- custody_record_only: 25
-- custody_text_only: 18
-- custody_text_only_disclosed: 2
-- custody_text_only_disclosure_mismatch: 2
+- custody_record_only: 30
+- custody_text_only: 13
+- custody_text_only_disclosed: 1
+- custody_text_only_disclosure_mismatch: 3
 - gpo_published_hash_match: 11014
 - held_bytes_in_release_or_repo: 123
 - held_bytes_verified: 17020
 
 ## Quotations
 
-- exact: 36307
+- exact: 36302
 - normalised: 11
 - not_found: 7
-- source_text_not_available: 22
+- source_text_not_available: 27
 
 ## Claims with problems (first 100)
 
@@ -77,6 +77,7 @@ possible, and the Stage 19 gate's structure is met. **It is not a legal conclusi
 | `research/readiness/claims/astra-source-first-2026-10-24.jsonl:3` | EO:11376 | structural_gate:clause_0_first_end@-; structural_gate:whole_order_end_evidence@-; structural_gate:savings_residuals_evidence@-; structural_gate:bounded_later_search@-; structural_gate:unresolved_material_gaps@- |
 | `research/readiness/claims/astra-source-first-2026-10-24.jsonl:5` | EO:11829 | structural_gate:clause_0_first_end@-; structural_gate:clause_1_first_end@-; structural_gate:clause_2_first_end@-; structural_gate:clause_3_first_end@-; structural_gate:whole_order_end_evidence@-; structural_gate:savings_residuals_evidence@- ... |
 | `research/readiness/claims/astra-source-first-2026-10-24.jsonl:6` | EO:11853 | structural_gate:clause_0_first_end@-; structural_gate:whole_order_end_evidence@-; structural_gate:savings_residuals_evidence@-; structural_gate:bounded_later_search@-; structural_gate:unresolved_material_gaps@- |
+| `research/readiness/claims/baldus-2026-11-25-baldus-y18.jsonl:1` | EO:13959 | source_held:custody_text_only_disclosure_mismatch@custody_text_only_sources |
 | `research/readiness/claims/baldus-2026-11-25-baldus-y18.jsonl:2` | EO:14014 | source_held:custody_text_only_disclosure_mismatch@custody_text_only_sources |
 | `research/readiness/claims/baldus-2026-11-25-baldus-y18.jsonl:3` | EO:14059 | source_held:custody_text_only_disclosure_mismatch@custody_text_only_sources |
 | `research/readiness/claims/claude-2026-10-18-codif-b0.jsonl:1` | EO:11262 | structural_gate:clause_0_first_end@-; structural_gate:unresolved_material_gaps@- |
@@ -130,7 +131,6 @@ possible, and the Stage 19 gate's structure is met. **It is not a legal conclusi
 | `research/readiness/claims/claude-2026-10-18-codif-b7.jsonl:17` | EO:11973 | structural_gate:clause_0_first_end@-; structural_gate:clause_1_first_end@-; structural_gate:clause_2_first_end@-; structural_gate:clause_3_first_end@-; structural_gate:clause_4_first_end@-; structural_gate:clause_5_first_end@- ... |
 | `research/readiness/claims/claude-2026-10-18-codif-b7.jsonl:18` | EO:11998 | structural_gate:clause_0_first_end@-; structural_gate:clause_1_first_end@-; structural_gate:clause_2_first_end@-; structural_gate:clause_3_first_end@-; structural_gate:clause_4_first_end@-; structural_gate:clause_5_first_end@- ... |
 | `research/readiness/claims/claude-2026-10-18-codif-b7.jsonl:19` | EO:7972 | structural_gate:clause_0_first_end@-; structural_gate:clause_1_first_end@-; structural_gate:clause_2_first_end@-; structural_gate:clause_4_first_end@-; structural_gate:clause_5_first_end@-; structural_gate:clause_6_first_end@- ... |
-| `research/readiness/claims/claude-2026-10-18-codif-b7.jsonl:20` | EO:8018 | structural_gate:clause_0_first_end@-; structural_gate:whole_order_end_evidence@-; structural_gate:savings_residuals_evidence@-; structural_gate:unresolved_material_gaps@- |
 
 ## Source identity (is the cited original this order's?)
 
