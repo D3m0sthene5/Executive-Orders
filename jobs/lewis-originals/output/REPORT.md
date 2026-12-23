@@ -1,6 +1,6 @@
 # Lewis: originals for transcription-only orders
 
-Generated 2026-12-23T14:07:20Z. Leads and verified file facts; no count or grade changes.
+Generated 2026-12-23T14:34:22Z. Leads and verified file facts; no count or grade changes.
 
 **Scope: 397 orders** (clark_identified 1, clark_identified_not_in_universe 15, transcription_only 381).
 
@@ -62,21 +62,21 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 
 ## Web search (online stage)
 
-1 of 397 targets advanced this run (0 never searched yet); 18 of 12 requests used. 53330 hits on file, 1105 pages confirmed to name the order (449 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
+100 of 397 targets advanced this run (0 never searched yet); 870 of 1500 requests used. 54534 hits on file, 1105 pages confirmed to name the order (449 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
 
 | Engine | Status |
 |---|---|
 | bing_api | needs_key |
 | bing_rss | blocked_by_robots_txt |
-| brave_api | not_tried |
+| brave_api | error |
 | brave_html | blocked_by_robots_txt |
-| duckduckgo_html | error |
-| duckduckgo_lite | error |
-| federal_register_api | not_tried |
+| duckduckgo_html | http_403 |
+| duckduckgo_lite | http_403 |
+| federal_register_api | ok |
 | google_books | http_429 |
 | google_cse | needs_key |
-| govinfo_search_page | not_tried |
-| hathitrust_catalog | not_tried |
+| govinfo_search_page | blocked_by_robots_txt |
+| hathitrust_catalog | blocked_by_robots_txt |
 | internet_archive | ok |
 | loc_books | ok |
 | loc_manuscripts | ok |
@@ -84,8 +84,8 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 | marginalia | error |
 | mojeek_html | blocked_by_robots_txt |
 | nara_catalog | needs_key |
-| presidency_project | not_tried |
+| presidency_project | ok |
 | serpapi_google | needs_key |
-| wikipedia_search | not_tried |
-| wikisource_search | not_tried |
+| wikipedia_search | blocked_by_robots_txt |
+| wikisource_search | blocked_by_robots_txt |
 | yandex_html | blocked_by_robots_txt |
