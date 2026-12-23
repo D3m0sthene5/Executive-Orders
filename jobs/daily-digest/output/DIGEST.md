@@ -32,6 +32,7 @@ Comparison snapshot: 2026-12-22; intervening runs may be absent.
 - readiness-tracker: original_replacement_obligations: 852 → 884; quotation_recheck_obligations: 852 → 884; text_step_provisional_working_text: 252 → 284; working_text_confirmations_counting: 778 → 809
 - source-ladder: http_requests: 59 → 64; pool_network_requests: 58 → 63; retained_prior_attempt_records: 7121 → 7247
 - tsiolkovsky-trajectory: W_hours: 7076.5 → 7074.9; a_hours_per_day2_latest: 1.16 → -1.04; days: 67 → 68; generations: 381 → 393
+- x1-class-engine: modern_families_5_plus: 212 → 211
 
 ## Top shared unlocks
 
@@ -62,4 +63,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51336458179)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51348855637)
