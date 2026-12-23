@@ -1,13 +1,13 @@
 {
   "generated_from": {
-    "jobs/readiness-tracker/output/READINESS_BY_ORDER.csv": "b3038214287d9ac4ecf7773f712b04797b649a8af37020bbe9ac61db65e9161d",
-    "jobs/readiness-tracker/output/TRACKER.md": "72efeac5d4f3d3ae259f4ca356c039f3a6ec532c8d31603021a6fc933ea687ac",
-    "jobs/readiness-tracker/output/SHARED_UNLOCKS.csv": "f09bb4a2ebdcdd0ed76f699c08b792673bdab30c8f36704c0a71233764ec21e5",
-    "jobs/polya/output/CANDIDATE_ACTIONS.json": "a94240a671dfe67ace77e1224978890a0022c4cd8c48128127d2eb0615e736ae",
-    "jobs/polya/output/COMPARE.json": "38998dee77841dbd3457ee59ddba548150214ed2004d3b7f81de31a684f3de21",
+    "jobs/readiness-tracker/output/READINESS_BY_ORDER.csv": "2e1db6d602d470607b4f792a93a96b9070e01d2365477b8e803316f49987adae",
+    "jobs/readiness-tracker/output/TRACKER.md": "3181fc9394dee60d2d5ff80abd71d2bb0ae8264e006d4760bb1cbf61dcb541f8",
+    "jobs/readiness-tracker/output/SHARED_UNLOCKS.csv": "4ec91e18c56b952fbd35c6186e94f9be7292be1e379709e5185d31391ff43235",
+    "jobs/polya/output/CANDIDATE_ACTIONS.json": "bb94b50bded5134df87d9aad3490bb60966fb52a80d195857d2f39c4d7eedb33",
+    "jobs/polya/output/COMPARE.json": "02fc84b1e267969efe2e547d2159503cd6d88c6a2142a5c1a33898374ac97659",
     "research/excavator/claude-tribonian-2026-11-04/evidence/DISPOSITION.json": "688bd3c450081288a998382e30e330ed0b51e8bfc6ce712090a6c46f9eeeee4d",
     "research/excavator/claude-tribonian-2026-11-04/REPORT.md": "6ae4b9e7ebfda4b74f02dc670f483fcea4b1874528c378448786641bcc073fd8",
-    "jobs/larrey-triage/output/GATES.jsonl": "cb31592e6d182f53bcb5f54185592ff540b41a5333db0a0d94209bd8e87132e2",
+    "jobs/larrey-triage/output/GATES.jsonl": "e3f3a125406381f64cd4b533dd1bc6db0ca48cf1d80ecc3944147d200e0cba77",
     "jobs/linnaeus-types/output/SUMMARY.json": "02a499929b574714c2ac903b9e19b9a43de0cc800f6683c894fd3040d34a0481"
   },
   "pool": {
@@ -45,7 +45,7 @@
           "larrey_route": "decided_lifecycle",
           "larrey_level": "hard",
           "larrey_enforced": false,
-          "larrey_summary_sha256": "826403231d2e92dde72b96511358703e57a7edc7720f5ce8a088ada7416d45d3",
+          "larrey_summary_sha256": "92963fd00136e044bb76bd740deb6aabb4af2bba77fb93f9d5f77442e7353081",
           "tracker_current": true
         }
       }
@@ -74,7 +74,7 @@
           "larrey_route": "decided_lifecycle",
           "larrey_level": "hard",
           "larrey_enforced": false,
-          "larrey_summary_sha256": "826403231d2e92dde72b96511358703e57a7edc7720f5ce8a088ada7416d45d3",
+          "larrey_summary_sha256": "92963fd00136e044bb76bd740deb6aabb4af2bba77fb93f9d5f77442e7353081",
           "tracker_current": true
         }
       }
@@ -121,7 +121,7 @@
           "larrey_route": "undecided_full",
           "larrey_level": "hard",
           "larrey_enforced": false,
-          "larrey_summary_sha256": "826403231d2e92dde72b96511358703e57a7edc7720f5ce8a088ada7416d45d3",
+          "larrey_summary_sha256": "92963fd00136e044bb76bd740deb6aabb4af2bba77fb93f9d5f77442e7353081",
           "tracker_current": true
         }
       }
@@ -408,7 +408,7 @@
     {
       "id": "acquire.ONLY_COMPILED_TRANSCRIPTION_FOUND",
       "kind": "acquisition",
-      "description": "Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy (tracker reach 129 includes undecided orders, which unlock nothing until they have a provisional status)",
+      "description": "Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy (tracker reach 97 includes undecided orders, which unlock nothing until they have a provisional status)",
       "orders": 0,
       "rate_key": "filed_per_attempt.correction",
       "cost_key": null,
@@ -417,12 +417,12 @@
       "unlocks": [],
       "overlaps_with": [],
       "prerequisites": [],
-      "tracker_reach_orders": 129,
+      "tracker_reach_orders": 97,
       "tracker_kind": "machine_job",
       "basis": "Tracker reach from jobs/readiness-tracker/output/SHARED_UNLOCKS.csv; unlock counts computed from jobs/readiness-tracker/output/READINESS_BY_ORDER.csv under the one-assignment rule.",
       "evidence": [
         {
-          "quote": "| 129 | machine job | Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy |",
+          "quote": "| 97 | machine job | Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy |",
           "source": "jobs/readiness-tracker/output/TRACKER.md"
         },
         {
