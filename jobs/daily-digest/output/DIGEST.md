@@ -10,7 +10,7 @@ New York date: 2026-12-23. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `51415766332-1:fb9e96af0bcbc657da9e0f5e843f7a4740ac38a0eb2c6fc95ec5b72481623c7f` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `51446475997-1:eb8e3bb8a9ec6325069419224debc83f49d38f9b105f9d7604a076cb03d8fa9d` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -31,13 +31,14 @@ Comparison snapshot: 2026-12-22; intervening runs may be absent.
 - gessner-cards: one_step_from_ready: 176 → 177; ready_for_human_review: 1406 → 1410
 - lachmann: assessed: 956 → 955; complete_text_confirmed: 830 → 860; confirmed: 778 → 809; in_scope: 956 → 955
 - lambertini: pool_LAMBC: 586 → 588
+- linnaeus-types: cs_one_person_left_to_ulpian: 1229 → 1227; m1118_gap_overlap: 1390 → 1389; no_lead: 4486 → 4483; unsourced_named_without_ending_word: 377 → 376
 - readiness-tracker: original_replacement_obligations: 852 → 847; quotation_recheck_obligations: 852 → 847; ready_for_human_review: 1406 → 1410; working_text_confirmations_counting: 778 → 809
 - selden-fr-citers: requests: 75 → 71; targets_total: 13041 → 13046
 - selden-statutes: orders_with_held_basis_statute: 4066 → 4067; wanted_orders_basis: 4075 → 4076
 - shepard-citations: land_targets: 3560 → 3558; land_targets_with_any_edge: 1080 → 1079
 - source-ladder: http_requests: 59 → 64; pool_network_requests: 58 → 63; retained_prior_attempt_records: 7121 → 7247
 - theophilus-sources: failures_total: 726 → 51; orders_named_in_notices: 0 → 162
-- tischendorf-originals: bytes_downloaded: 854021390 → 1305853647; leads: 184 → 185; replacement_strong: 39 → 71; replacement_targets: 702 → 736
+- tischendorf-originals: bytes_downloaded: 854021390 → 599654400; leads: 184 → 185; replacement_strong: 39 → 71; replacement_targets: 702 → 736
 - tsiolkovsky-trajectory: W_hours: 7076.5 → 7076.2; a_hours_per_day2_latest: 1.16 → -0.82; days: 67 → 68; generations: 381 → 397
 - x1-class-engine: modern_families_5_plus: 212 → 211
 
@@ -70,4 +71,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51415766332)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51446475997)
