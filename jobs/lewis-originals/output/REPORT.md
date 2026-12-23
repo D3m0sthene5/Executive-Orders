@@ -1,6 +1,6 @@
 # Lewis: originals for transcription-only orders
 
-Generated 2026-12-23T13:26:52Z. Leads and verified file facts; no count or grade changes.
+Generated 2026-12-23T14:07:20Z. Leads and verified file facts; no count or grade changes.
 
 **Scope: 397 orders** (clark_identified 1, clark_identified_not_in_universe 15, transcription_only 381).
 
@@ -78,8 +78,8 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 | govinfo_search_page | not_tried |
 | hathitrust_catalog | not_tried |
 | internet_archive | ok |
-| loc_books | error |
-| loc_manuscripts | error |
+| loc_books | ok |
+| loc_manuscripts | ok |
 | loc_newspapers | ok |
 | marginalia | error |
 | mojeek_html | blocked_by_robots_txt |
