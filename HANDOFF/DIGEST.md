@@ -31,7 +31,7 @@ Comparison snapshot: 2026-12-23; intervening runs may be absent.
 - lachmann: assessed: 955 → 956; complete_text_confirmed: 860 → 830; confirmed: 809 → 778; in_scope: 955 → 956
 - lambertini: pool_LAMBC: 588 → 586
 - readiness-tracker: original_replacement_obligations: 847 → 850; quotation_recheck_obligations: 847 → 850; text_step_provisional_working_text: 252 → 255; working_text_confirmations_counting: 809 → 778
-- selden-fr-citers: targets_total: 13046 → 13042
+- selden-fr-citers: requests: 71 → 74; targets_total: 13046 → 13042
 - shepard-citations: land_targets: 3558 → 3560; land_targets_with_any_edge: 1079 → 1080
 - source-ladder: attempts_logged: 184 → 178; bytes_downloaded: 96733045 → 135965250; embedded_cite_items: 10 → 9; http_requests: 64 → 134
 - x1-class-engine: modern_families_5_plus: 211 → 212
@@ -65,4 +65,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51589091764)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51604617416)
