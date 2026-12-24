@@ -1,4 +1,4 @@
-# POLYA compare (generated; repo_head d3aa0702479cca5dee50d57fe655c19f28e9e2d8)
+# POLYA compare (generated; repo_head d48f099f792cf9dd50669c4b990c2aeb6aefb48e)
 
 Pool: 15003 orders, 1410 ready, 13593 not ready (2391 decided, 11202 undecided). Reach is not yield.
 
@@ -7,22 +7,22 @@ Pool: 15003 orders, 1410 ready, 13593 not ready (2391 decided, 11202 undecided).
 | F0_order | 13593 | 13593 | 100.0% | 0.00 | 1 | 0.1% | 0.7% | 0.1% | 208 | 5 |
 | F1_ending_instrument | 1728 | 2443 | 18.0% | 0.38 | 199 | 3.4% | 6.8% | 3.4% | 164 | 5 |
 | F2_actor_provision_record | 1333 | 927 | 6.8% | 0.40 | 126 | 2.2% | 3.6% | 2.5% | 78 | 4 |
-| F3_source_document | 23 | 43 | 0.3% | 0.40 | 10 | 0.2% | 0.3% | 0.2% | 1 | 5 |
+| F3_source_document | 22 | 42 | 0.3% | 0.40 | 10 | 0.2% | 0.3% | 0.2% | 1 | 5 |
 | F4_legal_family_template | 1677 | 3178 | 23.4% | 0.66 | 866 | 11.9% | 16.1% | 12.6% | 164 | 4 |
 | F5_owner_or_codebook_decision | 6 | 11750 | 86.4% | 0.79 | 11202 | 86.4% | 86.4% | 86.4% | 119 | 5 |
 | F6_missing_input_type | 12 | 2391 | 17.6% | 0.50 | 1167 | 17.6% | 17.6% | 17.6% | 207 | 4 |
 | F7_aux_current_predicate_table | 1728 | 211 | 1.6% | 0.20 | 13 | 0.4% | 0.8% | 0.5% | 0 | 3 |
 | F8_work_backwards_reviewer | 433 | 287 | 2.1% | 0.49 | 142 | 1.6% | 1.8% | 1.7% | 208 | 1 |
-| F9_single_blocker_frontier | 13 | 11162 | 82.1% | 0.92 | 10985 | 82.1% | 82.1% | 82.1% | 178 | 5 |
+| F9_single_blocker_frontier | 13 | 11164 | 82.1% | 0.92 | 10987 | 82.1% | 82.1% | 82.1% | 178 | 5 |
 
 Distinct not-ready orders reached across nonbaseline frames: 13593 (deduplicated union).
 Potential is conditional on completing all affected clauses. Realized readiness change is unmeasured. A single blocker category can require several research actions.
-Input snapshot SHA-256: e3524168bbd1bbbd474eea580ab86c1e6e14535271b3ca05ea5c23d636b62ee2
+Input snapshot SHA-256: 283be03bf6fd89ec3bf88dfbc911ec159ab4caca1ccb2ac5a9a4a38f1540dd12
 
 | step | open (not ready) | open (decided, not ready) | views reaching orders with it open |
 |---|---:|---:|---|
 | provisional_status | 11202 | 0 | F1/NO_hypothesis_for_undecided 1689 |
-| original_text | 239 | 22 | F3/claim_kit_source_family 19 |
+| original_text | 236 | 21 | F3/claim_kit_source_family 18 |
 | clause_inventory | 13390 | 2189 | F4/x1_text_cluster 1589 |
 | ending_or_current_basis | 13555 | 2354 | F4/claim_kit_family 1660, F2/actor_provision_record 927, F1/ending_of_decided_NO 754, F7/current_law_citation 211 |
 | savings_residuals | 13403 | 2202 | NONE |
