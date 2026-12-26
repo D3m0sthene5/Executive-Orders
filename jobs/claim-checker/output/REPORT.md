@@ -12,13 +12,13 @@ possible, and the Stage 19 gate's structure is met. **It is not a legal conclusi
 
 ## Source references
 
-- custody_record_only: 30
+- custody_record_only: 3
 - custody_text_only: 13
 - custody_text_only_disclosed: 1
 - custody_text_only_disclosure_mismatch: 3
 - gpo_published_hash_match: 11014
 - held_bytes_in_release_or_repo: 123
-- held_bytes_verified: 17020
+- held_bytes_verified: 17047
 
 ## Quotations
 
