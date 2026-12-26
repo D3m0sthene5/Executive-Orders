@@ -4093,7 +4093,7 @@
           "pass": 1984
         },
         "working_text_policy": {
-          "fail": 962,
+          "fail": 1074,
           "pass": 673
         }
       },
@@ -4101,8 +4101,8 @@
         "max_mb": 50.0,
         "mode": "non_pass_rows",
         "note": "passing rows are left out unless CLAIM_CHECKER_CSV_ALL_ROWS=1; per-check pass counts are in PER_CLAIM.json check_counts",
-        "rows_total": 152859,
-        "rows_written": 1774
+        "rows_total": 152971,
+        "rows_written": 1886
       },
       "claim_files": [
         "astra-2026-10-17-p12553a.jsonl",
@@ -4335,12 +4335,12 @@
         "papinian-2026-11-10-y14.jsonl"
       ],
       "claim_lines_found": 2074,
-      "claims_all_checks_passed": 1909,
+      "claims_all_checks_passed": 1903,
       "claims_checked": 2074,
       "claims_checker_errors": 0,
       "claims_gate_passed": 1984,
-      "claims_mechanical_fail": 77,
-      "claims_mechanical_pass": 1995,
+      "claims_mechanical_fail": 83,
+      "claims_mechanical_pass": 1989,
       "claims_mechanical_unverified": 2,
       "claims_parse_errors": 0,
       "establishes": "nothing legal: mechanical custody, identity, quotation, date, order-number and structure checks only",
@@ -4351,7 +4351,7 @@
         "jobs/app-transcriptions/output/SOURCES.jsonl": 9902,
         "jobs/astra-source-retention/output/SOURCES.jsonl": 317,
         "jobs/cassiodorus/output/SOURCES.jsonl": 298,
-        "jobs/clark-discovery/output/SOURCES.jsonl": 11,
+        "jobs/clark-discovery/output/SOURCES.jsonl": 278,
         "jobs/clause-drafts/output/SOURCES.jsonl": 9798,
         "jobs/cotton-capture-custody/output/SOURCES.jsonl": 759,
         "jobs/cruden-fr-concordance/output/SOURCES.jsonl": 928,
@@ -4368,7 +4368,7 @@
         "jobs/isthmian-canal-1911/data/PROVENANCE.json": 1,
         "jobs/isthmian-canal-1911/output/FRAGMENTS.jsonl": 105,
         "jobs/later-events/output/SOURCES.jsonl": 16791,
-        "jobs/lewis-originals/output/SOURCES.jsonl": 7,
+        "jobs/lewis-originals/output/SOURCES.jsonl": 650,
         "jobs/mabillon-held-printings/output/SOURCES.jsonl": 2039,
         "jobs/numbered-early-orders/output/SOURCES.jsonl": 197,
         "jobs/ofr-codification-1989/data/PROVENANCE.json": 1,
@@ -4399,7 +4399,7 @@
         "stage21_acquisition_log": 406,
         "stage21_custody": 385
       },
-      "held_distinct_sha256": 60437,
+      "held_distinct_sha256": 61108,
       "job": "claim-checker",
       "job_limit": null,
       "legal_cutoff": "2026-10-14",
@@ -4440,11 +4440,11 @@
         "held_bytes_verified": "pass"
       },
       "steps_checker_passed_effective_claims": {
-        "clause_inventory": 1613,
-        "counterevidence": 1601,
-        "ending_or_current_basis": 1576,
-        "original_text": 1624,
-        "savings_residuals": 1600
+        "clause_inventory": 1608,
+        "counterevidence": 1596,
+        "ending_or_current_basis": 1571,
+        "original_text": 1619,
+        "savings_residuals": 1595
       }
     },
     "claim-drafts": {
@@ -4471,24 +4471,24 @@
           "order_exists:out_of_universe_number_in_verbatim_quote": 97,
           "quote_verbatim:exact": 66630,
           "quote_verbatim:too_short_to_verify": 5130,
-          "source_held:custody_record_only": 32880,
+          "source_held:custody_record_only": 22781,
           "source_held:gpo_published_hash_match": 12428,
           "source_held:held_bytes_in_release_or_repo": 828,
-          "source_held:held_bytes_verified": 32496,
+          "source_held:held_bytes_verified": 42595,
           "source_identity:recorded_for_this_order": 78632,
-          "working_text_policy:invalid_working_text": 111929
+          "working_text_policy:invalid_working_text": 111663
         },
         "drafts_by_mechanical_result": {
-          "fail": 5179,
-          "pass": 8613,
+          "fail": 5165,
+          "pass": 8627,
           "pass_with_unverified": 1168
         },
-        "note": "jobs/claim-checker imported; 117155 held copies indexed (0 from CLAIM_DRAFTS_INPUTS folders)"
+        "note": "jobs/claim-checker imported; 117830 held copies indexed (0 from CLAIM_DRAFTS_INPUTS folders)"
       },
       "decided_orders_with_draft": 3801,
       "drafts_needing_only_judgment_plus_a_recorded_later_source_search": 0,
       "drafts_whose_only_remaining_gaps_are_judgment_fields": 1158,
-      "elapsed_seconds": 2791.7,
+      "elapsed_seconds": 1983.5,
       "establishes": "nothing legal: machine drafts and to-do lists only; no status, ledger or count is changed",
       "estimated_effort": {
         "large": 8087,
@@ -4578,7 +4578,7 @@
         "fragments_read:source-ladder": 0,
         "fragments_read:status-history": 7651,
         "fragments_read:theophilus-sources": 0,
-        "fragments_read:tischendorf-originals": 296,
+        "fragments_read:tischendorf-originals": 260,
         "fragments_read:wikisource-texts": 1639,
         "fragments_read:youngstown-courts": 1170,
         "fragments_unusable": 11749,
@@ -4627,7 +4627,7 @@
         "sources_read:shepard-citations": 24,
         "sources_read:source-ladder": 1100,
         "sources_read:status-history": 0,
-        "sources_read:theophilus-sources": 564,
+        "sources_read:theophilus-sources": 1239,
         "sources_read:tischendorf-originals": 0,
         "sources_read:wikisource-texts": 1639,
         "sources_read:youngstown-courts": 1137
@@ -4885,7 +4885,7 @@
         {
           "complete": true,
           "entry": {
-            "checked_on": "2026-12-25",
+            "checked_on": "2026-12-26",
             "query_or_scope": "the full name of the person this order concerns (given name, any middle names or initials, surname; also 'Surname, Given'), case-insensitive, in every other held order text; 82 census orders have no held text and were not searched; 298 of 2247 one-person orders had no parsable name and were not searched (SEARCH_COVERAGE.csv); a match is a name match, not an identity authentication",
             "repository": "held order texts in this repository (32816 text files for 14921 of 15003 census orders, produced by app-executive-orders, csc-annual-reports, fr-originals, hathi-gpo-orders, indian-reservations-1912, isthmian-canal-1911, numbered-early-orders, ofr-compilations, pinakes-proquest-ingest, richardson-volumes, wikisource-texts)",
             "searched_by": "jobs/namier (machine search)"
@@ -5162,14 +5162,14 @@
         "acting_texts_selected": 4478,
         "assembled_claims": 0,
         "decided_orders": 3801,
-        "declared_text_representations": 187302,
-        "distinct_held_text_artifacts": 50203,
+        "declared_text_representations": 187548,
+        "distinct_held_text_artifacts": 50460,
         "dossiers": 3801,
-        "families": 4349,
+        "families": 4347,
         "generic_references_excluded": 240,
-        "held_texts_scanned": 50203,
-        "known_pairs": 31807,
-        "located_actor_pairs": 11539,
+        "held_texts_scanned": 50460,
+        "known_pairs": 31845,
+        "located_actor_pairs": 11582,
         "orders_with_held_text": 14944,
         "printed_reference_only_pairs": 615,
         "status_leads": 11202,
@@ -5180,31 +5180,31 @@
         "decided": 3359,
         "universe": 14972
       },
-      "input_commit": "af273a760dc1756ce13e39da5e46d2ff5e20a027",
+      "input_commit": "e61e6be3dde6368ea425289297b211f19d1f36b7",
       "jsonl_shard_sha256": {
-        "ACTING_PROVISIONS.jsonl": "da8897ab6da0f4c2fbda2cab5fbd4e13314a94c523381c837902194988a6ee11",
-        "ACTING_PROVISIONS.part0001.jsonl": "968a9cce3137c63adbce602c2df75aacde46ef056ad83b2eaa2676ce8d7fe74d",
-        "ACTING_REPRESENTATIONS.jsonl": "4e70d61f4a714879c114d0a8c5c36cd36262f04e6624dc9fa45781d610cb499d",
+        "ACTING_PROVISIONS.jsonl": "c4323942bdf1bc80a270b68ad0e4096d6ede0a03ba9777e76a47ea5a3a1773ae",
+        "ACTING_PROVISIONS.part0001.jsonl": "ddb02835f27f057d4cd9bb607ca6e2fc81300b422d7b19d95c22636d720afae1",
+        "ACTING_REPRESENTATIONS.jsonl": "5acf6e508e6983bfdd05a28d66930296022ec0bc202888341f4a6649ae6179a4",
         "ASSEMBLED_CLAIMS.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "CHAINS.jsonl": "420a63026cbfb88c7f2587fed7c950c655cb58470246e2dd61f46da920d5db30",
-        "CLAUSES.jsonl": "85340fd0603dcb0e9a8fd86d08a0548431121d7307995ebf591c756050e24b65",
-        "CLAUSES.part0001.jsonl": "6861a4625b581ba8956379e1a304ade0fee6e4252bd3dbfc6c485448f906ee7d",
-        "MISSING_SOURCES.jsonl": "028a72f04769a43ca83bc7f485570efbaf69d93c540d15b2fc7f21bd1141b4fb",
-        "OVERLAY_INPUTS.jsonl": "49c2ee9287f1287745db33184b8b8fcc2432a4e2f7d4a7cbece0c530f5358ed0",
-        "OVERLAY_INPUTS.part0001.jsonl": "6b68994438c5048a32f029c3be1daac6906b4eb4e77fcf19271a4ea66b7d8709",
-        "OVERLAY_INPUTS.part0002.jsonl": "472baf445a3a5382ca6079cf193ab2712bd9a11476f63368de380b876df3ae1c",
-        "OWN_TERMS.jsonl": "3512c124914f2ebcda22d60a04432436b3791e775734b64d7845f4e8950a6b00",
-        "OWN_TERMS.part0001.jsonl": "c723bd3d3fcded5e2af1c6b1a64afaa334248499bd48c25cd78a350b8e0eae60",
-        "STATUS_LEADS.jsonl": "33a7195fc8db96244b24f758027adcbb139c14addd2ebeecfaa3e37e6cf19f5f",
-        "STATUS_LEADS.part0001.jsonl": "0580b46034eee62cd21403d0b7aafb68fe96c05d0e09f0035f7b1df68b715b88",
+        "CHAINS.jsonl": "d6ad1f7572992574b9d53f3429a64b55d7e1f315db39e22e685ca180e6bf240e",
+        "CLAUSES.jsonl": "0499acf98bc6e3fb4d97bf052b25de5b0bea15451472db633fb767f781051907",
+        "CLAUSES.part0001.jsonl": "f1284e9c5e9ac0556aada6402b13fa4efaabf4c11df8dad01cdf248bb58465f4",
+        "MISSING_SOURCES.jsonl": "bab026561ace023598d8c6591e8e32fd3978caab4690dd300f4bec022cfb54c1",
+        "OVERLAY_INPUTS.jsonl": "a210e4989ca58aa307abafd6b3f473d216da1d8a962910a7df023580f140dd18",
+        "OVERLAY_INPUTS.part0001.jsonl": "f6ad34b4bd69ab7fee6e9b3a129c04200a92df13bbd654370d08a11563ed64c9",
+        "OVERLAY_INPUTS.part0002.jsonl": "97d3b0de80aa6eeb2a8c5d3f8eb0784921173452b9f9ba95f11645c779d81680",
+        "OWN_TERMS.jsonl": "6966c5c3ba00b857916a09dd55bf4eafc43a7011e040b30abc12e0722417c106",
+        "OWN_TERMS.part0001.jsonl": "4e251d29ad31cc3d879b0db278d2faa8adc23dea3f6546b35aaa9bed1cffbc26",
+        "STATUS_LEADS.jsonl": "dfe3fe11d099b0e7a6ad2998a07a0d18810a820f008e4f06a461d34e2a1a163d",
+        "STATUS_LEADS.part0001.jsonl": "e2f1c9d0771859e7f126116a5ebba55b97e523fc9996681116d04476cdfc3f68",
         "TEXT_CLAUSES.jsonl": "5c01ff24f4202478c5ff9f8dd7c51b07656c3be378e6f46d800b5ca991c631cf",
-        "TEXT_CLAUSES.part0001.jsonl": "fe76eb66072d0a8f07adf85ee5e0555b4fa5d75b944ebd0cc456ed7607e44eae",
-        "TEXT_CLAUSES.part0002.jsonl": "1cf5b68000abfb18c3c003347a14be5cbe366029622b0d137560e1bd7d406a73",
-        "TEXT_CLAUSES.part0003.jsonl": "2d30d755813f661d220a8fee415a03f78d721dd49dd0b384a6e88f0855ce2d09",
-        "TEXT_CLAUSES.part0004.jsonl": "e686c3e7a4abf32e40dbd340197388000b4f6a452b3c664bf65d1afe78d4698e",
-        "TEXT_REPRESENTATIONS.jsonl": "3eb2f96c358477a4930253bfc166e261e8c5808b6234191d4de6698ce95a51a4",
-        "TEXT_REPRESENTATIONS.part0001.jsonl": "e9f942b50cb7dffaf95c7c798095bc881a5e921673555d38e8c60a829ecc928b",
-        "TEXT_REPRESENTATIONS.part0002.jsonl": "5c4ff2da589e63ef989847e36ad99d64e1c19a970e5509bb74cb48739017ea1b"
+        "TEXT_CLAUSES.part0001.jsonl": "ae932842fe4a9afc5e55da49753c11a1e5dc74bdc98bad0d1904decb201a89e7",
+        "TEXT_CLAUSES.part0002.jsonl": "a60ec246882a0e7398f1b8b302d227cac2e88dd02eab146fde0d3848dc64074e",
+        "TEXT_CLAUSES.part0003.jsonl": "145680e1c7c6e28078169d65a1c618fcab55df25ea49fbe39d3dbca41d1f6979",
+        "TEXT_CLAUSES.part0004.jsonl": "4b2788d69913760fdce49bfc45f961d92b2e1abf15f301d6af92a1a1b5d14049",
+        "TEXT_REPRESENTATIONS.jsonl": "7279b1d9a049f96c7c9b3127390aa55e0433d8f3a8d23832f310835bd2d84b94",
+        "TEXT_REPRESENTATIONS.part0001.jsonl": "924efcc0161e2bcf0d2b037760e6b2fb74145172c8db15c278e8c7d1b8f8271c",
+        "TEXT_REPRESENTATIONS.part0002.jsonl": "e1bec1d29d18572c768881a51784c721f1f6a53e3e2bf32d90e60cb9539c3ab3"
       },
       "jsonl_shards": [
         "ACTING_PROVISIONS.jsonl",
@@ -5450,7 +5450,7 @@
         "jobs/montfaucon-page-check/output/FRAGMENTS_OFFICIAL.jsonl: held text missing: jobs/montfaucon-page-check/output/texts/EO_9988.txt",
         "jobs/montfaucon-page-check/output/FRAGMENTS_OFFICIAL.jsonl: held text missing: jobs/montfaucon-page-check/output/texts/EO_9993.txt",
         "jobs/montfaucon-page-check/output/FRAGMENTS_OFFICIAL.jsonl: held text missing: jobs/montfaucon-page-check/output/texts/undated-x_IR1912-p37-2_white-mountain-or-san-carios-reservation.txt",
-        "jobs/norton/output/FRAGMENTS.jsonl: factual obligation rejected: NORTON input changed: jobs/clark-discovery/output/SOURCES.jsonl",
+        "jobs/norton/output/FRAGMENTS.jsonl: factual obligation rejected: NORTON input changed: jobs/mabillon-held-printings/output/STATUS.json",
         "jobs/photius-gpo-volumes/output/FRAGMENTS.jsonl: text_sha256 mismatch: jobs/photius-gpo-volumes/output/texts/EO_5660.txt; skipped",
         "jobs/photius-gpo-volumes/output/FRAGMENTS.jsonl: text_sha256 mismatch: jobs/photius-gpo-volumes/output/texts/EO_5661.txt; skipped",
         "jobs/photius-gpo-volumes/output/FRAGMENTS.jsonl: text_sha256 mismatch: jobs/photius-gpo-volumes/output/texts/EO_5662.txt; skipped",
@@ -5603,7 +5603,7 @@
         "distinct_dates": 121,
         "rows": 197
       },
-      "generated_utc": "2026-12-25T09:58:48Z",
+      "generated_utc": "2026-12-26T13:24:04Z",
       "handoff_to_lewis": {
         "by_class": {
           "cited_but_unknown": 5,
@@ -5713,7 +5713,7 @@
       "clauses_total": 71760,
       "fragments_from_app_transcription": 4960,
       "fragments_written": 9798,
-      "generated_utc": "2026-12-25T10:10:52Z",
+      "generated_utc": "2026-12-26T10:07:59Z",
       "identity_quarantine_reasons": {
         "body_cites_its_own_order_number_identity_doubtful": 2,
         "identity_doubt_app_page_date": 1,
@@ -5766,7 +5766,7 @@
       "orders_not_segmented": 148,
       "orders_processed": 9955,
       "orders_with_candidate_text": 9955,
-      "seconds": 141.2,
+      "seconds": 191.4,
       "segmentation_outcomes_by_input": {
         "by_input": {
           "app_transcription_job": {
@@ -7697,24 +7697,24 @@
       "collections": {
         "nyu-film709": {
           "by_group": {
-            "1_missing_accepted_original_witness": 693,
+            "1_missing_accepted_original_witness": 686,
             "2_missing_accepted_working_text_only": 5182,
             "3_unnumbered_or_ambiguous_identity": 87,
-            "4_edge_numbered_after_last_unit_within_dates": 57
+            "4_edge_numbered_after_last_unit_within_dates": 73
           },
-          "rows": 6019
+          "rows": 6028
         }
       },
-      "commit": "acc05c563a9dcd9774d11cdc03277ed2b693b272",
+      "commit": "92c095102b7255551f4b49e3e13022beafa2146d",
       "schema": "dagron-collection-manifest/v1"
     },
     "domesday-register": {
       "by_best_held": {
         "archival_replica_scan": 159,
         "nothing": 61,
-        "official_found_page_check_pending": 3,
-        "official_original_counted": 14552,
-        "transcription_only": 228
+        "official_found_page_check_pending": 28,
+        "official_original_counted": 14512,
+        "transcription_only": 243
       },
       "by_era": {
         "1862\u20131906": 632,
@@ -7726,20 +7726,20 @@
       "candidates_not_in_register": {
         "by_strength": {
           "": 1,
-          "cited": 8,
+          "cited": 12,
           "strong": 21,
           "weak": 38
         },
-        "total": 68
+        "total": 72
       },
       "clark": {
         "classed": 23,
         "web_confirmed_page": 30
       },
-      "generated_utc": "2026-12-25T10:25:36Z",
+      "generated_utc": "2026-12-26T14:33:19Z",
       "job": "domesday-register",
       "lewis": {
-        "routed": 382,
+        "routed": 422,
         "web_confirmed_page": 437
       },
       "orders": 15003,
@@ -8339,8 +8339,8 @@
       "bounded_checks_passed": 0,
       "job": "family-rules",
       "rules": 25,
-      "saved_texts_scanned": 94837,
-      "sweep_manifest_sha256": "0f5b21dc58aef05716584c1ebfd383c3a5f946d3240c940bd3d31e1cb737566a",
+      "saved_texts_scanned": 95574,
+      "sweep_manifest_sha256": "b085d7d1536bb12db12928b87fd50c45939cc68d71f206994e4cf729c4b7e0db",
       "targets": 748
     },
     "fr-originals": {
@@ -8427,7 +8427,7 @@
       "committed_pdfs": 28,
       "distinct_pages": 30,
       "failures": 0,
-      "generated_utc": "2026-12-25T10:28:14Z",
+      "generated_utc": "2026-12-26T14:36:25Z",
       "job": "fr-pages",
       "note": "Location leads with confidence labels; a person checks the PDF pages. No status, count or codebook change.",
       "pages_held": 30,
@@ -8472,19 +8472,19 @@
       "human_certified": 0,
       "not_researched": 11202,
       "numbered_series_orders": 15003,
-      "one_step_from_ready": 177,
+      "one_step_from_ready": 176,
       "orders": 15003,
       "president_left_uncertain_transition_day": 1,
       "president_unknown_no_date": 57,
       "presidents_derived_from_date": 4953,
       "presidents_from_register": 9992,
       "readiness_rows_missing_from_register": [],
-      "ready_for_human_review": 1410,
-      "register_generated_utc": "2026-12-25T10:25:36Z",
-      "tracker_commit": "f50b2546679cc661dbc779f8a84ecae31a0878b0",
-      "tracker_finished_utc": "2026-12-26T09:04:32Z",
+      "ready_for_human_review": 1406,
+      "register_generated_utc": "2026-12-26T14:33:19Z",
+      "tracker_commit": "79a6ca01490a8165d2d9d7e9d59aa4695d392dfc",
+      "tracker_finished_utc": "2026-12-26T16:02:10Z",
       "tracker_result": "succeeded",
-      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51916588353",
+      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51962944922",
       "unnumbered_series_estimate_95": null,
       "unnumbered_series_observed": 1816,
       "with_provisional_status": 3801
@@ -9056,46 +9056,44 @@
       ]
     },
     "lachmann": {
-      "assessed": 955,
+      "assessed": 956,
       "by_blocker": {
         "ARCHIVAL_REPLICA_FOUND_NEEDS_PAGE_CHECK": 13,
-        "ONLY_COMPILED_TRANSCRIPTION_FOUND": 94,
+        "ONLY_COMPILED_TRANSCRIPTION_FOUND": 97,
         "ONLY_COMPILED_TRANSCRIPTION_FOUND+ARCHIVAL_REPLICA_FOUND_NEEDS_PAGE_CHECK": 4
       },
       "by_chosen_grade": {
         "archival_replica_scan_pending_codebook": 161,
         "compiled_transcription_lead": 10,
         "machine_read_government_printed_copy": 136,
-        "mirror_transcription": 647,
+        "mirror_transcription": 648,
         "none": 1
       },
       "complete_routes": {
         "agreeing_witness_has_start_and_end": 26,
-        "own_start_and_end": 783
+        "own_start_and_end": 752
       },
-      "complete_text_confirmed": 860,
-      "confirmed": 809,
-      "confirmed_by_blocker": {
-        "ONLY_COMPILED_TRANSCRIPTION_FOUND": 32
-      },
+      "complete_text_confirmed": 830,
+      "confirmed": 778,
+      "confirmed_by_blocker": {},
       "confirmed_by_grade": {
         "archival_replica_scan_pending_codebook": 142,
         "machine_read_government_printed_copy": 88,
-        "mirror_transcription": 579
+        "mirror_transcription": 548
       },
       "failure_reasons": {
         "complete:dangling_before_signature": 4,
         "complete:no_closing_cue": 33,
-        "complete:numbering_gap": 4,
+        "complete:numbering_gap": 8,
         "complete:runs_into_other_order": 8,
-        "complete:start_not_found": 71,
+        "complete:start_not_found": 101,
         "identity:date_not_in_text": 51,
         "identity:no_independent_witness_agrees": 44,
-        "identity:no_second_witness": 45,
-        "identity:number_not_in_text": 48,
+        "identity:no_second_witness": 46,
+        "identity:number_not_in_text": 49,
         "identity:register_date_incomplete": 8,
         "no_valid_witness": 1,
-        "pages:app_subject_not_in_text": 4,
+        "pages:app_subject_not_in_text": 6,
         "pages:mabillon_own_heading_not_recorded": 3,
         "pages:mabillon_printed_pages_not_recorded": 3,
         "pages:no_page_record_rule_for_csc-annual-reports": 10,
@@ -9107,13 +9105,13 @@
       "identity_routes": {
         "a_number_and_date": 230,
         "c_agreeing_witness_with_number_and_date": 3,
-        "source_heading": 576
+        "source_heading": 545
       },
-      "in_scope": 955,
+      "in_scope": 956,
       "missing_from_register": [],
-      "not_confirmed": 146,
-      "pages_confirmed_false": 73,
-      "pages_confirmed_true": 748,
+      "not_confirmed": 178,
+      "pages_confirmed_false": 75,
+      "pages_confirmed_true": 747,
       "pages_not_required": 134,
       "ruling": "research/readiness/owner_rulings/2026-10-31-jacquard-and-working-texts.md",
       "schema": "eo-lachmann-summary/v1",
@@ -9143,12 +9141,12 @@
         "S8_acting_text_does_not_name_order -> none_after_bounded_search": 37,
         "S8_acting_text_does_not_name_order -> transferred_or_accrued": 14,
         "S8_acting_text_not_held -> none_after_bounded_search": 16,
-        "S8_acting_text_not_held -> transferred_or_accrued": 5,
+        "S8_acting_text_not_held -> transferred_or_accrued": 7,
         "S9_multiple_acting -> none_after_bounded_search": 5,
         "S9_multiple_acting -> transferred_or_accrued": 12,
         "S9_no_end_candidate -> continuing_independent": 6,
         "S9_no_end_candidate -> none_after_bounded_search": 169,
-        "S9_no_end_candidate -> transferred_or_accrued": 644,
+        "S9_no_end_candidate -> transferred_or_accrued": 646,
         "Y0_no_later_events -> continuing_independent": 1,
         "Y0_no_later_events -> none_after_bounded_search": 60,
         "Y0_no_later_events -> transferred_or_accrued": 3,
@@ -9163,9 +9161,9 @@
         "Y4_conflict -> transferred_or_accrued": 4
       },
       "counterevidence_by_class": {
-        "C0_no_lead_found": 588,
+        "C0_no_lead_found": 586,
         "C1_contrary_or_wpa_lead": 116,
-        "C2_original_text_open": 17
+        "C2_original_text_open": 19
       },
       "counterevidence_records": 721,
       "decided_orders_with_draft": 3801,
@@ -9214,9 +9212,9 @@
       ],
       "packets": 125,
       "packets_covering_half_of_targets": 3,
-      "pool_LAMBC": 588,
+      "pool_LAMBC": 586,
       "pool_LAMBS": 48,
-      "repo_head": "acc05c563",
+      "repo_head": "92c095102",
       "rules": [
         "prefills and draft search records are leads a reader confirms; nothing here closes a step",
         "writes no claim, EXHAUSTED line, status or tier; codebook unchanged; certified stays 0",
@@ -9230,9 +9228,9 @@
         "S4_conflict": 61,
         "S8_acting_not_EO": 77,
         "S8_acting_text_does_not_name_order": 31,
-        "S8_acting_text_not_held": 75,
+        "S8_acting_text_not_held": 72,
         "S9_multiple_acting": 21,
-        "S9_no_end_candidate": 1486,
+        "S9_no_end_candidate": 1484,
         "Y0_no_later_events": 44,
         "Y1_later_events": 100,
         "Y3_own_savings_lead": 18,
@@ -9293,11 +9291,11 @@
         "jobs/llull/kit_features.py": "cf9b2522ef4b1cf9d4a87b9f60b330a6eaae10e233c84bb33d25817fbd055314",
         "jobs/llull/llull.py": "001b1391aacbdb53ba44a8f708c68320f6303653ec234ca5178c503392da64f7"
       },
-      "gates_commit": "42580f14405c8ba342aa1994c5c5cee4d374d55a",
-      "generated_at": "2026-12-25T09:42:05Z",
+      "gates_commit": "92c095102b7255551f4b49e3e13022beafa2146d",
+      "generated_at": "2026-12-26T13:22:34Z",
       "inputs": {
-        "claim_kit_summary_sha256": "74677c59c4dba5ba0d37db210f2cddc396666298ccec56efa5e760502504e498",
-        "tracker_sha256": "57d573291ba295a268574d01e2a19764fe1630601729f20ffa86ffd66bba55dd"
+        "claim_kit_summary_sha256": "402528814e4708cfb753784e147ae4efb945d6f8473f60ecd806a4575f675d1c",
+        "tracker_sha256": "c780987bb0adb084e8a942c7e024297452b653c0e470b6612bba7c2e193d8c29"
       },
       "kit_rules_loaded": [
         "own_text.records",
@@ -9463,17 +9461,19 @@
     },
     "lewis-originals": {
       "by_owner": {
-        "agent_check": 211,
-        "machine_job": 1,
+        "agent_check": 240,
+        "machine_job": 12,
         "owner": 185
       },
       "fragments_written": 0,
-      "generated_utc": "2026-12-25T10:17:10Z",
+      "generated_utc": "2026-12-26T13:43:50Z",
       "handoff": {
-        "all_proposals": 3,
+        "all_proposals": 29,
         "states": {
-          "queued_retry_later": 1,
-          "retrieval_recorded_needs_review": 2
+          "queued_exhausted_proposed": 1,
+          "queued_result_not_published": 8,
+          "queued_retry_later": 3,
+          "retrieval_recorded_needs_review": 17
         },
         "unqueued_proposals": 0
       },
@@ -9509,10 +9509,12 @@
       },
       "pypdf_available": true,
       "routes": {
-        "federal_register:fr_era_not_in_ofr_catalog": 51,
-        "federal_register:in_ofr_catalog_no_citation": 6,
-        "federal_register:queued_retry_later": 1,
-        "federal_register:retrieval_recorded_needs_review": 2,
+        "federal_register:fr_era_not_in_ofr_catalog": 60,
+        "federal_register:in_ofr_catalog_no_citation": 11,
+        "federal_register:queued_exhausted_proposed": 1,
+        "federal_register:queued_result_not_published": 8,
+        "federal_register:queued_retry_later": 3,
+        "federal_register:retrieval_recorded_needs_review": 17,
         "gpo_bound_volumes:in_volume_range_not_found": 2,
         "proquest_local:pinakes_file_record_pages_unchecked": 150,
         "proquest_phrase_search:manual_lead": 184,
@@ -9522,9 +9524,9 @@
         "by_reason": {
           "clark_identified": 1,
           "clark_identified_not_in_universe": 15,
-          "transcription_only": 381
+          "transcription_only": 421
         },
-        "orders": 397
+        "orders": 437
       },
       "what_this_is_not": "Leads and byte facts only. No readiness step, count, custody grade or legal status changes here."
     },
@@ -9936,7 +9938,7 @@
         "jobs/tischendorf-originals/fingerprint.py": "de1fdea0ba41f2ac0dfbc338a581d037385a1da18bbe66e0a2e81e35feb44fd4",
         "jobs/tischendorf-originals/tischendorf.py": "ac89ca38e0bb0ad12c3e1e65339a02452d20e6be08cb6acd5e0b605e3181e3ce"
       },
-      "seconds": 63,
+      "seconds": 81,
       "strong": 1789,
       "strong_rules": "own number heading or closing tag on the pages (an OCR-damaged or mid-line heading only with a text score >= 0.6; in a compilation that prints no numbers, the signing date), text fingerprint score >= 0.5, distinctive fingerprint (>= 8 rare shingles), government-printed source, and no planted control failed this run; scored on the order's own printed segment (between the previous closing number tag and its own); and the claimed order's text beats every order numbered within 3 of it by at least 0.15",
       "targets": 2039,
@@ -10617,7 +10619,7 @@
         "subjects_with_later_hit_not_citing_number": 135,
         "subjects_with_too_many_leads_to_attach": 1
       },
-      "generated_utc": "2026-12-25T11:29:43Z",
+      "generated_utc": "2026-12-26T10:57:56Z",
       "job": "namier",
       "legal_conclusions": 0,
       "legal_cutoff": "2026-10-14",
@@ -10625,7 +10627,7 @@
         {
           "complete": true,
           "entry": {
-            "checked_on": "2026-12-25",
+            "checked_on": "2026-12-26",
             "query_or_scope": "the full name of the person this order concerns (given name, any middle names or initials, surname; also 'Surname, Given'), case-insensitive, in every other held order text; 82 census orders have no held text and were not searched; 298 of 2247 one-person orders had no parsable name and were not searched (SEARCH_COVERAGE.csv); a match is a name match, not an identity authentication",
             "repository": "held order texts in this repository (32816 text files for 14921 of 15003 census orders, produced by app-executive-orders, csc-annual-reports, fr-originals, hathi-gpo-orders, indian-reservations-1912, isthmian-canal-1911, numbered-early-orders, ofr-compilations, pinakes-proquest-ingest, richardson-volumes, wikisource-texts)",
             "searched_by": "jobs/namier (machine search)"
@@ -13503,7 +13505,7 @@
         "stray_or_bad": 0,
         "unique_by_sha256": 4841
       },
-      "generated_utc": "2026-12-25T11:20:32Z",
+      "generated_utc": "2026-12-26T10:57:53Z",
       "job": "pinakes-proquest-ingest",
       "orders": {
         "by_era": {
@@ -13647,20 +13649,20 @@
         "eo-lifecycle-claim/v2": 138
       },
       "decided_by_steps_done": {
-        "1/6": 13,
-        "1/7": 2,
-        "2/6": 783,
-        "2/7": 59,
+        "1/6": 8,
+        "1/7": 1,
+        "2/6": 785,
+        "2/7": 58,
         "2/8": 2,
-        "3/6": 678,
-        "3/7": 392,
+        "3/6": 686,
+        "3/7": 393,
         "3/8": 33,
         "4/6": 28,
-        "4/7": 55,
+        "4/7": 56,
         "4/8": 147,
-        "5/6": 151,
+        "5/6": 150,
         "5/8": 20,
-        "6/6": 1368,
+        "6/6": 1364,
         "6/7": 16,
         "6/8": 1,
         "7/7": 37,
@@ -13669,31 +13671,31 @@
       },
       "decided_orders_blocked_by": {
         "ARCHIVAL_REPLICA_FOUND_NEEDS_PAGE_CHECK": 0,
-        "CLAIM_CHECK_FAILED": 45,
+        "CLAIM_CHECK_FAILED": 50,
         "CLAIM_INCOMPLETE": 82,
         "CURRENT_BASIS_UNPROVED": 238,
         "FIRST_END_UNPROVED": 1867,
         "FIRST_END_UNRESOLVED": 138,
         "MACHINE_SEARCH_FOUND_CONTRARY_LEAD": 139,
         "NO_CLAUSE_INVENTORY": 2105,
-        "NO_OFFICIAL_SOURCE_LOCATED": 10,
+        "NO_OFFICIAL_SOURCE_LOCATED": 5,
         "NO_OFR_CATALOG_ENTRY_SEARCH_INCOMPLETE": 721,
         "NO_PROVISIONAL_STATUS": 0,
-        "ONLY_COMPILED_TRANSCRIPTION_FOUND": 17,
+        "ONLY_COMPILED_TRANSCRIPTION_FOUND": 5,
         "OPEN_SOURCE_AUDIT": 4,
         "OPUS_MEDIA_MATCH_AMBIGUOUS": 1,
         "OPUS_MEDIA_NONE_CITED": 136,
         "OPUS_MEDIA_ORIGINAL_NOT_KEPT": 18,
         "OPUS_MEDIA_PARTLY_RESOLVED": 52,
         "OPUS_MEDIA_REFETCH_NEEDED": 431,
-        "ORIGINAL_FOUND_NEEDS_PAGE_CHECK": 12,
+        "ORIGINAL_FOUND_NEEDS_PAGE_CHECK": 5,
         "QUARANTINED_RELATIONSHIP_CONFLICT": 36,
         "SAVINGS_RESIDUALS_NOT_CLOSED": 2105,
         "SHARED_SOURCE_NOT_RETRIEVED": 24,
-        "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 39
+        "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 44
       },
       "formal_revocation_after_earlier_cessation": 80,
-      "generation_id": "51916588353-1:246f91a80c64e6ad2fbf8a1051be08b9c76225031155461eaeb9dbe01d469982",
+      "generation_id": "51962944922-1:bbe20d5fccdb4af6967a51d9445e54919044cd487ab96d27af50d5c11d5b6bbd",
       "historical_census_candidates_OUTSIDE_DENOMINATOR": {
         "LOC_items_with_original_page_images": 3,
         "LOC_transcribed_items": 0,
@@ -13926,7 +13928,7 @@
           "hathi-gpo-orders (lead only, never counted as the original)": 1531,
           "indian-reservations-1912": 55,
           "isthmian-canal-1911": 105,
-          "lachmann working-text confirmations (provisional text step only, never an original)": 955,
+          "lachmann working-text confirmations (provisional text step only, never an original)": 956,
           "mabillon-held-printings": 2039,
           "machine later-source search": 6938,
           "montfaucon-page-check": 185,
@@ -13942,7 +13944,7 @@
           "pinakes-proquest-ingest (archival replica scan, lead only until a page check and a codebook grade)": 4841,
           "richardson-volumes (lead only, never counted as the original)": 68,
           "source-ladder": 1100,
-          "tischendorf-originals": 260,
+          "tischendorf-originals": 296,
           "wikisource-texts (lead only, never counted as the original)": 1639
         },
         "media": "research/stage20/output/MEDIA_BATCH_ASSOCIATION_AUDIT.csv",
@@ -14036,45 +14038,45 @@
       ],
       "orders_blocked_by": {
         "ARCHIVAL_REPLICA_FOUND_NEEDS_PAGE_CHECK": 17,
-        "CLAIM_CHECK_FAILED": 45,
+        "CLAIM_CHECK_FAILED": 50,
         "CLAIM_INCOMPLETE": 82,
         "CURRENT_BASIS_UNPROVED": 238,
         "FIRST_END_UNPROVED": 1867,
         "FIRST_END_UNRESOLVED": 138,
         "MACHINE_SEARCH_FOUND_CONTRARY_LEAD": 139,
         "NO_CLAUSE_INVENTORY": 2105,
-        "NO_OFFICIAL_SOURCE_LOCATED": 166,
+        "NO_OFFICIAL_SOURCE_LOCATED": 160,
         "NO_OFR_CATALOG_ENTRY_SEARCH_INCOMPLETE": 721,
         "NO_PROVISIONAL_STATUS": 11202,
-        "ONLY_COMPILED_TRANSCRIPTION_FOUND": 169,
+        "ONLY_COMPILED_TRANSCRIPTION_FOUND": 129,
         "OPEN_SOURCE_AUDIT": 4,
         "OPUS_MEDIA_MATCH_AMBIGUOUS": 1,
         "OPUS_MEDIA_NONE_CITED": 136,
         "OPUS_MEDIA_ORIGINAL_NOT_KEPT": 18,
         "OPUS_MEDIA_PARTLY_RESOLVED": 52,
         "OPUS_MEDIA_REFETCH_NEEDED": 431,
-        "ORIGINAL_FOUND_NEEDS_PAGE_CHECK": 73,
+        "ORIGINAL_FOUND_NEEDS_PAGE_CHECK": 39,
         "QUARANTINED_RELATIONSHIP_CONFLICT": 36,
         "SAVINGS_RESIDUALS_NOT_CLOSED": 2105,
         "SHARED_SOURCE_NOT_RETRIEVED": 24,
-        "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 39
+        "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 44
       },
       "orders_total": 15003,
       "orders_with_provisional_status": 3801,
-      "original_replacement_obligations": 847,
-      "quotation_recheck_obligations": 847,
+      "original_replacement_obligations": 852,
+      "quotation_recheck_obligations": 852,
       "ready_by_text_evidence_tier": {
         "custody_text_only": 1,
-        "original_supported": 858,
+        "original_supported": 854,
         "transcription_dependent": 551
       },
       "ready_by_tier": {
-        "complete_claim": 1410
+        "complete_claim": 1406
       },
-      "ready_for_human_review": 1410,
+      "ready_for_human_review": 1406,
       "rejected_working_text_confirmations": {
         "grade_not_a_working_text_grade": 1,
-        "not_confirmed": 145
+        "not_confirmed": 177
       },
       "shared_unlocks": [
         {
@@ -14087,13 +14089,13 @@
           "action": "Fetch an official original for orders held only as a compiled transcription (Richardson, APP): orders from 1936 on were printed in the Federal Register (fr-originals / source-ladder route); earlier ones need an official compilation or archival copy",
           "blocker": "ONLY_COMPILED_TRANSCRIPTION_FOUND",
           "kind": "machine_job",
-          "orders_unblocked": 169
+          "orders_unblocked": 129
         },
         {
           "action": "Check the page location of fr-originals and official-compilation finds marked medium/low confidence",
           "blocker": "ORIGINAL_FOUND_NEEDS_PAGE_CHECK",
           "kind": "agent_check",
-          "orders_unblocked": 73
+          "orders_unblocked": 39
         },
         {
           "action": "Compare the ProQuest replica scan's pages with the order (pinakes-proquest-ingest ORDERS.csv, texts/) and use the scan as provisional working text under the 2026-10-21 owner rulings (proquest-request, transcription-as-text), disclosed and rechecked against an original when one is held",
@@ -14142,7 +14144,7 @@
       "step_done_among_decided": {
         "clause_inventory": {
           "applicable": 3801,
-          "done": 1612
+          "done": 1607
         },
         "counterevidence": {
           "applicable": 3801,
@@ -14150,7 +14152,7 @@
         },
         "ending_or_current_basis": {
           "applicable": 3801,
-          "done": 1447
+          "done": 1443
         },
         "opus_media": {
           "applicable": 763,
@@ -14158,7 +14160,7 @@
         },
         "original_text": {
           "applicable": 3801,
-          "done": 3763,
+          "done": 3775,
           "provisional": 16
         },
         "provisional_status": {
@@ -14167,7 +14169,7 @@
         },
         "savings_residuals": {
           "applicable": 3801,
-          "done": 1599
+          "done": 1594
         },
         "shared_sources": {
           "applicable": 236,
@@ -14182,7 +14184,7 @@
         "exact": 1316,
         "not_later_than": 138
       },
-      "working_text_confirmations_counting": 809
+      "working_text_confirmations_counting": 778
     },
     "repetita-lsa": {
       "budget_refused": [],
@@ -15296,18 +15298,18 @@
       "failures": 0,
       "fragments": 8097,
       "fragments_relocated_with_new_locator": 0,
-      "generated_utc": "2026-12-25T16:17:02Z",
+      "generated_utc": "2026-12-26T13:52:36Z",
       "job": "selden-fr-citers",
       "legal_cutoff": "2026-10-14",
       "limits": "Leads only: a printed relation word near a citation. 1994 on only (full-text search coverage).",
       "orders_with_a_citing_document": 1784,
       "orders_with_an_acting_citation": 1096,
-      "requests": 71,
+      "requests": 73,
       "sources_carried": 4820,
       "sources_kept": 4820,
       "targets_searched_this_run": 0,
       "targets_searched_total": 13538,
-      "targets_total": 13046
+      "targets_total": 13042
     },
     "selden-statutes": {
       "acting_pairs": 143,
@@ -15334,10 +15336,10 @@
     },
     "shepard-citations": {
       "blm_fetch": {
-        "bytes_downloaded": 164265,
-        "cache_hits": 24,
+        "bytes_downloaded": 1943910,
+        "cache_hits": 0,
         "listing": "read: 24 table links",
-        "requests": 2
+        "requests": 26
       },
       "blm_tables_failed": [],
       "edges": 10903,
@@ -15377,7 +15379,7 @@
         "entries": 817,
         "texts_with_codification_guide": 369
       },
-      "generated_utc": "2026-12-25T10:28:04Z",
+      "generated_utc": "2026-12-26T14:36:16Z",
       "held_texts": {
         "date_mentions": 2295,
         "number_mentions": 10216,
@@ -15399,8 +15401,8 @@
         "wikisource_notes": 719
       },
       "job": "shepard-citations",
-      "land_targets": 3558,
-      "land_targets_with_any_edge": 1079,
+      "land_targets": 3560,
+      "land_targets_with_any_edge": 1080,
       "land_targets_with_ending_candidate": 631,
       "note": "Every row is a lead, not a finding. Nothing here changes a status, count or the codebook. Certified: 0.",
       "plo_table_rows": 7866,
@@ -15948,7 +15950,7 @@
     },
     "source-ladder": {
       "attempts_logged": 178,
-      "bytes_downloaded": 135965253,
+      "bytes_downloaded": 135965252,
       "caution": "Source custody and leads only. No legal conclusion, status or count is changed.",
       "distinct_new_source_hashes": 0,
       "earlier_found_carried_with_defect": 0,
@@ -15984,7 +15986,7 @@
       "from_fetch_queue": 1368,
       "from_opus_refetch": 774,
       "from_stage20_shared_sources": 90,
-      "http_requests": 139,
+      "http_requests": 143,
       "items_in_queue": 2232,
       "items_worked": 274,
       "job": "source-ladder",
@@ -15996,7 +15998,7 @@
       "offline": false,
       "orders_covered_by_found_sources": 1052,
       "pool_cache_hits": 0,
-      "pool_network_requests": 146,
+      "pool_network_requests": 150,
       "prefetched_urls": 0,
       "quarantined_prior_sources": 21,
       "range_bytes": 96494715,
@@ -16009,11 +16011,11 @@
         "unresolved": 2,
         "valid": 1324
       },
-      "retained_prior_attempt_records": 7880,
+      "retained_prior_attempt_records": 8058,
       "retained_prior_failure_records": 523,
       "retry_later": 48,
       "run_date": "2026-12-26",
-      "seconds": 2216.9,
+      "seconds": 2305.9,
       "source_evidence_tiers": {
         "custody_only": 4,
         "document_text": 970,
@@ -16025,7 +16027,7 @@
         "method": "up to 10 carried-defect re-walks first (queue requests, then ID), then FETCH_QUEUE requests (untried before tried), then readiness proximity, step opportunity, downstream work, stable ID",
         "queue_fingerprint": "344c5a2c16fe04cb17fb3d316889090bd768974b2fd4c32aba5f2bf1d8263903",
         "schema": "eo-source-plan/v1",
-        "tracker_sha256": "6c332f6251b3e3b9f723e8b3c0ccb192c6e2cab4a5e27a3cfae70feecf17fbc1",
+        "tracker_sha256": "d2007cb49465bf99d52fb6f4af3733a5075a15aabec835442d5445ebaebfb1ea",
         "wanted_ids": [
           "queue:EO:10078:Actual report date of the board created by EO 10078 (Presidential Emergency Board (Railway Labor Act sec. 10): Presidential Emergency Board): the board's report to the President and its transmittal letter date; not the order's report deadline, and the revocation by EO 12553 is only an upper bound.",
           "queue:EO:10106:Actual report date of the board created by EO 10106 (Taft-Hartley board of inquiry: certain bituminous coal operators and associations and certain of their employees represented by the International Union, United Mine Workers of America, involving wages and terms and conditions of employment; and): the board's report to the President and its transmittal letter date; not the order's report deadline, and the 1986 revocation by EO 12553 is only an upper bound.",
@@ -16157,13 +16159,14 @@
     "tischendorf-originals": {
       "by_route_and_verdict": {
         "corroborate/fr-originals|lead": 1,
+        "corroborate/fr-originals|strong": 25,
         "lead/ia_fulltext|lead": 172,
-        "official/fr_issue_by_date|lead": 10,
-        "official/fr_issue_by_date|strong": 74,
+        "official/fr_issue_by_date|lead": 9,
+        "official/fr_issue_by_date|strong": 86,
         "official/ia_fulltext|lead": 2,
         "official/ia_fulltext|strong": 1
       },
-      "bytes_downloaded": 829264064,
+      "bytes_downloaded": 854021390,
       "controls": {
         "accepted_negatives": [],
         "negatives": 119,
@@ -16174,35 +16177,35 @@
       },
       "counted_by_tracker": false,
       "job": "tischendorf-originals",
-      "leads": 185,
+      "leads": 184,
       "order_errors": 0,
       "prior_state_from": "git_head",
-      "replacement_strong": 71,
-      "replacement_targets": 736,
+      "replacement_strong": 39,
+      "replacement_targets": 702,
       "replacement_targets_ready": 546,
       "request_caps": {
         "fr_by_date": 1500,
         "ia_fulltext": 7500,
         "total": 9000
       },
-      "requests": 75,
+      "requests": 119,
       "requests_by_route": {
-        "fr_by_date": 93
+        "fr_by_date": 117
       },
       "run_counts": {
-        "attempted_corroborate": 3,
-        "attempted_fr_by_date": 48,
+        "attempted_corroborate": 28,
+        "attempted_fr_by_date": 58,
         "attempted_ia_fulltext": 407,
         "carried_strong": 36,
         "ia_not_distinctive": 62
       },
-      "seconds": 382,
-      "strong": 75,
+      "seconds": 248,
+      "strong": 112,
       "strong_rules": "own number heading or closing tag on the pages (an OCR-damaged or mid-line heading only with a text score >= 0.6; in a compilation that prints no numbers, the signing date), text fingerprint score >= 0.5, distinctive fingerprint (>= 8 rare shingles), government-printed source, and no planted control failed this run",
-      "targets": 833,
+      "targets": 868,
       "targets_by_route": {
-        "corroborate": 3,
-        "fr_by_date": 360,
+        "corroborate": 28,
+        "fr_by_date": 370,
         "ia_fulltext": 470
       },
       "what_this_is_not": "No status, identity, census, codebook or readiness change. Strong finds are machine locations; the tracker counts them only after this job is registered there.",
@@ -16488,17 +16491,17 @@
       },
       "batches": 128,
       "by_class": {
-        "land": 3039,
-        "spent": 2158,
-        "standing": 1893,
+        "land": 3041,
+        "spent": 2157,
+        "standing": 1894,
         "swept": 861,
-        "unknown": 93
+        "unknown": 91
       },
       "by_confidence": {
-        "high": 6162,
-        "low": 1058,
-        "medium": 731,
-        "none": 93
+        "high": 6164,
+        "low": 1060,
+        "medium": 729,
+        "none": 91
       },
       "by_type": [
         {
@@ -16509,7 +16512,7 @@
         },
         {
           "class": "land",
-          "orders": 1222,
+          "orders": 1223,
           "rule_id": "TR-LAND-WITHDRAWAL",
           "type": "land_withdrawal_general"
         },
@@ -16533,13 +16536,13 @@
         },
         {
           "class": "land",
-          "orders": 361,
+          "orders": 362,
           "rule_id": "TR-MILITARY-RESERVATION",
           "type": "military_naval_reservation"
         },
         {
           "class": "standing",
-          "orders": 276,
+          "orders": 277,
           "rule_id": "",
           "type": "organization_agency"
         },
@@ -16617,7 +16620,7 @@
         },
         {
           "class": "unknown",
-          "orders": 93,
+          "orders": 91,
           "rule_id": "",
           "type": "unknown"
         },
@@ -16665,7 +16668,7 @@
         },
         {
           "class": "spent",
-          "orders": 39,
+          "orders": 38,
           "rule_id": "TR-PROPERTY-TRANSFER",
           "type": "property_transfer"
         },
@@ -16728,22 +16731,22 @@
         }
       },
       "clone_status": {
-        "cloned": 528,
-        "dropped_out": 960,
-        "exemplar": 353
+        "cloned": 536,
+        "dropped_out": 962,
+        "exemplar": 355
       },
       "clusters": {
-        "clusters": 353,
+        "clusters": 355,
         "clusters_5_plus": 76,
         "documents": 7431,
-        "orders_in_clusters": 1841
+        "orders_in_clusters": 1853
       },
       "event_candidates": {
         "X1-E1-WWI-1921": 96,
         "X1-E2-NIRA-1935": 495,
         "X1-E3-CANAL-ZONE-1979": 257,
         "X1-E4-PHILIPPINES-1946": 74,
-        "X1-E5-FLPMA-1976": 3017
+        "X1-E5-FLPMA-1976": 3019
       },
       "event_sources": {
         "X1-E1-WWI-1921": [
@@ -16766,7 +16769,7 @@
         ]
       },
       "lead_only": true,
-      "modern_families_5_plus": 211,
+      "modern_families_5_plus": 212,
       "pre1937_orders": 8044,
       "risk_tiered_review": "off (default; not approved by the owner)",
       "schema": "eo-x1-class-engine-summary/v1",
