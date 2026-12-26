@@ -1,6 +1,6 @@
 # Lewis: originals for transcription-only orders
 
-Generated 2026-12-26T13:43:50Z. Leads and verified file facts; no count or grade changes.
+Generated 2026-12-26T15:06:55Z. Leads and verified file facts; no count or grade changes.
 
 **Scope: 437 orders** (clark_identified 1, clark_identified_not_in_universe 15, transcription_only 421).
 
@@ -64,7 +64,7 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 
 ## Web search (online stage)
 
-100 of 437 targets advanced this run (0 never searched yet); 810 of 1500 requests used. 55680 hits on file, 1105 pages confirmed to name the order (449 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
+100 of 437 targets advanced this run (0 never searched yet); 871 of 1500 requests used. 55760 hits on file, 1107 pages confirmed to name the order (449 orders): `WEB_LEADS.csv`. State in `WEB_STATE.json` carries forward; nothing is marked exhausted by the machine.
 
 | Engine | Status |
 |---|---|
@@ -82,7 +82,7 @@ Authority: pinakes-proquest-ingest. PDF signature results are not reported for 4
 | internet_archive | ok |
 | loc_books | ok |
 | loc_manuscripts | ok |
-| loc_newspapers | ok |
+| loc_newspapers | error |
 | marginalia | error |
 | mojeek_html | blocked_by_robots_txt |
 | nara_catalog | needs_key |
