@@ -1,6 +1,6 @@
 # Clark: orders the project cannot yet identify
 
-Generated 2026-12-26T13:24:04Z. Leads only; no census, count or identity changes.
+Generated 2026-12-26T14:49:57Z. Leads only; no census, count or identity changes.
 
 | Unknown | Count | File |
 |---|---:|---|
@@ -77,7 +77,7 @@ Generated 2026-12-26T13:24:04Z. Leads only; no census, count or identity changes
 
 ## Web search (online stage)
 
-28 of 28 unknowns advanced this run (0 never searched yet); 293 of 1100 requests used. 7821 hits on file, 163 pages confirmed to name the order (51 unknowns): `WEB_LEADS.csv`. 44 order numbers named on pages read are absent from the census: `WEB_NUMBERS_NAMED.csv`.
+28 of 28 unknowns advanced this run (0 never searched yet); 212 of 1100 requests used. 7821 hits on file, 163 pages confirmed to name the order (51 unknowns): `WEB_LEADS.csv`. 44 order numbers named on pages read are absent from the census: `WEB_NUMBERS_NAMED.csv`.
 
 List pages: 60 read, 258 order numbers named, **10 absent from the census**: `WEB_LISTED_ORDERS.csv`.
 
@@ -95,9 +95,9 @@ List pages: 60 read, 258 order numbers named, **10 absent from the census**: `WE
 | govinfo_search_page | blocked_by_robots_txt |
 | hathitrust_catalog | blocked_by_robots_txt |
 | internet_archive | ok |
-| loc_books | ok |
-| loc_manuscripts | ok |
-| loc_newspapers | error |
+| loc_books | http_403 |
+| loc_manuscripts | http_403 |
+| loc_newspapers | http_403 |
 | marginalia | error |
 | mojeek_html | blocked_by_robots_txt |
 | nara_catalog | needs_key |
