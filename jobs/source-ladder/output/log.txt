@@ -1,9 +1,9 @@
 ...............................................................................................................................................................................................................
 ----------------------------------------------------------------------
-Ran 207 tests in 1.068s
+Ran 207 tests in 1.538s
 
 OK
-Queue: 1368 from FETCH_QUEUE.jsonl, 90 shared sources not yet retrieved, 774 Opus originals to re-fetch; working on 274 (0 already found in union: folder /home/runner/work/Executive-Orders/Executive-Orders/.job-cache/runner-prior/52071168478-1/source-ladder; git 69372304ff28504997b20357dc2b6351992d8bcb:jobs/source-ladder/output; git 603098f5cd5dc240c6a7fcb7176f2bbf0bec149b:jobs/source-ladder/output; git bd4450ab101cf0c14e736678614cd645c59312f0:jobs/source-ladder/output and carried forward).
+Queue: 1368 from FETCH_QUEUE.jsonl, 90 shared sources not yet retrieved, 774 Opus originals to re-fetch; working on 274 (0 already found in union: folder /home/runner/work/Executive-Orders/Executive-Orders/.job-cache/runner-prior/52087062836-1/source-ladder; git 69372304ff28504997b20357dc2b6351992d8bcb:jobs/source-ladder/output; git 603098f5cd5dc240c6a7fcb7176f2bbf0bec149b:jobs/source-ladder/output; git bd4450ab101cf0c14e736678614cd645c59312f0:jobs/source-ladder/output and carried forward).
   problem: FETCH_QUEUE.jsonl line 515: ending_or_current_basis: ending instrument not unambiguously identified; do not refetch the original as ending evidence
   problem: FETCH_QUEUE.jsonl line 523: ending_or_current_basis: ending instrument not unambiguously identified; do not refetch the original as ending evidence
   problem: FETCH_QUEUE.jsonl line 562: unknown step 'later_events'
@@ -506,6 +506,7 @@ Queue: 1368 from FETCH_QUEUE.jsonl, 90 shared sources not yet retrieved, 774 Opu
 [249/274] queue:EO:12386:Actual report date of the board created by EO 12386 (Presidential Emergency Board (Railway Labor Act sec. 10): Presidential Emergency Board): the board's report to the President and its transmittal letter date; not the order's report deadline, and the revocation by EO 12553 is only an upper bound. (1 orders)
   not found, retry_later: 2 route(s) failed for a passing reason: content_check: rd_not_the_report_record: names Executive Ord
 [250/274] queue:EO:12414:Report of Presidential Emergency Board No. 201 created by EO 12414 of April 4, 1983 (Railway Labor Act sec. 9A, final-offer selection): date of the board's report to the President (its selection of the most reasonable offer), and the date final offers were submitted (1 orders)
+    retry 1 after URLError for https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fnmb.gov%2FNMB_Application%2Fwp-content%2Fuploads%2F2025%2F05%2FPEB-201-Report.pdf&output=json&limit=-3&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest
   not found, retry_later: 1 route(s) failed for a passing reason: content_check: rd_no_meaningful_text: no text layer in the p
 [251/274] queue:EO:12442:Actual report date of the board created by EO 12442 (Presidential Emergency Board (Railway Labor Act sec. 10): Presidential Emergency Board): the board's report to the President and its transmittal letter date; not the order's report deadline, and the revocation by EO 12553 is only an upper bound. (1 orders)
   not found, retry_later: 1 route(s) failed for a passing reason: rd_nothing_matched: 252 boards in the NMB table; none matche
@@ -554,10 +555,11 @@ Queue: 1368 from FETCH_QUEUE.jsonl, 90 shared sources not yet retrieved, 774 Opu
 [272/274] queue:EO:12897:Authoritative text through 2026-10-14 of 5 U.S.C. 5520a note (EO 12897 as printed) and the implementing OPM regulations (5 CFR part 582) or the 59 FR 14541 item the catalog cites; retained copy with sha256. <59 FR 14541> (1 orders)
   not found, retry_later: 1 route(s) failed for a passing reason: FetchError: download exceeds bound
 [273/274] queue:EO:13058:41 CFR 102-74.315 (eCFR, current through 2026-10-14) citing EO 13058; and 5 U.S.C. 7301 note current text (1 orders)
+    retry 1 after URLError for https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.ecfr.gov%2Fcurrent%2Ftitle-41%2Fsubtitle-C%2Fchapter-102%2Fsubchapter-C%2Fpart-102-74%2Fsubpart-C%2Fsection-102-74.315&output=json&limit=-3&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest
   not found, retry_later: 3 route(s) failed for a passing reason: FetchError: blocked_by_robots_txt; FetchError: robots unavailable: 301; federalregister_unblock_page
 [274/274] queue:EO:5869:Exact acting-source custody recovery for b03; expected sha256 0a3b52659e143f43bfb0297a71782f5412f55d7ac65b87b4bd5071829aced3fa (1 orders)
   every route ended definitively (2 attempts); proposed as exhausted
 
-Done in 6626.7 s. Worked 274 items: 1100 found (1100 carried forward from the last committed output), 2 with every route ending definitively (proposed as exhausted, 2 order lines), 48 to retry later (a passing failure such as a timeout, a block or an offline run; NOT proposed as exhausted), 224 with no route, 0 not attempted.
-60 HTTP requests (1500 Range reads of large files), 96.7 MB downloaded. Cache: /home/runner/work/Executive-Orders/Executive-Orders/.job-cache/source-ladder
+Done in 5301.8 s. Worked 274 items: 1100 found (1100 carried forward from the last committed output), 2 with every route ending definitively (proposed as exhausted, 2 order lines), 48 to retry later (a passing failure such as a timeout, a block or an offline run; NOT proposed as exhausted), 224 with no route, 0 not attempted.
+145 HTTP requests (1500 Range reads of large files), 136.0 MB downloaded. Cache: /home/runner/work/Executive-Orders/Executive-Orders/.job-cache/source-ladder
 Nothing here changes a status or count; found files are source custody for human review.
