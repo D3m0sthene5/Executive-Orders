@@ -10,7 +10,7 @@ New York date: 2026-12-26. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `51992634763-1:f482964d43083b9338c95f376bb6762a945c2406fb1e83046bab85c8c0fa2c4c` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `52030201702-1:e5d2c383c6a198e71002901b4cb9921581da5bbc95d02ef37c5f98b9dfb9a5c2` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -36,6 +36,7 @@ Comparison snapshot: 2026-12-25; intervening runs may be absent.
 - shepard-citations: land_targets: 3558 → 3560; land_targets_with_any_edge: 1079 → 1080
 - source-ladder: attempts_logged: 184 → 178; bytes_downloaded: 96737195 → 135965252; embedded_cite_items: 10 → 9; http_requests: 59 → 143
 - tischendorf-originals: bytes_downloaded: 829264064 → 854021390; leads: 185 → 184; replacement_strong: 71 → 39; replacement_targets: 736 → 702
+- tsiolkovsky-trajectory: W_hours: 7073.7 → 7074.9; a_hours_per_day2_latest: 0.37 → 0.13; days: 70 → 71; generations: 412 → 423
 - x1-class-engine: modern_families_5_plus: 211 → 212
 
 ## Top shared unlocks
@@ -67,4 +68,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/51992634763)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/52030201702)
