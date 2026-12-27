@@ -10,7 +10,7 @@ New York date: 2026-12-27. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `52146134699-1:3939c010a46db0c9c8149be11be5f2054b1c0087f1ff0b48f058c19a5b1528c9` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `52155894609-1:4e8993be51fd9795f355653dcfcf6064aab2317d1959e48630565a9576cd0196` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -35,7 +35,7 @@ Comparison snapshot: 2026-12-26; intervening runs may be absent.
 - selden-fr-citers: bytes_downloaded: 0 → 855827; requests: 0 → 71; targets_total: 13042 → 13046
 - shepard-citations: land_targets: 3560 → 3558; land_targets_with_any_edge: 1080 → 1079
 - source-ladder: attempts_logged: 178 → 184; bytes_downloaded: 135965252 → 135965274; embedded_cite_items: 9 → 10; http_requests: 143 → 145
-- tischendorf-originals: bytes_downloaded: 854021390 → 1305853647; leads: 184 → 185; replacement_strong: 39 → 71; replacement_targets: 702 → 736
+- tischendorf-originals: bytes_downloaded: 854021390 → 599654400; leads: 184 → 185; replacement_strong: 39 → 71; replacement_targets: 702 → 736
 
 ## Top shared unlocks
 
@@ -66,4 +66,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/52146134699)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/52155894609)
