@@ -1,4 +1,4 @@
-# POLYA compare (generated; repo_head d1d86cb802c47628f7e448866926d65e7a61fc72)
+# POLYA compare (generated; repo_head ab6cd21571b524a48831f651d8dc041f1658d1be)
 
 Pool: 15003 orders, 1410 ready, 13593 not ready (2391 decided, 11202 undecided). Reach is not yield.
 
@@ -17,7 +17,7 @@ Pool: 15003 orders, 1410 ready, 13593 not ready (2391 decided, 11202 undecided).
 
 Distinct not-ready orders reached across nonbaseline frames: 13593 (deduplicated union).
 Potential is conditional on completing all affected clauses. Realized readiness change is unmeasured. A single blocker category can require several research actions.
-Input snapshot SHA-256: 67b0eaa2570960e6a6ea55dd411d960cd5c23bf1b62b54cdb0cf6071760d72a0
+Input snapshot SHA-256: fbbc51532b654b940303f4b46d325fc00e7dea83e678c20c96c4ed747ca5203d
 
 | step | open (not ready) | open (decided, not ready) | views reaching orders with it open |
 |---|---:|---:|---|
@@ -32,8 +32,8 @@ Input snapshot SHA-256: 67b0eaa2570960e6a6ea55dd411d960cd5c23bf1b62b54cdb0cf6071
 
 Stack: 141 of 2391 decided not-ready orders have every open step reachable by some frame's unit; the rest need steps no frame covers.
 - 672 orders: no frame reaches clause_inventory, savings_residuals
-- 448 orders: no frame reaches clause_inventory, savings_residuals, counterevidence
 - 448 orders: no frame reaches clause_inventory, savings_residuals, opus_media
+- 448 orders: no frame reaches clause_inventory, savings_residuals, counterevidence
 - 211 orders: no frame reaches clause_inventory, ending_or_current_basis, savings_residuals, counterevidence
 - 141 orders: no frame reaches (none)
 - 89 orders: no frame reaches clause_inventory, ending_or_current_basis, savings_residuals, opus_media

@@ -11,12 +11,12 @@ Weekly allowance: not recorded, so no percent-of-week figures. Record one measur
 | 3 | acquire.shared.EO_6964 | acquisition | 0 | 0.0 | 0.1 | free | ∞ | free |
 | 4 | acquire.shared.EO_6910 | acquisition | 0 | 0.0 | 0.1 | free | ∞ | free |
 | 5 | acquire.shared.CFR_26_CFR_458.324 | acquisition | 0 | 0.0 | 0.1 | free | ∞ | free |
-| 6 | acquire.ONLY_COMPILED_TRANSCRIPTION_FOUND | acquisition | 0 | 0.0 | 0.3 | free | ∞ | free |
+| 6 | acquire.ONLY_COMPILED_TRANSCRIPTION_FOUND | acquisition | 0 | 0.0 | 0.1 | free | ∞ | free |
 | 7 | recovery.working_text_stale | recovery | 2 | 1.2 | 0.0 | $0.46 | 261.6 | $0.46 |
 | 8 | recovery.custody_stranded | recovery | 5 | 3.0 | 0.0 | $1.15 | 261.6 | $1.61 |
 | 9 | production.one_step_away | production | 177 | 106.9 | 0.0 | $59 | 181.6 | $60 |
-| 10 | production.claim_ready.yes.fr | production | 223 | 52.0 | 0.0 | $74 | 70.2 | $135 |
-| 11 | acquire.ORIGINAL_FOUND_NEEDS_PAGE_CHECK | acquisition | 4 | 0.0 | 0.3 | $0.71 | 45.7 | $135 |
+| 10 | production.claim_ready.yes.fr | production | 224 | 52.3 | 0.0 | $74 | 70.2 | $135 |
+| 11 | acquire.ORIGINAL_FOUND_NEEDS_PAGE_CHECK | acquisition | 4 | 0.0 | 0.3 | $0.71 | 45.7 | $136 |
 | 12 | status_assignment.undecided | status_assignment | 11202 | 1120.2 | 0.0 | $3,725 | 30.1 | $3,860 |
 | 13 | production.claim_ready.no.fr | production | 1032 | 34.4 | 0.0 | $343 | 10.0 | $4,203 |
 | 14 | acquire.ARCHIVAL_REPLICA_FOUND_NEEDS_PAGE_CHECK | acquisition | 0 | 0.0 | 0.0 | free | 0.0 | $4,203 |
