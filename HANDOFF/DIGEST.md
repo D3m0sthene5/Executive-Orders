@@ -26,6 +26,8 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 ## Changes since the previous day
 
 Comparison snapshot: 2026-12-29; intervening runs may be absent.
+- family-rules: saved_texts_scanned: 103075 → 105281
+- lachmann: assessed: 955 → 956; complete_text_confirmed: 860 → 830; confirmed: 809 → 778; in_scope: 955 → 956
 - source-ladder: attempts_logged: 184 → 176; bytes_downloaded: 96737195 → 135964846; embedded_cite_items: 10 → 9; exhausted_proposed_items: 2 → 6
 
 ## Top shared unlocks
@@ -57,4 +59,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/52715021788)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/52724728223)
