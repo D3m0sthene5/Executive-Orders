@@ -10,7 +10,7 @@ New York date: 2026-12-30. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `52731775691-1:575721e1cc459f0b909de7010b52936868d082905ad0e4c5fb76b17b97240556` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `52749004430-1:bbe53eb2e13cf5a246b369130883631381d2147e68b4504eb09444a2c891ad35` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -26,8 +26,10 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 ## Changes since the previous day
 
 Comparison snapshot: 2026-12-29; intervening runs may be absent.
-- family-rules: saved_texts_scanned: 103075 → 105281
+- claim-checker: held_distinct_sha256: 60436 → 60437
+- family-rules: saved_texts_scanned: 103075 → 102072
 - lachmann: assessed: 955 → 956; complete_text_confirmed: 860 → 830; confirmed: 809 → 778; in_scope: 955 → 956
+- lambertini: pool_LAMBC: 588 → 586
 - readiness-tracker: original_replacement_obligations: 847 → 850; quotation_recheck_obligations: 847 → 850; text_step_provisional_working_text: 252 → 255; working_text_confirmations_counting: 809 → 778
 - source-ladder: attempts_logged: 184 → 178; bytes_downloaded: 96737195 → 96737829; embedded_cite_items: 10 → 9; exhausted_proposed_items: 2 → 6
 
@@ -60,4 +62,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/52731775691)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/52749004430)
