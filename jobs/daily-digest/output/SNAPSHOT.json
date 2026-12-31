@@ -4082,8 +4082,8 @@
         },
         "source_held": {
           "fail": 3,
-          "pass": 28171,
-          "skip": 30
+          "pass": 28166,
+          "skip": 35
         },
         "source_identity": {
           "pass": 11058
@@ -4102,7 +4102,7 @@
         "mode": "non_pass_rows",
         "note": "passing rows are left out unless CLAIM_CHECKER_CSV_ALL_ROWS=1; per-check pass counts are in PER_CLAIM.json check_counts",
         "rows_total": 152971,
-        "rows_written": 1886
+        "rows_written": 1891
       },
       "claim_files": [
         "astra-2026-10-17-p12553a.jsonl",
@@ -4335,13 +4335,13 @@
         "papinian-2026-11-10-y14.jsonl"
       ],
       "claim_lines_found": 2074,
-      "claims_all_checks_passed": 1903,
+      "claims_all_checks_passed": 1901,
       "claims_checked": 2074,
       "claims_checker_errors": 0,
       "claims_gate_passed": 1984,
       "claims_mechanical_fail": 83,
-      "claims_mechanical_pass": 1989,
-      "claims_mechanical_unverified": 2,
+      "claims_mechanical_pass": 1987,
+      "claims_mechanical_unverified": 4,
       "claims_parse_errors": 0,
       "establishes": "nothing legal: mechanical custody, identity, quotation, date, order-number and structure checks only",
       "fetch": null,
@@ -4424,13 +4424,13 @@
         "recorded_for_this_order": 11058
       },
       "source_status_counts": {
-        "custody_record_only": 30,
+        "custody_record_only": 35,
         "custody_text_only": 13,
         "custody_text_only_disclosed": 1,
         "custody_text_only_disclosure_mismatch": 3,
         "gpo_published_hash_match": 11014,
         "held_bytes_in_release_or_repo": 123,
-        "held_bytes_verified": 17020
+        "held_bytes_verified": 17015
       },
       "source_status_policy": {
         "custody_record_only": "skip",
@@ -4440,11 +4440,11 @@
         "held_bytes_verified": "pass"
       },
       "steps_checker_passed_effective_claims": {
-        "clause_inventory": 1608,
+        "clause_inventory": 1607,
         "counterevidence": 1596,
-        "ending_or_current_basis": 1571,
+        "ending_or_current_basis": 1570,
         "original_text": 1619,
-        "savings_residuals": 1595
+        "savings_residuals": 1594
       }
     },
     "claim-drafts": {
@@ -5162,12 +5162,12 @@
         "acting_texts_selected": 4478,
         "assembled_claims": 0,
         "decided_orders": 3801,
-        "declared_text_representations": 187251,
-        "distinct_held_text_artifacts": 50203,
+        "declared_text_representations": 187544,
+        "distinct_held_text_artifacts": 50496,
         "dossiers": 3801,
         "families": 4349,
         "generic_references_excluded": 240,
-        "held_texts_scanned": 50203,
+        "held_texts_scanned": 50496,
         "known_pairs": 31807,
         "located_actor_pairs": 11539,
         "orders_with_held_text": 14944,
@@ -5180,7 +5180,7 @@
         "decided": 3359,
         "universe": 14972
       },
-      "input_commit": "7e1b7e44e294ee95a8a17eb87ea84f9591a652ab",
+      "input_commit": "3099399fed21d6a1ac1ac2f79ad3cb5a211b956f",
       "jsonl_shard_sha256": {
         "ACTING_PROVISIONS.jsonl": "da8897ab6da0f4c2fbda2cab5fbd4e13314a94c523381c837902194988a6ee11",
         "ACTING_PROVISIONS.part0001.jsonl": "968a9cce3137c63adbce602c2df75aacde46ef056ad83b2eaa2676ce8d7fe74d",
@@ -5200,11 +5200,11 @@
         "TEXT_CLAUSES.jsonl": "5c01ff24f4202478c5ff9f8dd7c51b07656c3be378e6f46d800b5ca991c631cf",
         "TEXT_CLAUSES.part0001.jsonl": "fe76eb66072d0a8f07adf85ee5e0555b4fa5d75b944ebd0cc456ed7607e44eae",
         "TEXT_CLAUSES.part0002.jsonl": "1cf5b68000abfb18c3c003347a14be5cbe366029622b0d137560e1bd7d406a73",
-        "TEXT_CLAUSES.part0003.jsonl": "2d30d755813f661d220a8fee415a03f78d721dd49dd0b384a6e88f0855ce2d09",
-        "TEXT_CLAUSES.part0004.jsonl": "e686c3e7a4abf32e40dbd340197388000b4f6a452b3c664bf65d1afe78d4698e",
+        "TEXT_CLAUSES.part0003.jsonl": "537b94eaf490ee8611dd870afbe5541660850749e58a1fd411c550cda7321b87",
+        "TEXT_CLAUSES.part0004.jsonl": "d8f35060d5300ab8c66ae010f88fef416bad16c79906f66e794a526fd425f9c0",
         "TEXT_REPRESENTATIONS.jsonl": "79f38653be47ddbd7a96092089a711cf13e571d4b260ecdef6229b177a67266d",
-        "TEXT_REPRESENTATIONS.part0001.jsonl": "27f9da4b4eb8c08bec8616c4e8563a024b11afbebcf4e2a385cb21290f9af2e4",
-        "TEXT_REPRESENTATIONS.part0002.jsonl": "fedcdd471cff88e8503402ac13fef7c03edf52dc21324e10fba20da84e4eeb7f"
+        "TEXT_REPRESENTATIONS.part0001.jsonl": "c4ff9f471c9a686a730cfb522da6ce57c4dd75afb126eb8534d3a6d07f660ad4",
+        "TEXT_REPRESENTATIONS.part0002.jsonl": "fae37456c9a25f8d09874e3cb5e74d3465414b6b50ae9e2fd00e05179340c32c"
       },
       "jsonl_shards": [
         "ACTING_PROVISIONS.jsonl",
@@ -5644,7 +5644,7 @@
         "distinct_dates": 121,
         "rows": 197
       },
-      "generated_utc": "2026-12-31T15:34:18Z",
+      "generated_utc": "2026-12-31T19:18:12Z",
       "handoff_to_lewis": {
         "by_class": {
           "cited_but_unknown": 5,
@@ -7746,7 +7746,7 @@
           "rows": 6019
         }
       },
-      "commit": "86ace4e6d36cdea8c335fe876613a1f9048ef3ae",
+      "commit": "2b5d8190f663c9bd1061b8f11ee990d8c7cb5fef",
       "schema": "dagron-collection-manifest/v1"
     },
     "domesday-register": {
@@ -7777,7 +7777,7 @@
         "classed": 23,
         "web_confirmed_page": 30
       },
-      "generated_utc": "2026-12-31T15:47:22Z",
+      "generated_utc": "2026-12-31T19:29:15Z",
       "job": "domesday-register",
       "lewis": {
         "routed": 382,
@@ -8468,7 +8468,7 @@
       "committed_pdfs": 28,
       "distinct_pages": 30,
       "failures": 0,
-      "generated_utc": "2026-12-31T15:56:20Z",
+      "generated_utc": "2026-12-31T19:31:03Z",
       "job": "fr-pages",
       "note": "Location leads with confidence labels; a person checks the PDF pages. No status, count or codebook change.",
       "pages_held": 30,
@@ -8520,12 +8520,12 @@
       "presidents_derived_from_date": 4953,
       "presidents_from_register": 9992,
       "readiness_rows_missing_from_register": [],
-      "ready_for_human_review": 1406,
-      "register_generated_utc": "2026-12-31T15:47:22Z",
-      "tracker_commit": "c079cbe1c18cd40c82c5ef2d1e6f73f3b9ff35e5",
-      "tracker_finished_utc": "2026-12-31T19:12:54Z",
+      "ready_for_human_review": 1404,
+      "register_generated_utc": "2026-12-31T19:29:15Z",
+      "tracker_commit": "5bd108e8df242f7859aa192bf57a6b7e181fa2ab",
+      "tracker_finished_utc": "2026-12-31T21:38:16Z",
       "tracker_result": "succeeded",
-      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53013182463",
+      "tracker_run_url": "https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53035445341",
       "unnumbered_series_estimate_95": null,
       "unnumbered_series_observed": 1816,
       "with_provisional_status": 3801
@@ -9255,7 +9255,7 @@
       "packets_covering_half_of_targets": 3,
       "pool_LAMBC": 588,
       "pool_LAMBS": 48,
-      "repo_head": "86ace4e6d",
+      "repo_head": "2b5d8190f",
       "rules": [
         "prefills and draft search records are leads a reader confirms; nothing here closes a step",
         "writes no claim, EXHAUSTED line, status or tier; codebook unchanged; certified stays 0",
@@ -9332,11 +9332,11 @@
         "jobs/llull/kit_features.py": "cf9b2522ef4b1cf9d4a87b9f60b330a6eaae10e233c84bb33d25817fbd055314",
         "jobs/llull/llull.py": "001b1391aacbdb53ba44a8f708c68320f6303653ec234ca5178c503392da64f7"
       },
-      "gates_commit": "eb270099127b6d3724d20f0797fa264056439e11",
-      "generated_at": "2026-12-31T15:25:28Z",
+      "gates_commit": "3dc966c4343d56195318949176dbe186f6ceec01",
+      "generated_at": "2026-12-31T19:09:37Z",
       "inputs": {
-        "claim_kit_summary_sha256": "f1abe96f7cb8ed6abadd8b9247e0ce0ba6dbb40ed534789089c6caeb221cadb0",
-        "tracker_sha256": "130d52f301cae3a6c6745de3d0b50b55e01b463b3dbd80510b1a0720915ecb65"
+        "claim_kit_summary_sha256": "a3414f85c3812ba461819f1eadd4cf29622520fdf176b8a0c7a3f33cb78a6f86",
+        "tracker_sha256": "3fe62140beea2c8dd387295e552b19c615ed043ddfbffdd1e61bac5b11dbc2e2"
       },
       "kit_rules_loaded": [
         "own_text.records",
@@ -9507,7 +9507,7 @@
         "owner": 185
       },
       "fragments_written": 0,
-      "generated_utc": "2026-12-31T15:46:34Z",
+      "generated_utc": "2026-12-31T19:28:32Z",
       "handoff": {
         "all_proposals": 3,
         "states": {
@@ -13694,12 +13694,13 @@
         "3/6": 686,
         "3/7": 393,
         "3/8": 33,
-        "4/6": 28,
+        "4/6": 29,
         "4/7": 56,
         "4/8": 147,
         "5/6": 150,
+        "5/7": 1,
         "5/8": 20,
-        "6/6": 1364,
+        "6/6": 1362,
         "6/7": 16,
         "6/8": 1,
         "7/7": 37,
@@ -13708,7 +13709,7 @@
       },
       "decided_orders_blocked_by": {
         "ARCHIVAL_REPLICA_FOUND_NEEDS_PAGE_CHECK": 0,
-        "CLAIM_CHECK_FAILED": 50,
+        "CLAIM_CHECK_FAILED": 52,
         "CLAIM_INCOMPLETE": 82,
         "CURRENT_BASIS_UNPROVED": 238,
         "FIRST_END_UNPROVED": 1867,
@@ -13721,7 +13722,7 @@
         "ONLY_COMPILED_TRANSCRIPTION_FOUND": 4,
         "OPEN_SOURCE_AUDIT": 4,
         "OPUS_MEDIA_MATCH_AMBIGUOUS": 1,
-        "OPUS_MEDIA_NONE_CITED": 136,
+        "OPUS_MEDIA_NONE_CITED": 137,
         "OPUS_MEDIA_ORIGINAL_NOT_KEPT": 18,
         "OPUS_MEDIA_PARTLY_RESOLVED": 52,
         "OPUS_MEDIA_REFETCH_NEEDED": 431,
@@ -13732,7 +13733,7 @@
         "WORKING_TEXT_REVIEW_OR_DISCLOSURE_REQUIRED": 44
       },
       "formal_revocation_after_earlier_cessation": 80,
-      "generation_id": "53013182463-1:c5397b4b87f8ef0d40dd010e613e548898a16ef44262bb17a9a242b4d8e9fca1",
+      "generation_id": "53035445341-1:8499597eafd1cd5ab786a21e05bf45892224520f12c319eca321f37fd45acfeb",
       "historical_census_candidates_OUTSIDE_DENOMINATOR": {
         "LOC_items_with_original_page_images": 3,
         "LOC_transcribed_items": 0,
@@ -14035,7 +14036,6 @@
         "EO:11851",
         "EO:11884",
         "EO:11935",
-        "EO:11961",
         "EO:11964",
         "EO:11990",
         "EO:12024",
@@ -14075,7 +14075,7 @@
       ],
       "orders_blocked_by": {
         "ARCHIVAL_REPLICA_FOUND_NEEDS_PAGE_CHECK": 17,
-        "CLAIM_CHECK_FAILED": 50,
+        "CLAIM_CHECK_FAILED": 52,
         "CLAIM_INCOMPLETE": 82,
         "CURRENT_BASIS_UNPROVED": 238,
         "FIRST_END_UNPROVED": 1867,
@@ -14088,7 +14088,7 @@
         "ONLY_COMPILED_TRANSCRIPTION_FOUND": 97,
         "OPEN_SOURCE_AUDIT": 4,
         "OPUS_MEDIA_MATCH_AMBIGUOUS": 1,
-        "OPUS_MEDIA_NONE_CITED": 136,
+        "OPUS_MEDIA_NONE_CITED": 137,
         "OPUS_MEDIA_ORIGINAL_NOT_KEPT": 18,
         "OPUS_MEDIA_PARTLY_RESOLVED": 52,
         "OPUS_MEDIA_REFETCH_NEEDED": 431,
@@ -14104,13 +14104,13 @@
       "quotation_recheck_obligations": 884,
       "ready_by_text_evidence_tier": {
         "custody_text_only": 1,
-        "original_supported": 854,
+        "original_supported": 852,
         "transcription_dependent": 551
       },
       "ready_by_tier": {
-        "complete_claim": 1406
+        "complete_claim": 1404
       },
-      "ready_for_human_review": 1406,
+      "ready_for_human_review": 1404,
       "rejected_working_text_confirmations": {
         "grade_not_a_working_text_grade": 1,
         "not_confirmed": 145
@@ -14181,7 +14181,7 @@
       "step_done_among_decided": {
         "clause_inventory": {
           "applicable": 3801,
-          "done": 1607
+          "done": 1606
         },
         "counterevidence": {
           "applicable": 3801,
@@ -14189,10 +14189,10 @@
         },
         "ending_or_current_basis": {
           "applicable": 3801,
-          "done": 1443
+          "done": 1442
         },
         "opus_media": {
-          "applicable": 763,
+          "applicable": 764,
           "done": 125
         },
         "original_text": {
@@ -14206,7 +14206,7 @@
         },
         "savings_residuals": {
           "applicable": 3801,
-          "done": 1594
+          "done": 1593
         },
         "shared_sources": {
           "applicable": 236,
@@ -15317,7 +15317,7 @@
       "wanted_pages": 828
     },
     "selden-fr-citers": {
-      "bytes_downloaded": 855827,
+      "bytes_downloaded": 0,
       "citations": 19726,
       "citations_acting_on_target": 5534,
       "committed_text_bytes": 182590553,
@@ -15335,13 +15335,13 @@
       "failures": 0,
       "fragments": 8097,
       "fragments_relocated_with_new_locator": 0,
-      "generated_utc": "2026-12-31T16:41:40Z",
+      "generated_utc": "2026-12-31T20:20:40Z",
       "job": "selden-fr-citers",
       "legal_cutoff": "2026-10-14",
       "limits": "Leads only: a printed relation word near a citation. 1994 on only (full-text search coverage).",
       "orders_with_a_citing_document": 1784,
       "orders_with_an_acting_citation": 1096,
-      "requests": 73,
+      "requests": 0,
       "sources_carried": 4820,
       "sources_kept": 4820,
       "targets_searched_this_run": 0,
@@ -15373,10 +15373,10 @@
     },
     "shepard-citations": {
       "blm_fetch": {
-        "bytes_downloaded": 1861299,
-        "cache_hits": 0,
+        "bytes_downloaded": 163936,
+        "cache_hits": 24,
         "listing": "read: 24 table links",
-        "requests": 26
+        "requests": 2
       },
       "blm_tables_failed": [],
       "edges": 10903,
@@ -15416,7 +15416,7 @@
         "entries": 817,
         "texts_with_codification_guide": 369
       },
-      "generated_utc": "2026-12-31T15:56:11Z",
+      "generated_utc": "2026-12-31T19:30:58Z",
       "held_texts": {
         "date_mentions": 2295,
         "number_mentions": 10216,
@@ -15965,7 +15965,7 @@
       },
       "reserves_indexed": 182,
       "reserves_resolved": 179,
-      "seconds": 115.1,
+      "seconds": 54.0,
       "skipped_already_in_later_events_or_codification": {
         "shepard_blm_plo_table": 155,
         "shepard_fr_contents": 493,

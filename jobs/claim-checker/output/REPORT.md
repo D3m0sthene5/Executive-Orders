@@ -6,19 +6,19 @@ possible, and the Stage 19 gate's structure is met. **It is not a legal conclusi
 
 - Claims checked: 2074 (parse errors: 0)
 - Orders with a claim (latest claim per order): 1697
-- All checks passed: 1903
-- Mechanical checks passed: 1989; with unverifiable items: 2; failed: 83
+- All checks passed: 1901
+- Mechanical checks passed: 1987; with unverifiable items: 4; failed: 83
 - Structural gate passed: 1984
 
 ## Source references
 
-- custody_record_only: 30
+- custody_record_only: 35
 - custody_text_only: 13
 - custody_text_only_disclosed: 1
 - custody_text_only_disclosure_mismatch: 3
 - gpo_published_hash_match: 11014
 - held_bytes_in_release_or_repo: 123
-- held_bytes_verified: 17020
+- held_bytes_verified: 17015
 
 ## Quotations
 
