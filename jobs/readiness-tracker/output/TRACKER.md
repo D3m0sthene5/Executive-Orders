@@ -4,7 +4,7 @@
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `53005112566-1:645ac59b976f45d00dc2fcfa8d8227e6e794cb12f5d534ba58ae49a7010e84ab` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `53014458095-1:2ebb4d082a9ede1f16224a51ed7ecc2d8d38ddc576f3b7c7d0c3f7178a14ef72` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
