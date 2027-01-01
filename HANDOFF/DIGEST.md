@@ -10,7 +10,7 @@ New York date: 2027-01-01. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `53140619177-1:58379b46cb2ee6072be21de018e856844c59c2e60c1361f653b3143cab5c0467` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `53153836093-1:4160047cb03db80c9091af6cfd3b18ee7a02caf5feffc6ff7e8933eb88aab766` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -26,10 +26,12 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 ## Changes since the previous day
 
 Comparison snapshot: 2026-12-31; intervening runs may be absent.
+- claim-checker: held_distinct_sha256: 60437 → 60438
 - family-rules: saved_texts_scanned: 104834 → 104553
 - lachmann: assessed: 955 → 956; complete_text_confirmed: 860 → 830; confirmed: 809 → 778; in_scope: 955 → 956
 - lambertini: pool_LAMBC: 588 → 586
 - readiness-tracker: original_replacement_obligations: 847 → 850; quotation_recheck_obligations: 847 → 850; text_step_provisional_working_text: 252 → 255; working_text_confirmations_counting: 809 → 778
+- selden-fr-acting: bytes_downloaded: 1165409990 → 2729289189; requests: 104 → 129
 - selden-fr-citers: bytes_downloaded: 0 → 855827; requests: 0 → 71; targets_total: 13046 → 13042
 - source-ladder: attempts_logged: 184 → 179; bytes_downloaded: 96737310 → 96621876; embedded_cite_items: 10 → 9; exhausted_proposed_items: 5 → 2
 - tsiolkovsky-trajectory: W_hours: 7073.9 → 7073.7; a_hours_per_day2_latest: -0.54 → 0.37; days: 75 → 76; generations: 468 → 482
@@ -63,4 +65,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53146022210)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53153836093)
