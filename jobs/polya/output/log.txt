@@ -1,4 +1,4 @@
-# POLYA compare (generated; repo_head 58603bfc14a58fd90e23f260bd477fd62eb93a82)
+# POLYA compare (generated; repo_head 787b63be615f148a336db8aff7bebd595227c597)
 
 Pool: 15003 orders, 1410 ready, 13593 not ready (2391 decided, 11202 undecided). Reach is not yield.
 
@@ -6,9 +6,9 @@ Pool: 15003 orders, 1410 ready, 13593 not ready (2391 decided, 11202 undecided).
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | F0_order | 13593 | 13593 | 100.0% | 0.00 | 1 | 0.1% | 0.7% | 0.1% | 208 | 5 |
 | F1_ending_instrument | 1728 | 2443 | 18.0% | 0.38 | 199 | 3.4% | 6.8% | 3.4% | 164 | 5 |
-| F2_actor_provision_record | 1332 | 927 | 6.8% | 0.40 | 126 | 2.2% | 3.6% | 2.5% | 78 | 4 |
+| F2_actor_provision_record | 1333 | 927 | 6.8% | 0.40 | 126 | 2.2% | 3.6% | 2.5% | 78 | 4 |
 | F3_source_document | 22 | 42 | 0.3% | 0.40 | 10 | 0.2% | 0.3% | 0.2% | 1 | 5 |
-| F4_legal_family_template | 1676 | 3163 | 23.3% | 0.66 | 866 | 11.9% | 16.0% | 12.6% | 164 | 4 |
+| F4_legal_family_template | 1677 | 3178 | 23.4% | 0.66 | 866 | 11.9% | 16.1% | 12.6% | 164 | 4 |
 | F5_owner_or_codebook_decision | 6 | 11750 | 86.4% | 0.79 | 11202 | 86.4% | 86.4% | 86.4% | 119 | 5 |
 | F6_missing_input_type | 12 | 2391 | 17.6% | 0.50 | 1167 | 17.6% | 17.6% | 17.6% | 207 | 4 |
 | F7_aux_current_predicate_table | 1728 | 211 | 1.6% | 0.20 | 13 | 0.4% | 0.8% | 0.5% | 0 | 3 |
@@ -17,13 +17,13 @@ Pool: 15003 orders, 1410 ready, 13593 not ready (2391 decided, 11202 undecided).
 
 Distinct not-ready orders reached across nonbaseline frames: 13593 (deduplicated union).
 Potential is conditional on completing all affected clauses. Realized readiness change is unmeasured. A single blocker category can require several research actions.
-Input snapshot SHA-256: 68ac6240b1b65a4da316585f0709e9dc824d5921534201e2a3ac7c4adbb96741
+Input snapshot SHA-256: 6e9c30440c66169927f72711672184293d9dd21c2ca9391cbf78034e90c871a9
 
 | step | open (not ready) | open (decided, not ready) | views reaching orders with it open |
 |---|---:|---:|---|
 | provisional_status | 11202 | 0 | F1/NO_hypothesis_for_undecided 1689 |
 | original_text | 236 | 21 | F3/claim_kit_source_family 18 |
-| clause_inventory | 13390 | 2189 | F4/x1_text_cluster 1574 |
+| clause_inventory | 13390 | 2189 | F4/x1_text_cluster 1589 |
 | ending_or_current_basis | 13555 | 2354 | F4/claim_kit_family 1660, F2/actor_provision_record 927, F1/ending_of_decided_NO 754, F7/current_law_citation 211 |
 | savings_residuals | 13403 | 2202 | NONE |
 | counterevidence | 12103 | 902 | NONE |
