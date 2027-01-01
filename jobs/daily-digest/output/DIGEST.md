@@ -10,7 +10,7 @@ New York date: 2027-01-01. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `53164287692-1:084d8614c79438a61cd3fffda746c999c6e815dd5e9770ab1e0052207a8a59f1` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `53192890263-1:f741a18b54b5c4341d82e28bc17fa1be84b051e9afb7ef9365013e03e2c99dcf` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -35,6 +35,7 @@ Comparison snapshot: 2026-12-31; intervening runs may be absent.
 - selden-fr-citers: bytes_downloaded: 0 → 855827; requests: 0 → 71; targets_total: 13046 → 13042
 - source-ladder: attempts_logged: 184 → 179; bytes_downloaded: 96737310 → 96621876; embedded_cite_items: 10 → 9; exhausted_proposed_items: 5 → 2
 - tsiolkovsky-trajectory: W_hours: 7073.9 → 7073.7; a_hours_per_day2_latest: -0.54 → 0.37; days: 75 → 76; generations: 468 → 482
+- x1-class-engine: modern_families_5_plus: 211 → 212
 
 ## Top shared unlocks
 
@@ -65,4 +66,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53164287692)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53192890263)
