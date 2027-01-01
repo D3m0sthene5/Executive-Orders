@@ -1,4 +1,4 @@
-# POLYA compare (generated; repo_head a59f407f6b156d729ddc31e0b4e03cd475f131a9)
+# POLYA compare (generated; repo_head 58603bfc14a58fd90e23f260bd477fd62eb93a82)
 
 Pool: 15003 orders, 1410 ready, 13593 not ready (2391 decided, 11202 undecided). Reach is not yield.
 
@@ -32,8 +32,8 @@ Input snapshot SHA-256: 68ac6240b1b65a4da316585f0709e9dc824d5921534201e2a3ac7c4a
 
 Stack: 141 of 2391 decided not-ready orders have every open step reachable by some frame's unit; the rest need steps no frame covers.
 - 672 orders: no frame reaches clause_inventory, savings_residuals
-- 448 orders: no frame reaches clause_inventory, savings_residuals, opus_media
 - 448 orders: no frame reaches clause_inventory, savings_residuals, counterevidence
+- 448 orders: no frame reaches clause_inventory, savings_residuals, opus_media
 - 211 orders: no frame reaches clause_inventory, ending_or_current_basis, savings_residuals, counterevidence
 - 141 orders: no frame reaches (none)
 - 89 orders: no frame reaches clause_inventory, ending_or_current_basis, savings_residuals, opus_media
