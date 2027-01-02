@@ -16,7 +16,7 @@
   "input_hashes": {
     "jobs/app-executive-orders/output/FRAGMENTS.jsonl": "a97b132aa3569f8e1f1824d19bb955b319e195e7c445d965a4610c12bc9288fe",
     "jobs/app-executive-orders/output/MIRROR_FRAGMENTS.jsonl": "aa7bcfa80ccc68a690c742fb1bf77a387ca862f7a7a0ca166305c6f21777282d",
-    "jobs/claim-checker/output/PER_CLAIM.json": "2eea987683919c351282b62dcf7e3fb154173623aae01e463dc194cae21881be",
+    "jobs/claim-checker/output/PER_CLAIM.json": "35968ef8221f1f5f08fce7b4974f162ee83d7fa4d272442ecafee0fdc6547a38",
     "jobs/claim-kit/act_overrides.py": "8dd91ce426bef4bc9a56bf56af8cf1a42f706ae6d0f8c286b910543a320895a9",
     "jobs/claim-kit/admission.py": "88bea93a6829aa215d7662ca05fd6a3d18037893caf800559953718ae93dd935",
     "jobs/claim-kit/adopt_replacement.py": "e262ff6cb3cec78866e1d400f1610ba4890d3d6dc625f1964009f7540e22129b",
@@ -117,7 +117,7 @@
     "jobs/junto/contracts.py": "0f066efe4d1e5d64a0084d88eff5d0f0b4f81372a131a6dd90ac3f7d810525a3",
     "jobs/junto/finders/neyman.py": "7beaa52ee8ea60f450daef840e3ab778973b0116908616c4cf796ffb1bfeec23",
     "jobs/lachmann/output/AGENT_CONFIRMATIONS.jsonl": null,
-    "jobs/lachmann/output/CONFIRMATIONS.jsonl": "75204e82eb96e43cb3543e147d159d4bb1e79c276c0f6180fefd07458ea9ec13",
+    "jobs/lachmann/output/CONFIRMATIONS.jsonl": "8278f92a723806082eadb7b621e7c57591b17b3adebf4ca1c75741601f93ef9b",
     "jobs/later-events/output/CATALOG_INDEX.csv": "a09e779ef5d164e6e1431d8639e8f4713d3c81350f27b8c7f05da5ece012d24d",
     "jobs/later-events/output/COUNTEREVIDENCE_LEADS.csv": "d412b37db07a6672284e2e7d96ddc5021f3b5aa5dbc050cd46d4344056d8f06f",
     "jobs/later-events/output/STATUS.json": "480d1e8869afc92ce39fa2d248499a6d71ce91a077efb7e701e884297d00447a",
@@ -149,12 +149,12 @@
     "jobs/photius-gpo-volumes/output/FRAGMENTS.jsonl": "10d34cc8f383200f6b09f25519e547d506f5e81ddb88610a13cc865c697ab16c",
     "jobs/photius-replica-check/output/FRAGMENTS.jsonl": "7d486f02c052a63eaa2f5151ea8e83d2450a1840dc4edd6ea3ed876e7c6b0048",
     "jobs/pinakes-proquest-ingest/output/FRAGMENTS.jsonl": "66072b1f56aecab3dd298d63e543bd09410a91358a8dd6cd47540719b65361d8",
-    "jobs/readiness-tracker/output/READINESS_BY_ORDER.csv": "1a3386cc33d6492ac890aede330ef9b90cee32e64859c0f8883c3874c6d81efe",
-    "jobs/readiness-tracker/output/SUMMARY.json": "403de24f62156900985fe6011d0b902a7c902aa13e776629e5711b283b661fb4",
+    "jobs/readiness-tracker/output/READINESS_BY_ORDER.csv": "3315aa6518d61f648df4e9db53ed2d2c506b6c1c492b8d0f7cba97342378b0bb",
+    "jobs/readiness-tracker/output/SUMMARY.json": "6d192dcf71d11f6813bc3ee3a5cf8f4aeaf98c1516c9639ee00ff83093b9d8af",
     "jobs/readiness-tracker/tracker.py": "a3f11b2d1b2d1f02d03ff21573fa2c654663ed22ca6fdd7f0c3876a00d41a5cc",
     "jobs/richardson-volumes/output/FRAGMENTS.jsonl": "71cc6e670f5666a28a26b514f3698b674b423e66e5e4d8bbe4aca28e99c7ef72",
-    "jobs/source-ladder/output/RESULTS.csv": "e2447bc962b604c797404e99e5daf1c8f3821386c8ee0bc865636aaf456b4cf5",
-    "jobs/source-ladder/output/SOURCES.jsonl": "da17f53cd57dcdd1d5ed9584ce4958689cec690acb4c25d919a719c52128283c",
+    "jobs/source-ladder/output/RESULTS.csv": "68a53f629924baa9a769257079f9638fcdb5d6ed66ec8825ce7df99cc6757730",
+    "jobs/source-ladder/output/SOURCES.jsonl": "7a574f1513c77e8e8fa07a13cf8af3c06490e64c0d1234d19f216a34b11b3df0",
     "jobs/status-history/output/INDEX.json": "4cfe63f9e9e7d68d3bcbe476cbc7021ded4513dfecb527c70b2c8a2cfbcb4dc4",
     "jobs/tischendorf-originals/output/FRAGMENTS.jsonl": "a623e567402dedb43b5e0583f803e2342175ade58a569428336a22172645fdc3",
     "jobs/wikisource-texts/output/FRAGMENTS.jsonl": "a0b3d838d3eeff0b866f0dc79a18d037128d84a864828edc0b4cfb53b51fd676",
@@ -432,7 +432,7 @@
     "undated|no": 1,
     "undated|unknown": 1
   },
-  "manifest_sha256": "41e4df4e76e37ca0c50e04757d31f8e2b39a08e71452b3e3d69ccbecc6ff9ff7",
+  "manifest_sha256": "572ab7625a05d9a8034062ca18a6d65cb64f5001bffb1cc236387524dc7e8f53",
   "outcome_definitions": {
     "blocked_access": "Attempt stopped at an unresolved access dependency; effort is not zero.",
     "blocked_prerequisite": "Attempt stopped with missing research prerequisites; no completed dossier claimed.",
@@ -1014,6 +1014,40 @@
         "tracker:open"
       ],
       "blockers": [
+        "NO_PROVISIONAL_STATUS",
+        "NO_OFFICIAL_SOURCE_LOCATED",
+        "ARCHIVAL_REPLICA_FOUND_NEEDS_PAGE_CHECK"
+      ],
+      "cell_population": 5,
+      "era": "1907-1936",
+      "families": [
+        "unknown_family"
+      ],
+      "inclusion_probability": 0.03076923076923077,
+      "instrument_id": "EO:4224",
+      "macro": "1907-1936|unknown",
+      "macro_cells": 13,
+      "open_steps": [
+        "provisional_status",
+        "original_text",
+        "clause_inventory",
+        "ending_or_current_basis",
+        "savings_residuals",
+        "counterevidence"
+      ],
+      "original_text": "open",
+      "provisional_status": "unknown",
+      "sampled_cells": 2,
+      "stratum": "a9a8945993ad7d2fe79d",
+      "weight": 32.5
+    },
+    {
+      "basis_evidence": [
+        "ending:lead",
+        "current:missing",
+        "tracker:open"
+      ],
+      "blockers": [
         "NO_CLAUSE_INVENTORY",
         "FIRST_END_UNPROVED",
         "SAVINGS_RESIDUALS_NOT_CLOSED",
@@ -1040,6 +1074,37 @@
       "sampled_cells": 2,
       "stratum": "0db33a24ff0103b28ec0",
       "weight": 223.5
+    },
+    {
+      "basis_evidence": [
+        "ending:lead",
+        "current:missing",
+        "tracker:open"
+      ],
+      "blockers": [
+        "NO_PROVISIONAL_STATUS"
+      ],
+      "cell_population": 689,
+      "era": "1907-1936",
+      "families": [
+        "unknown_family"
+      ],
+      "inclusion_probability": 0.0002232890476722117,
+      "instrument_id": "EO:5596",
+      "macro": "1907-1936|unknown",
+      "macro_cells": 13,
+      "open_steps": [
+        "provisional_status",
+        "clause_inventory",
+        "ending_or_current_basis",
+        "savings_residuals",
+        "counterevidence"
+      ],
+      "original_text": "done",
+      "provisional_status": "unknown",
+      "sampled_cells": 2,
+      "stratum": "1f65585b26e6b49c7c08",
+      "weight": 4478.5
     },
     {
       "basis_evidence": [
@@ -1171,104 +1236,6 @@
     {
       "basis_evidence": [
         "ending:missing",
-        "current:lead",
-        "tracker:open"
-      ],
-      "blockers": [
-        "NO_PROVISIONAL_STATUS",
-        "NO_OFFICIAL_SOURCE_LOCATED",
-        "ONLY_COMPILED_TRANSCRIPTION_FOUND"
-      ],
-      "cell_population": 2,
-      "era": "1907-1936",
-      "families": [
-        "unknown_family"
-      ],
-      "inclusion_probability": 0.07142857142857142,
-      "instrument_id": "EO:7365",
-      "macro": "1907-1936|unknown",
-      "macro_cells": 14,
-      "open_steps": [
-        "provisional_status",
-        "original_text",
-        "clause_inventory",
-        "ending_or_current_basis",
-        "savings_residuals",
-        "counterevidence"
-      ],
-      "original_text": "open",
-      "provisional_status": "unknown",
-      "sampled_cells": 2,
-      "stratum": "9d166d9c60d490728d5c",
-      "weight": 14.0
-    },
-    {
-      "basis_evidence": [
-        "ending:lead",
-        "current:lead",
-        "tracker:open"
-      ],
-      "blockers": [
-        "NO_PROVISIONAL_STATUS"
-      ],
-      "cell_population": 2,
-      "era": "1907-1936",
-      "families": [
-        "unknown_family"
-      ],
-      "inclusion_probability": 0.07142857142857142,
-      "instrument_id": "EO:869",
-      "macro": "1907-1936|unknown",
-      "macro_cells": 14,
-      "open_steps": [
-        "provisional_status",
-        "clause_inventory",
-        "ending_or_current_basis",
-        "savings_residuals",
-        "counterevidence"
-      ],
-      "original_text": "provisional",
-      "provisional_status": "unknown",
-      "sampled_cells": 2,
-      "stratum": "f27334b1fb7bdec5011a",
-      "weight": 14.0
-    },
-    {
-      "basis_evidence": [
-        "ending:missing",
-        "current:missing",
-        "tracker:open"
-      ],
-      "blockers": [
-        "NO_PROVISIONAL_STATUS",
-        "NO_OFFICIAL_SOURCE_LOCATED"
-      ],
-      "cell_population": 10,
-      "era": "1937-1989",
-      "families": [
-        "unknown_family"
-      ],
-      "inclusion_probability": 0.02222222222222222,
-      "instrument_id": "EO:9427A",
-      "macro": "1937-1989|unknown",
-      "macro_cells": 9,
-      "open_steps": [
-        "provisional_status",
-        "original_text",
-        "clause_inventory",
-        "ending_or_current_basis",
-        "savings_residuals",
-        "counterevidence"
-      ],
-      "original_text": "open",
-      "provisional_status": "unknown",
-      "sampled_cells": 2,
-      "stratum": "20cbbe550ca564b234fb",
-      "weight": 45.0
-    },
-    {
-      "basis_evidence": [
-        "ending:missing",
         "current:missing",
         "tracker:open"
       ],
@@ -1335,6 +1302,39 @@
       "sampled_cells": 1,
       "stratum": "05e5e5285c24b511a5f0",
       "weight": 1.0
+    },
+    {
+      "basis_evidence": [
+        "ending:missing",
+        "current:missing",
+        "tracker:open"
+      ],
+      "blockers": [
+        "NO_PROVISIONAL_STATUS",
+        "NO_OFFICIAL_SOURCE_LOCATED"
+      ],
+      "cell_population": 9,
+      "era": "1937-1989",
+      "families": [
+        "unknown_family"
+      ],
+      "inclusion_probability": 0.024691358024691357,
+      "instrument_id": "EO:UN:executive-orders-10:row:134",
+      "macro": "1937-1989|unknown",
+      "macro_cells": 9,
+      "open_steps": [
+        "provisional_status",
+        "original_text",
+        "clause_inventory",
+        "ending_or_current_basis",
+        "savings_residuals",
+        "counterevidence"
+      ],
+      "original_text": "open",
+      "provisional_status": "unknown",
+      "sampled_cells": 2,
+      "stratum": "20cbbe550ca564b234fb",
+      "weight": 40.5
     }
   ],
   "schema": "neyman.manifest/1",
