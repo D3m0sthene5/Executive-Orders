@@ -10,7 +10,7 @@ New York date: 2027-01-01. Generated mechanically; all findings remain provision
 
 Unnumbered series (class catalogued_unnumbered, a separate denominator, no readiness count): 1,816 identities observed, a lower bound. Not part of the numbered-series proportion above.
 
-Generation: `53208264644-1:20c4fa2579455d11160d299e26dcd74105f3182e684a5c980579eb202ded6f57` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
+Generation: `53242064160-1:054001fad4072f413b2fb62697f1eada0090957dc1c7b2505e147a68341ef314` (the same id is in SUMMARY.json, READINESS_BY_ORDER.csv and STATUS.json).
 
 An order is ready when the machines have finished every step it needs: each step is backed by a saved
 source or a claim that passes the Stage 19 claim gate, or is recorded as searched to the end in
@@ -35,10 +35,11 @@ Comparison snapshot: 2026-12-31; intervening runs may be absent.
 - readiness-tracker: original_replacement_obligations: 847 → 852; quotation_recheck_obligations: 847 → 852; ready_for_human_review: 1410 → 1406; working_text_confirmations_counting: 809 → 778
 - selden-fr-acting: bytes_downloaded: 1165409990 → 2729289189; requests: 104 → 129
 - selden-fr-citers: bytes_downloaded: 0 → 855827; requests: 0 → 71; targets_total: 13046 → 13042
+- selden-statutes: orders_with_held_basis_statute: 4067 → 4066; wanted_orders_basis: 4076 → 4075
 - shepard-citations: land_targets: 3558 → 3560; land_targets_with_any_edge: 1079 → 1080
 - source-ladder: attempts_logged: 184 → 179; bytes_downloaded: 96737310 → 96621876; embedded_cite_items: 10 → 9; exhausted_proposed_items: 5 → 2
 - tischendorf-originals: bytes_downloaded: 1305832344 → 854000087; leads: 185 → 184; replacement_strong: 71 → 39; replacement_targets: 736 → 702
-- tsiolkovsky-trajectory: W_hours: 7073.9 → 7073.7; a_hours_per_day2_latest: -0.54 → 0.37; days: 75 → 76; generations: 468 → 482
+- tsiolkovsky-trajectory: W_hours: 7073.9 → 7074.9; a_hours_per_day2_latest: -0.54 → 0.13; days: 75 → 77; generations: 468 → 496
 - x1-class-engine: modern_families_5_plus: 211 → 212
 
 ## Top shared unlocks
@@ -70,4 +71,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53208264644)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53242064160)
