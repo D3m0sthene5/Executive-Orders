@@ -27,8 +27,9 @@ Text step provisional on a confirmed working text (separate from `done`, never a
 
 Comparison snapshot: 2027-01-01; intervening runs may be absent.
 - claim-checker: held_distinct_sha256: 60440 → 60439
-- family-rules: saved_texts_scanned: 104553 → 109962
+- family-rules: saved_texts_scanned: 104553 → 106893
 - lambertini: pool_LAMBC: 586 → 588
+- selden-fr-citers: targets_total: 13042 → 13046
 - shepard-citations: land_targets: 3560 → 3558; land_targets_with_any_edge: 1080 → 1079
 - source-ladder: attempts_logged: 179 → 185; bytes_downloaded: 96621876 → 96621877; embedded_cite_items: 9 → 10; http_requests: 51 → 58
 - x1-class-engine: modern_families_5_plus: 212 → 211
@@ -62,4 +63,4 @@ A failed attempt preserves the prior successful output. Newer failure receipts a
 - photius-free-printings: unknown (no run link)
 - photius-gpo-volumes: unknown (no run link)
 - photius-replica-check: unknown (no run link)
-[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53286191819)
+[Current workflow status and retained attempt artifacts](https://github.com/D3m0sthene5/Executive-Orders/actions/runs/53299718819)
